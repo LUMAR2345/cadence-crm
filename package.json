@@ -6,7 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "tsx --test lib/identity/*.test.ts",
+    "data:generate": "tsx scripts/generate-data.mts",
+    "db:setup": "tsx scripts/setup-db.mts",
+    "db:load": "tsx scripts/load-sources.mts",
+    "db:resolve": "tsx scripts/resolve.mts",
+    "db:seed-segments": "tsx scripts/seed-segments.mts",
+    "db:all": "npm run db:setup && npm run db:load && npm run db:resolve && npm run db:seed-segments",
+    "db:local": "pglite-server --db=.pglite --port=54329 --max-connections=10"
   },
   "dependencies": {
     "csv-parse": "^7.0.3",
