@@ -254,7 +254,6 @@ const web: Row[] = [], wsh: Row[] = [], ride: Row[] = [];
 const truth: { source: string; row_no: number; person_key: string }[] = [];
 let orderSeq = 100000, ticketSeq = 5000, signupSeq = 1;
 
-const emailCounters = { webNoEmail: 0, ridesNoEmail: 0 };
 
 for (const p of persons) {
   const [from, to] = activityWindow();
