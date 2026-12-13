@@ -1,0 +1,93 @@
+{
+  "generated_with_seed": 20261213,
+  "data_ends_on": "2026-12-10",
+  "rows": {
+    "webshop": 505,
+    "workshop": 466,
+    "rides": 324,
+    "total": 1295
+  },
+  "true_people": 504,
+  "people_in_more_than_one_source": 128,
+  "defects": {
+    "two_emails_same_phone": {
+      "count": 12,
+      "note": "Same real person, two different emails, same mobile. Correct outcome: merged in pass 3 (flagged).",
+      "people": [
+        "P0064",
+        "P0085",
+        "P0040",
+        "P0027",
+        "P0457",
+        "P0142",
+        "P0367",
+        "P0326",
+        "P0463",
+        "P0470",
+        "P0402",
+        "P0283"
+      ]
+    },
+    "household_shared_phone": {
+      "count": 3,
+      "note": "Two different people (same family) share one mobile and have different emails. Pass 3 WILL merge them; correct outcome is to undo the merge on review.",
+      "people": [
+        "P0474+P0454",
+        "P0485+P0429",
+        "P0456+P0339"
+      ]
+    },
+    "namesakes_same_postcode": {
+      "count": 4,
+      "note": "Two different people with the same full name and postcode. Pass 4 queues them; correct outcome: keep separate.",
+      "people": [
+        "P0108+P0501",
+        "P0011+P0502",
+        "P0094+P0503",
+        "P0105+P0504"
+      ]
+    },
+    "landline_at_workshop": {
+      "count": 4,
+      "note": "Same person: mobile on web orders, landline on workshop tickets, no email at the workshop. Only name + postcode connects them. Pass 4 queues; correct outcome: merge on review.",
+      "people": [
+        "P0385",
+        "P0381",
+        "P0495",
+        "P0408"
+      ]
+    },
+    "empty_email_rows": {
+      "count": 25,
+      "note": "10 web orders + 15 ride signups with the email left blank (phone still present)."
+    },
+    "unusable_email_values": {
+      "count": 6,
+      "note": "Email field holds text that is not an email (n/a, no tiene, missing domain...). Normaliser must return null, not guess."
+    },
+    "phone_typed_in_name_field": {
+      "count": 8,
+      "note": "Workshop tickets where the phone was typed into the name field and the phone field left empty."
+    },
+    "unparseable_dates": {
+      "count": 4,
+      "note": "Workshop dates that do not exist. Normaliser returns null; no interaction is created for them."
+    },
+    "exact_duplicate_rows": {
+      "count": 15,
+      "note": "Webshop export lines repeated verbatim (same order_id). Must not create a second purchase."
+    },
+    "date_formats": {
+      "count": 3,
+      "note": "webshop: 'yyyy-mm-dd HH:MM'; workshop: 'dd/mm/yyyy'; rides: 'yyyy-mm-dd' (+ opt_in_at ISO timestamp)."
+    },
+    "decimal_comma": {
+      "count": 251,
+      "note": "Workshop amounts written with a Spanish decimal comma."
+    },
+    "formatting_noise": {
+      "count": 0,
+      "note": "Across all files: mixed-case emails, leading/trailing spaces, names in CAPS, names without accents, double spaces, only first surname, 7 phone formats (+34, 0034, (+34), dashes, spaces)."
+    }
+  }
+}

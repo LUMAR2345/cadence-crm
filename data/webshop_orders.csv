@@ -1,0 +1,506 @@
+order_id,customer_name,customer_email,phone,postcode,city,ordered_at,product,category,amount_eur,accepts_marketing
+W-100335,Gonzalo Rodríguez Ruiz,gonzalo.rodriguez@example.net,643778831,28001,Madrid,2023-05-28 14:00,Bottle cage,accessories,18.20,false
+W-100145,Ana Ortega Gil,ana.ortega@example.net,,28007,Madrid,2023-05-30 19:00,Hydration mix,nutrition,14.56,false
+W-100028,Jorge López Ramos,jlopez70@example.org,690610504,28850,Torrejón de Ardoz,2023-06-12 15:00,E-bike Ciudad 500,bikes,2416.10,false
+W-100340,Sergio Muñoz Rubio,smunoz90@example.net,,28850,Torrejón de Ardoz,2023-06-14 15:00,Bottle cage,accessories,15.10,true
+W-100383,MARIO SUÁREZ SERRANO,mario.suarez3@example.com,,28400,Collado Villalba,2023-06-24 15:00,Bib shorts,apparel,111.05,true
+W-100023,Gonzalo Navarro Jiménez,gonzalo.navarro44@example.com,,28009,Madrid,2023-06-30 11:00,Helmet Vento,accessories,109.33,false
+W-100027,Jorge Lopez Ramos,JLOPEZ70@EXAMPLE.ORG,,28850,Torrejón de Ardoz,2023-07-09 15:00,Bottle cage,accessories,17.10,true
+W-100301,Javier Fernández Domínguez,JAVIER.FERNANDEZ@EXAMPLE.COM ,693 67 46 43,28400,Collado Villalba,2023-07-21 11:00,Hydration mix,nutrition,15.41,false
+W-100080,CARMEN ÁLVAREZ SERRANO,cserrano86@example.org,(+34) 647555456,28400,Collado Villalba,2023-07-21 19:00,Energy gels (box of 12),nutrition,21.72,true
+W-100248,ÍÑIGO DÍAZ CASTRO,Inigo.diaz51@example.net,,28012,Madrid,2023-07-23 13:00,Helmet Vento,accessories,130.47,false
+W-100381, Ana Martín Pérez ,ana.martin@example.org ,,28012,Madrid,2023-07-26 18:00,Front + rear light set,accessories,74.70,false
+W-100456,Ana Martín Delgado,ana.martin@example.net,+34630660272,28850,Torrejón de Ardoz,2023-08-06 12:00,Rain jacket,apparel,106.07,true
+W-100405,Jorge Sánchez Díaz,jorge.sanchez49@example.com,(+34) 604101352,28028,Madrid,2023-08-11 13:00,Energy gels (box of 12),nutrition,24.26,false
+W-100394,Rubén Delgado Navarro,RDELGADO83@EXAMPLE.COM,773-717-237,28014,Madrid,2023-08-30 11:00,Energy gels (box of 12),nutrition,21.75,false
+W-100267,Jesús Morales Torres,Jesus.morales@example.org,0034750714172,28850,Torrejón de Ardoz,2023-09-11 13:00,Hydration mix,nutrition,19.61,true
+W-100004,Ivan Delgado Gutierrez,ivan.delgado72@example.net ,626807126,28220,Majadahonda,2023-09-26 15:00,Cassette 11-34,components,71.18,false
+W-100384,Mario Suárez,mario.suarez3@example.com,,28400,Collado Villalba,2023-09-28 10:00,Bottle cage,accessories,12.61,false
+W-100299,CARMEN SERRANO RAMÍREZ,Carmen.serrano@example.net,,28100,Alcobendas,2023-10-13 19:00,Gravel bike Aurora GX,bikes,1764.36,true
+W-100428,Álvaro Alonso Suárez,Alvaro.alonso98@example.org,,28045,Madrid,2023-11-11 14:00,Chain 11s,components,41.82,false
+W-100073,IVAN RAMIREZ SERRANO,IVAN.RAMIREZ99@EXAMPLE.NET,+34670468909,28100,Alcobendas,2023-11-23 20:00,Rain jacket,apparel,152.96,false
+W-100268,Jesús Morales Torres,jesus.morales@example.org,750714172,28850,Torrejón de Ardoz,2023-12-09 14:00,Cassette 11-34,components,93.92,false
+W-100264,LUCIA SANCHEZ ORTIZ,lsanchez79@example.com,,28028,Madrid,2023-12-18 20:00,Chain 11s,components,42.71,false
+W-100002,Javier Ramírez,JRAMIREZ94@EXAMPLE.COM,,28001,Madrid,2023-12-27 11:00,Road bike Tempo SL,bikes,2311.61,false
+W-100193,Pilar  Sanz Suárez,PSANZ81@EXAMPLE.COM,,28850,Torrejón de Ardoz,2023-12-27 20:00,Bib shorts,apparel,117.61,false
+W-100095,Carmen Serrano Gomez,Carmen.serrano@example.org,0034691701317,28220,Majadahonda,2024-01-07 13:00,Cassette 11-34,components,59.50,false
+W-100227,Paula Ortiz Morales,paula.ortiz41@example.com,684640184,28007,Madrid,2024-01-19 13:00,Brake pads (pair),components,23.72,false
+W-100208,Julia Gonzalez Hernandez,jgonzalez87@example.org,,28004,Madrid,2024-02-03 14:00,Helmet Vento,accessories,144.90,false
+W-100091,Rocío García Torres,ROCIO.GARCIA@EXAMPLE.NET,,28007,Madrid,2024-03-02 16:00,Hydration mix,nutrition,14.81,false
+W-100339,Sergio Muñoz Rubio,SMUNOZ90@EXAMPLE.NET,,28850,Torrejón de Ardoz,2024-03-03 14:00,Hydration mix,nutrition,19.63,true
+W-100285,MARTA RUBIO BLANCO,Marta.rubio@example.org,,28230,Las Rozas,2024-03-06 13:00,Gloves,apparel,29.68,true
+W-100265,Lucia Sanchez Ortiz,,690805348,28028,Madrid,2024-03-06 17:00,Chain 11s,components,34.18,false
+W-100109,Ainhoa Díaz Delgado,adiaz70@example.com,,28220,Majadahonda,2024-03-11 14:00,Hydration mix,nutrition,21.84,true
+W-100057,ROCIO PEREZ GIL,RPEREZ86@EXAMPLE.COM,,28015,Madrid,2024-03-21 15:00,Chain 11s,components,32.92,false
+W-100308,María Martín Pérez,Mmartin98@example.org,(+34) 673441605,28230,Las Rozas,2024-03-31 12:00,E-bike Ciudad 500,bikes,2322.08,false
+W-100003,Javier Ramírez López,jramirez94@example.com,+34 779 086 131,28001,Madrid,2024-04-04 12:00,Gloves,apparel,38.30,false
+W-100338,Sergio Muñoz Rubio,smunoz90@example.net,,28850,Torrejón de Ardoz,2024-04-09 19:00,Cassette 11-34,components,79.01,false
+W-100046,MARTINA RAMIREZ MORENO,martina.ramirez@example.com,+34 685 676 127,28014,Madrid,2024-04-24 18:00,Front + rear light set,accessories,54.99,true
+W-100021,Gonzalo Navarro Jimenez,gonzalo.navarro44@example.com,,28009,Madrid,2024-05-01 15:00,Road bike Tempo SL,bikes,2177.04,true
+W-100072,Iván Ramírez Serrano,ivan.ramirez99@example.net,+34 670 468 909,28100,Alcobendas,2024-05-11 13:00,Energy gels (box of 12),nutrition,22.62,false
+W-100230,Álvaro Moreno Gutiérrez,amoreno80@example.org,,28400,Collado Villalba,2024-05-16 10:00,Cassette 11-34,components,83.10,true
+W-100090,Rocio Garcia Torres,ROCIO.GARCIA@EXAMPLE.NET,769-865-109,28007,Madrid,2024-05-19 13:00,Rain jacket,apparel,95.10,false
+W-100220,Íñigo Ruiz Díaz,inigo.ruiz73@example.com,674-869-870,28001,Madrid,2024-06-09 20:00,Road bike Tempo SL,bikes,2194.37,false
+W-100220,Íñigo Ruiz Díaz,inigo.ruiz73@example.com,674-869-870,28001,Madrid,2024-06-09 20:00,Road bike Tempo SL,bikes,2194.37,false
+W-100059,ROCIO PEREZ GIL,rperez86@example.com,0034716514141,28015,Madrid,2024-06-14 17:00,Front + rear light set,accessories,77.22,false
+W-100107,AINHOA DIAZ DELGADO,adiaz70@example.com,,28220,Majadahonda,2024-06-16 16:00,E-bike Ciudad 500,bikes,2479.86,false
+W-100221,Íñigo Ruiz Díaz,inigo.ruiz73@example.com,+34674869870,28001,Madrid,2024-06-21 16:00,E-bike Ciudad 500,bikes,2079.61,true
+W-100200,Mario Moreno Ortega,mmoreno96@example.org,+34679607249,28400,Collado Villalba,2024-06-23 11:00,Energy gels (box of 12),nutrition,24.68,true
+W-100202, Mario Moreno Ortega ,MMORENO96@EXAMPLE.ORG,,28400,Collado Villalba,2024-06-25 12:00,Gravel bike Aurora GX,bikes,1689.55,true
+W-100113,Noelia García Gutiérrez,NGARCIA92@EXAMPLE.NET,777673562,28230,Las Rozas,2024-06-29 16:00,Chain 11s,components,47.40,true
+W-100087,Paula González López,paula.gonzalez@example.net,691607696,28004,Madrid,2024-06-30 15:00,Helmet Vento,accessories,145.29,false
+W-100436,Óscar Martín Ramírez,Oscar.martin23@example.org,,28100,Alcobendas,2024-07-02 19:00,Road bike Tempo SL,bikes,1914.35,false
+W-100166,Inés Blanco,iblanco80@example.net,698-235-276,28100,Alcobendas,2024-07-10 14:00,Gloves,apparel,33.29,true
+W-100396,Sergio  López Gil, SERGIO.LOPEZ@EXAMPLE.NET,,28020,Madrid,2024-07-18 14:00,Rain jacket,apparel,118.94,true
+W-100124,Clara Rodríguez Jiménez,cjimenez96@example.net,+34 649 574 382,28014,Madrid,2024-07-26 17:00,Front + rear light set,accessories,48.74,false
+W-100458,Paula Rodríguez Marín,paula.rodriguez85@example.net,(+34) 691032402,28045,Madrid,2024-07-28 14:00,Road bike Tempo SL,bikes,2074.78,false
+W-100222, Víctor Ortega Rubio ,victor.ortega20@example.com,686-839-590,28045,Madrid,2024-08-01 14:00,Cassette 11-34,components,76.04,true
+W-100369,IVAN PEREZ RAMIREZ,IVAN.PEREZ79@EXAMPLE.COM,633 17 33 20,28020,Madrid,2024-08-02 13:00,Energy gels (box of 12),nutrition,23.59,true
+W-100414,JAVIER NÚÑEZ MARTÍN,jnunez94@example.net,,28020,Madrid,2024-08-17 19:00,Tyre 700x32 tubeless,components,44.96,false
+W-100042,Ana Gutiérrez Suárez,ana.gutierrez85@example.org,,28001,Madrid,2024-08-18 19:00,Front + rear light set,accessories,51.99,false
+W-100005,Rubén Martínez Martín,RUBEN.MARTINEZ18@EXAMPLE.ORG,,28230,Las Rozas,2024-08-19 11:00,Bottle cage,accessories,10.54,true
+W-100482,Paula Sánchez Blanco,paula.sanchez49@example.net,,28028,Madrid,2024-08-20 11:00,Bottle cage,accessories,10.82,false
+W-100427, Álvaro Alonso Suárez ,alvaro.alonso98@example.org,(+34) 618375253,28045,Madrid,2024-08-21 10:00,Brake pads (pair),components,14.56,false
+W-100397,Sergio López Gil,sergio.lopez@example.net,,28020,Madrid,2024-08-29 17:00,Front + rear light set,accessories,54.97,false
+W-100188, Pilar Jiménez Delgado ,Pjimenez89@example.com,,28028,Madrid,2024-09-03 11:00,Front + rear light set,accessories,49.11,false
+W-100399,LUCIA GONZALEZ MOLINA,lucia.alonso66@example.net ,+34683443500,28015,Madrid,2024-09-04 15:00,Tyre 700x32 tubeless,components,54.13,true
+W-100100,INÉS SÁNCHEZ CASTRO,Ines.sanchez80@example.net,678 68 58 12,28045,Madrid,2024-09-09 18:00,Gloves,apparel,26.32,false
+W-100104,GONZALO JIMENEZ CASTRO,Gjimenez94@example.net,,28028,Madrid,2024-09-12 15:00,Energy gels (box of 12),nutrition,19.06,false
+W-100043,Ana Gutiérrez Suárez,Ana.gutierrez85@example.org,614504919,28001,Madrid,2024-09-23 15:00,Hydration mix,nutrition,19.10,false
+W-100311,Clara Martínez Rubio,clara.martinez@example.com,+34661485666,28004,Madrid,2024-09-27 13:00,Bib shorts,apparel,72.60,false
+W-100382,Mario Suárez Serrano,mario.suarez3@example.com,,28400,Collado Villalba,2024-10-01 19:00,Energy gels (box of 12),nutrition,21.12,false
+W-100206,NURIA NAVARRO MORALES,nnavarro91@example.org,665943148,28020,Madrid,2024-10-06 15:00,Gravel bike Aurora GX,bikes,1636.81,true
+W-100079,Carmen Álvarez Serrano,carmen.alvarez75@example.net,647 55 54 56,28400,Collado Villalba,2024-10-10 13:00,Bib shorts,apparel,112.66,false
+W-100472,Inés Marín Álvarez,imarin97@example.org,0034793892055,28004,Madrid,2024-10-14 18:00,Helmet Vento,accessories,91.86,false
+W-100024,Gonzalo Navarro Jiménez,gonzalo.navarro44@example.com,+34 699 303 847,28009,Madrid,2024-10-24 20:00,Gravel bike Aurora GX,bikes,1291.77,false
+W-100149,ROCIO RODRIGUEZ TORRES,Rrodriguez86@example.org,(+34) 643575060,28009,Madrid,2024-10-25 17:00,Chain 11s,components,32.90,false
+W-100149,ROCIO RODRIGUEZ TORRES,Rrodriguez86@example.org,(+34) 643575060,28009,Madrid,2024-10-25 17:00,Chain 11s,components,32.90,false
+W-100421,Pilar Delgado Castro,pdelgado99@example.org,+34663037865,28020,Madrid,2024-10-26 18:00,Hydration mix,nutrition,21.84,true
+W-100029, Nuria Delgado Hernández ,ndelgado80@example.com,,28020,Madrid,2024-10-28 13:00,Gravel bike Aurora GX,bikes,1795.25,false
+W-100415,JAVIER NUNEZ MARTIN,JNUNEZ94@EXAMPLE.NET,,28020,Madrid,2024-10-29 14:00,Hydration mix,nutrition,15.23,false
+W-100044,Ana Gutiérrez Suárez,ana.gutierrez85@example.org,(+34) 614504919,28001,Madrid,2024-10-30 10:00,Bottle cage,accessories,18.42,false
+W-100406,Jorge Sánchez Díaz,JORGE.SANCHEZ49@EXAMPLE.COM,0034604101352,28028,Madrid,2024-11-04 13:00,Helmet Vento,accessories,90.08,true
+W-100231,ÁLVARO MORENO GUTIÉRREZ,,619-172-807,28400,Collado Villalba,2024-11-04 14:00,Bottle cage,accessories,17.26,true
+W-100103,GONZALO JIMENEZ CASTRO,GJIMENEZ94@EXAMPLE.NET ,,28028,Madrid,2024-11-08 14:00,Helmet Vento,accessories,126.82,false
+W-100225,Íñigo  Molina Sánchez,inigo.molina@example.org,,28009,Madrid,2024-11-08 19:00,Rain jacket,apparel,135.32,false
+W-100117,Pablo Jimenez Romero,pjimenez76@example.net,,28020,Madrid,2024-11-09 17:00,Front + rear light set,accessories,42.25,true
+W-100215,Íñigo  Romero Delgado,IROMERO83@EXAMPLE.NET,+34 631 290 690,28001,Madrid,2024-11-19 10:00,Chain 11s,components,48.07,false
+W-100052,ROCÍO SUÁREZ GÓMEZ,rocio.suarez49@example.net,,28850,Torrejón de Ardoz,2024-11-20 14:00,Chain 11s,components,37.40,false
+W-100201,Mario Moreno Ortega, MMORENO96@EXAMPLE.ORG,,28400,Collado Villalba,2024-11-20 16:00,Road bike Tempo SL,bikes,1713.14,false
+W-100144,ANA ORTEGA GIL,ana.ortega@example.net,,28007,Madrid,2024-11-22 14:00,Gravel bike Aurora GX,bikes,1296.74,true
+W-100389,Raúl Gómez,RAUL.GOMEZ@EXAMPLE.COM,664-289-298,28009,Madrid,2024-11-23 12:00,Tyre 700x32 tubeless,components,39.58,false
+W-100228,PAULA ORTIZ MORALES,PAULA.ORTIZ41@EXAMPLE.COM,0034684640184,28007,Madrid,2024-11-25 19:00,Helmet Vento,accessories,140.98,false
+W-100096,Carmen Serrano,Carmen.serrano@example.org,691 70 13 17,28220,Majadahonda,2024-11-26 13:00,Chain 11s,components,29.40,false
+W-100392,LUCIA DOMINGUEZ DOMINGUEZ,LUCIA.DOMINGUEZ34@EXAMPLE.ORG,,28045,Madrid,2024-12-05 11:00,Rain jacket,apparel,89.05,false
+W-100331,Elena  Moreno Ramos,Emoreno83@example.org,625 73 36 78,28020,Madrid,2024-12-12 20:00,Gloves,apparel,33.44,true
+W-100435,Pablo  Moreno Romero,pablo.moreno@example.com,602 81 67 08,28009,Madrid,2024-12-19 11:00,Energy gels (box of 12),nutrition,25.64,false
+W-100190,Ana Sanz Alonso,ana.sanz50@example.net,,28015,Madrid,2024-12-20 11:00,Gravel bike Aurora GX,bikes,1787.09,true
+W-100420,PAULA RAMIREZ RUIZ,PRAMIREZ77@EXAMPLE.ORG,,28020,Madrid,2024-12-20 16:00,Gravel bike Aurora GX,bikes,1537.41,true
+W-100122,Rocio Sanz Gomez,ROCIO.SANZ87@EXAMPLE.NET,0034672384235,28007,Madrid,2024-12-22 10:00,Helmet Vento,accessories,88.38,false
+W-100422,Raúl  Romero Moreno,raul.romero87@example.com,(+34) 653231293,28007,Madrid,2024-12-26 11:00,Front + rear light set,accessories,42.05,false
+W-100355,Pablo Torres Ruiz,PABLO.TORRES38@EXAMPLE.COM,632 25 72 56,28850,Torrejón de Ardoz,2024-12-27 11:00,Bottle cage,accessories,10.88,false
+W-100146,Ana Ortega Gil,ANA.ORTEGA@EXAMPLE.NET,,28007,Madrid,2024-12-28 20:00,Bottle cage,accessories,18.79,false
+W-100360,Lucía Sánchez Núñez,lucia.sanchez10@example.com,,28007,Madrid,2024-12-30 18:00,Hydration mix,nutrition,18.70,false
+W-100424,Lucía Ortega,Lortega94@example.net,,28850,Torrejón de Ardoz,2025-01-09 17:00,Energy gels (box of 12),nutrition,25.46,true
+W-100270,Carmen Molina Ruiz,Carmen.molina64@example.com,+34605529599,28012,Madrid,2025-01-10 12:00,Gloves,apparel,26.10,true
+W-100270,Carmen Molina Ruiz,Carmen.molina64@example.com,+34605529599,28012,Madrid,2025-01-10 12:00,Gloves,apparel,26.10,true
+W-100391,Lucía Domínguez Domínguez,lucia.dominguez34@example.org ,694-581-820,28045,Madrid,2025-01-11 13:00,E-bike Ciudad 500,bikes,2533.69,true
+W-100266, Iván Gil Delgado ,igil70@example.net,,28001,Madrid,2025-01-15 20:00,Brake pads (pair),components,19.85,true
+W-100413,JAVIER NÚÑEZ MARTÍN,jnunez94@example.net,0034637246602,28020,Madrid,2025-01-21 19:00,Cassette 11-34,components,97.52,true
+W-100380,Alvaro Alonso Alonso,ALVARO.ALONSO95@EXAMPLE.COM,,28020,Madrid,2025-01-22 12:00,Energy gels (box of 12),nutrition,21.97,true
+W-100102,Begoña Gil,BEGONA.GIL52@EXAMPLE.ORG,693-483-118,28230,Las Rozas,2025-01-24 13:00,Cassette 11-34,components,98.79,true
+W-100110,Ainhoa Díaz Delgado,adiaz70@example.com,,28220,Majadahonda,2025-01-28 19:00,E-bike Ciudad 500,bikes,2397.07,true
+W-100419,PAULA RAMÍREZ RUIZ,pramirez77@example.org,(+34) 602461092,28020,Madrid,2025-02-03 14:00,E-bike Ciudad 500,bikes,2011.93,true
+W-100417,Pablo Díaz Domínguez,pablo.diaz@example.net,,28230,Las Rozas,2025-02-05 10:00,Chain 11s,components,39.61,false
+W-100115,NOELIA GARCÍA GUTIÉRREZ,ngarcia92@example.net,+34777673562,28230,Las Rozas,2025-02-05 18:00,Gloves,apparel,27.56,true
+W-100468,Ana Vázquez,avazquez85@example.net,(+34) 760598789,28220,Majadahonda,2025-02-07 19:00,Energy gels (box of 12),nutrition,20.43,false
+W-100295,Alvaro Garcia Moreno,agarcia88@example.org,617644615,28014,Madrid,2025-02-10 16:00,Cassette 11-34,components,81.85,false
+W-100101,Inés Sánchez Castro,Ines.sanchez80@example.net,,28045,Madrid,2025-02-12 17:00,Gloves,apparel,36.19,true
+W-100351,Elena García Torres,elena.garcia@example.org,,28400,Collado Villalba,2025-02-15 14:00,E-bike Ciudad 500,bikes,2610.54,false
+W-100485,Hugo Nunez Gil,Hugo.nunez@example.com ,+34754014487,28001,Madrid,2025-02-15 17:00,Cassette 11-34,components,79.18,true
+W-100457,Ana Martín Delgado,ana.delgado@example.org,+34 630 660 272,28850,Torrejón de Ardoz,2025-02-18 13:00,Energy gels (box of 12),nutrition,19.49,false
+W-100275,Raúl  Rubio Navarro,rrubio74@example.com ,,28007,Madrid,2025-02-20 14:00,Hydration mix,nutrition,20.31,false
+W-100121,Rocío Sanz Gómez,rocio.sanz87@example.net,,28007,Madrid,2025-02-22 16:00,Front + rear light set,accessories,74.84,false
+W-100403,Adrián Gutiérrez Ortiz,agutierrez97@example.net,0034655130930,28014,Madrid,2025-02-25 15:00,Helmet Vento,accessories,100.22,false
+W-100307,María Martín Pérez,mmartin98@example.org,673-441-605,28230,Las Rozas,2025-02-26 14:00,Brake pads (pair),components,14.36,true
+W-100284,Marta  Rubio Blanco,marta.rubio@example.org,,28230,Las Rozas,2025-03-01 11:00,E-bike Ciudad 500,bikes,2287.88,false
+W-100116,Rocío Martín Vázquez,rmartin79@example.net,+34 699 738 201,28028,Madrid,2025-03-19 16:00,Tyre 700x32 tubeless,components,39.24,false
+W-100184,Rocío Castro Suárez,rocio.castro@example.net,,28007,Madrid,2025-03-21 15:00,Road bike Tempo SL,bikes,1599.26,false
+W-100260,Pablo Serrano López,pablo.serrano@example.net,+34 689 358 270,28400,Collado Villalba,2025-03-22 15:00,Hydration mix,nutrition,14.00,true
+W-100093,JAVIER MARTIN MORALES,jmartin82@example.com,,28004,Madrid,2025-03-26 11:00,Chain 11s,components,45.94,true
+W-100440,Jesús Rodríguez Molina,Jrodriguez97@example.net,+34 731 268 980,28045,Madrid,2025-03-29 10:00,Tyre 700x32 tubeless,components,50.28,false
+W-100440,Jesús Rodríguez Molina,Jrodriguez97@example.net,+34 731 268 980,28045,Madrid,2025-03-29 10:00,Tyre 700x32 tubeless,components,50.28,false
+W-100125,JAVIER SANCHEZ MARIN,JAVIER.SANCHEZ98@EXAMPLE.NET,0034677813786,28045,Madrid,2025-03-30 14:00,Hydration mix,nutrition,20.26,true
+W-100007,Rocio Rodriguez Ortiz,Rrodriguez88@example.com,659410304,28230,Las Rozas,2025-04-02 13:00,Bib shorts,apparel,110.10,false
+W-100126,Sergio Jimenez Delgado,sergio.jimenez@example.org,+34 611 329 076,28014,Madrid,2025-04-03 10:00,Gloves,apparel,36.47,true
+W-100183,Rocio Castro Suarez,rocio.castro@example.net,,28007,Madrid,2025-04-05 13:00,Helmet Vento,accessories,98.33,false
+W-100393,Ruben Delgado Navarro,rdelgado83@example.com,,28014,Madrid,2025-04-09 11:00,Rain jacket,apparel,139.63,false
+W-100137,Rubén González Blanco,ruben.gonzalez20@example.com,755 38 47 60,28020,Madrid,2025-04-20 12:00,Tyre 700x32 tubeless,components,54.68,false
+W-100347,Pablo Gil Ortiz,pablo.gil68@example.com,753-526-037,28020,Madrid,2025-04-25 10:00,Tyre 700x32 tubeless,components,42.69,false
+W-100291,Rocio Gutierrez Romero,rocio.gutierrez3@example.net,,28045,Madrid,2025-04-27 14:00,Cassette 11-34,components,87.48,true
+W-100047,MARTINA RAMIREZ MORENO,martina.ramirez@example.com,685 67 61 27,28014,Madrid,2025-04-29 17:00,Chain 11s,components,38.44,false
+W-100229,Paula Ortiz Morales,paula.ortiz41@example.com,684 64 01 84,28007,Madrid,2025-04-30 14:00,Road bike Tempo SL,bikes,1918.77,false
+W-100388,RAUL GOMEZ SANZ,,664-289-298,28009,Madrid,2025-05-04 12:00,Cassette 11-34,components,98.86,false
+W-100226,PAULA ORTIZ MORALES,paula.ortiz41@example.com,,28007,Madrid,2025-05-04 14:00,Helmet Vento,accessories,129.79,true
+W-100022,Gonzalo Navarro Jiménez,gonzalo.navarro44@example.com,+34699303847,28009,Madrid,2025-05-08 16:00,Rain jacket,apparel,125.09,true
+W-100045,MARTINA RAMÍREZ MORENO,Martina.ramirez@example.com,685 67 61 27,28014,Madrid,2025-05-08 20:00,Brake pads (pair),components,15.72,false
+W-100006,Rocío Rodríguez Ortiz,rrodriguez88@example.com,,28230,Las Rozas,2025-05-11 16:00,Front + rear light set,accessories,40.92,true
+W-100006,Rocío Rodríguez Ortiz,rrodriguez88@example.com,,28230,Las Rozas,2025-05-11 16:00,Front + rear light set,accessories,40.92,true
+W-100123,CLARA RODRÍGUEZ JIMÉNEZ, CLARA.RODRIGUEZ99@EXAMPLE.COM,+34 649 574 382,28014,Madrid,2025-05-11 19:00,Energy gels (box of 12),nutrition,24.13,true
+W-100452,Sergio Romero Rodríguez,Sergio.romero82@example.com ,+34774878851,28028,Madrid,2025-05-13 15:00,Bottle cage,accessories,15.47,false
+W-100350,ELENA GARCÍA TORRES,elena.garcia@example.org,,28400,Collado Villalba,2025-05-15 11:00,Brake pads (pair),components,16.10,false
+W-100158,Hugo  Gómez Fernández,hgomez83@example.org,,28020,Madrid,2025-05-17 14:00,Cassette 11-34,components,59.92,false
+W-100334,JESÚS LÓPEZ RUIZ,jesus.lopez@example.com ,695-763-987,28400,Collado Villalba,2025-05-17 19:00,Gravel bike Aurora GX,bikes,1502.48,false
+W-100423,Lucía Ortega López,lortega94@example.net,,28850,Torrejón de Ardoz,2025-05-23 16:00,Energy gels (box of 12),nutrition,20.26,true
+W-100423,Lucía Ortega López,lortega94@example.net,,28850,Torrejón de Ardoz,2025-05-23 16:00,Energy gels (box of 12),nutrition,20.26,true
+W-100051,ROCÍO SUÁREZ GÓMEZ,ROCIO.SUAREZ49@EXAMPLE.NET ,,28850,Torrejón de Ardoz,2025-05-25 19:00,E-bike Ciudad 500,bikes,2475.76,true
+W-100064, Pablo Gómez Martínez ,pablo.gomez@example.net,,28020,Madrid,2025-05-28 16:00,Gloves,apparel,20.50,true
+W-100390,LUCÍA DOMÍNGUEZ DOMÍNGUEZ,lucia.dominguez34@example.org,694-581-820,28045,Madrid,2025-06-05 12:00,Bib shorts,apparel,89.67,false
+W-100058,Rocío Pérez Gil, rperez86@example.com,716514141,28015,Madrid,2025-06-13 11:00,Rain jacket,apparel,101.05,true
+W-100048,Begoña Muñoz Morales,Begona.munoz@example.net,,28004,Madrid,2025-06-24 10:00,Bottle cage,accessories,9.40,false
+W-100026,Jorge López Ramos,jlopez70@example.org,0034690610504,28850,Torrejón de Ardoz,2025-06-28 10:00,Cassette 11-34,components,78.13,true
+W-100269,Carmen Molina Ruiz,carmen.molina64@example.com,+34 605 529 599,28012,Madrid,2025-06-29 13:00,Cassette 11-34,components,88.08,false
+W-100337,RUBÉN VÁZQUEZ HERNÁNDEZ,ruben.hernandez@example.com,+34673025120,28220,Majadahonda,2025-07-04 18:00,Bottle cage,accessories,12.18,false
+W-100194,Pilar Sanz Suárez,psanz81@example.com,,28850,Torrejón de Ardoz,2025-07-05 17:00,Energy gels (box of 12),nutrition,18.30,false
+W-100300,Javier Fernandez Dominguez,javier.fernandez@example.com,0034693674643,28400,Collado Villalba,2025-07-06 16:00,Gloves,apparel,37.88,false
+W-100333, Jesús López Ruiz ,jesus.lopez@example.com,,28400,Collado Villalba,2025-07-10 13:00,Cassette 11-34,components,95.95,true
+W-100278,Julia Álvarez Gómez,Julia.gomez@example.net,0034666497255,28001,Madrid,2025-07-13 10:00,Helmet Vento,accessories,92.87,false
+W-100298,Ana Pérez Martínez,AMARTINEZ94@EXAMPLE.NET ,+34 608 411 277,28028,Madrid,2025-07-24 10:00,Bottle cage,accessories,13.56,false
+W-100250,Pablo Moreno Marín, pablo.moreno@example.org,607-054-824,28004,Madrid,2025-07-30 11:00,Tyre 700x32 tubeless,components,55.22,true
+W-100025,Jorge López Ramos,jlopez70@example.org,690610504,28850,Torrejón de Ardoz,2025-07-30 20:00,Rain jacket,apparel,132.94,false
+W-100475,Mario Ramírez,Mramirez81@example.com,+34 671 112 162,28045,Madrid,2025-07-30 20:00,Brake pads (pair),components,22.87,false
+W-100274,Raul Rubio Navarro,RRUBIO74@EXAMPLE.COM,,28007,Madrid,2025-07-31 16:00,Tyre 700x32 tubeless,components,43.02,false
+W-100407,Ines Serrano Diaz,INES.SERRANO@EXAMPLE.ORG ,0034660064118,28028,Madrid,2025-08-02 11:00,Brake pads (pair),components,14.08,false
+W-100371,IVÁN PÉREZ RAMÍREZ,IVAN.PEREZ79@EXAMPLE.COM,(+34) 633173320,28020,Madrid,2025-08-06 12:00,Helmet Vento,accessories,124.95,false
+W-100395,SERGIO LÓPEZ GIL,sergio.lopez@example.net,0034756390084,28020,Madrid,2025-08-07 14:00,Hydration mix,nutrition,20.83,false
+W-100296, Álvaro García Moreno ,ALVARO.MORENO2@EXAMPLE.COM,+34617644615,28014,Madrid,2025-08-11 13:00,Hydration mix,nutrition,14.88,false
+W-100108,Ainhoa Díaz Delgado,adiaz70@example.com,,28220,Majadahonda,2025-08-15 18:00,Brake pads (pair),components,18.20,false
+W-100481, Lucía Sánchez Ruiz , Lucia.sanchez90@example.com,772392956,28004,Madrid,2025-08-20 13:00,Helmet Vento,accessories,96.35,false
+W-100370,Iván Pérez Ramírez,ivan.perez79@example.com,633173320,28020,Madrid,2025-08-21 15:00,Bottle cage,accessories,14.91,true
+W-100356,Pablo Torres Ruiz,Pablo.torres38@example.com,632 25 72 56,28850,Torrejón de Ardoz,2025-08-25 13:00,Tyre 700x32 tubeless,components,45.69,true
+W-100408,Inés Serrano Díaz,ines.serrano@example.org,,28028,Madrid,2025-08-26 20:00,Rain jacket,apparel,137.41,false
+W-100191,Marta López Ramírez,mlopez74@example.com,,28014,Madrid,2025-09-03 12:00,Tyre 700x32 tubeless,components,50.57,true
+W-100312,María Rubio Molina,Mrubio89@example.net ,,28850,Torrejón de Ardoz,2025-09-27 10:00,Energy gels (box of 12),nutrition,23.34,false
+W-100063,Pablo Gómez Martínez,Pablo.gomez@example.net,693-401-153,28020,Madrid,2025-10-04 11:00,Rain jacket,apparel,152.84,false
+W-100147,ANA ORTEGA GIL, ana.ortega@example.net,,28007,Madrid,2025-10-11 15:00,Road bike Tempo SL,bikes,1841.78,true
+W-100358,Íñigo Sanz Alonso,inigo.sanz13@example.com,,28012,Madrid,2025-10-13 12:00,Hydration mix,nutrition,14.41,false
+W-100358,Íñigo Sanz Alonso,inigo.sanz13@example.com,,28012,Madrid,2025-10-13 12:00,Hydration mix,nutrition,14.41,false
+W-100213,Gonzalo Navarro Hernández,GNAVARRO80@EXAMPLE.COM,669285230,28100,Alcobendas,2025-10-13 15:00,Brake pads (pair),components,17.59,false
+W-100066, María Fernández Suárez ,maria.fernandez@example.com,656-178-006,28012,Madrid,2025-10-17 14:00,Hydration mix,nutrition,20.69,false
+W-100018,Rocío Álvarez Marín,ROCIO.ALVAREZ29@EXAMPLE.COM,,28220,Majadahonda,2025-10-18 20:00,Bottle cage,accessories,13.76,false
+W-100416,Pablo Díaz Domínguez,pablo.diaz@example.net,,28230,Las Rozas,2025-10-20 14:00,Hydration mix,nutrition,14.45,false
+W-100277,Julia Álvarez Gómez,Julia.alvarez@example.net,+34 666 497 255,28001,Madrid,2025-11-03 19:00,Rain jacket,apparel,140.99,false
+W-100444,Íñigo Ruiz Martín,inigo.ruiz74@example.com,0034623397603,28004,Madrid,2025-11-16 13:00,Road bike Tempo SL,bikes,2479.27,false
+W-100076,Elena Sanz Suárez,esanz94@example.net,677-433-201,28020,Madrid,2025-11-16 14:00,Bib shorts,apparel,84.02,true
+W-100297, Ana Pérez Martínez ,ana.perez1@example.net,0034608411277,28028,Madrid,2025-11-16 18:00,Gravel bike Aurora GX,bikes,1661.43,false
+W-100232,Sofía Martín Pérez,smartin81@example.com,,28045,Madrid,2025-11-18 14:00,Chain 11s,components,40.77,false
+W-100211,LAURA MOLINA SÁNCHEZ,laura.molina@example.net,+34 640 041 995,28220,Majadahonda,2025-11-18 20:00,Front + rear light set,accessories,59.05,false
+W-100151,Lucía Domínguez Sanz,ldominguez90@example.org,+34 701 173 386,28220,Majadahonda,2025-11-20 18:00,Gravel bike Aurora GX,bikes,1312.56,false
+W-100412,Javier Nunez Martin,JNUNEZ94@EXAMPLE.NET,637 24 66 02,28020,Madrid,2025-11-22 12:00,Hydration mix,nutrition,15.72,true
+W-100163,Julia  Ruiz Blanco,JRUIZ86@EXAMPLE.NET,,28100,Alcobendas,2025-11-23 11:00,Hydration mix,nutrition,19.96,true
+W-100164,Pablo  Molina Alonso,PMOLINA80@EXAMPLE.NET ,650-663-436,28028,Madrid,2025-11-27 15:00,Cassette 11-34,components,83.56,true
+W-100461,María García Delgado,MARIA.GARCIA@EXAMPLE.NET,,28015,Madrid,2025-11-30 11:00,Chain 11s,components,39.01,false
+W-100234,Sofia Martin Perez, smartin81@example.com,702-075-909,28045,Madrid,2025-11-30 18:00,Tyre 700x32 tubeless,components,43.91,false
+W-100168,Pablo González Muñoz,PABLO.GONZALEZ@EXAMPLE.ORG,+34 600 306 376,28020,Madrid,2025-12-01 10:00,Bottle cage,accessories,16.14,false
+W-100181,Ivan Ramos Martinez,ivan.ramos@example.org,660 90 66 48,28009,Madrid,2025-12-02 15:00,Rain jacket,apparel,123.69,false
+W-100387,NURIA JIMENEZ CASTRO,Njimenez95@example.com ,,28400,Collado Villalba,2025-12-02 18:00,Gravel bike Aurora GX,bikes,1589.62,true
+W-100328,ADRIAN MARTIN MORALES,amartin98@example.net,,28007,Madrid,2025-12-04 10:00,Gloves,apparel,34.02,true
+W-100140,Tomás Hernández Torres,TOMAS.HERNANDEZ@EXAMPLE.NET,,28012,Madrid,2025-12-05 16:00,Front + rear light set,accessories,42.63,true
+W-100255,NOELIA MOLINA ALONSO,noelia.molina11@example.org ,,28230,Las Rozas,2025-12-08 19:00,E-bike Ciudad 500,bikes,2333.21,true
+W-100357,ÍÑIGO SANZ ALONSO, inigo.sanz13@example.com,0034678516022,28012,Madrid,2025-12-09 10:00,Rain jacket,apparel,139.55,false
+W-100359,Diego Gutiérrez,DGUTIERREZ80@EXAMPLE.NET ,,28400,Collado Villalba,2025-12-09 16:00,Cassette 11-34,components,87.78,false
+W-100246,Rubén Ortega Domínguez,ruben.ortega88@example.com,,28015,Madrid,2025-12-12 13:00,E-bike Ciudad 500,bikes,2024.31,true
+W-100061,ÍÑIGO ROMERO LÓPEZ,iromero97@example.org ,,28020,Madrid,2025-12-12 14:00,Gloves,apparel,26.07,false
+W-100251,Ainhoa Sanz Sanz,ainhoa.sanz@example.net,679-798-223,28001,Madrid,2025-12-12 14:00,Bottle cage,accessories,15.27,true
+W-100290,Clara Delgado Serrano,Cdelgado75@example.org,619-215-800,28020,Madrid,2025-12-13 16:00,Energy gels (box of 12),nutrition,24.11,false
+W-100327,Martina Romero García,Martina.romero@example.net,,28004,Madrid,2025-12-16 14:00,Helmet Vento,accessories,100.61,true
+W-100459, Paula Rodríguez Marín ,paula.marin@example.org,+34691032402,28045,Madrid,2025-12-20 20:00,Front + rear light set,accessories,59.58,false
+W-100156,Jesús Marín Vázquez,jesus.marin@example.org,648-998-306,28400,Collado Villalba,2025-12-21 10:00,Tyre 700x32 tubeless,components,43.52,true
+W-100060,ÍÑIGO ROMERO LÓPEZ,Iromero97@example.org,,28020,Madrid,2025-12-26 10:00,Gloves,apparel,25.60,true
+W-100372,PILAR GARCIA HERNANDEZ,Pilar.garcia9@example.org,(+34) 737383213,28001,Madrid,2025-12-26 16:00,Gravel bike Aurora GX,bikes,1803.27,false
+W-100321,Pilar Muñoz Romero, PILAR.MUNOZ64@EXAMPLE.COM,,28009,Madrid,2025-12-27 14:00,Chain 11s,components,41.34,false
+W-100253,Noelia Molina Alonso,noelia.molina11@example.org ,630-918-057,28230,Las Rozas,2025-12-27 20:00,Tyre 700x32 tubeless,components,43.85,false
+W-100098,Jesus Marin Sanchez,jesus.marin90@example.org,,28012,Madrid,2025-12-28 17:00,Energy gels (box of 12),nutrition,23.98,false
+W-100070,CLARA RAMIREZ ROMERO,CLARA.RAMIREZ@EXAMPLE.COM,,28012,Madrid,2025-12-29 11:00,Helmet Vento,accessories,99.33,true
+W-100214, María Fernández Muñoz , mfernandez95@example.com,,28012,Madrid,2025-12-30 16:00,Road bike Tempo SL,bikes,2041.12,true
+W-100136,Ruben Gonzalez Blanco,ruben.gonzalez20@example.com,,28020,Madrid,2025-12-30 20:00,Gloves,apparel,26.45,false
+W-100261,Sofía  Ramírez Ortega,SOFIA.RAMIREZ84@EXAMPLE.NET,,28220,Majadahonda,2026-01-01 12:00,Front + rear light set,accessories,44.98,false
+W-100203,Jorge Rodríguez Blanco,jorge.rodriguez38@example.org,634043275,28220,Majadahonda,2026-01-03 17:00,Road bike Tempo SL,bikes,1734.98,false
+W-100377,Laura Suárez Muñoz,laura.suarez78@example.com,+34 603 931 009,28045,Madrid,2026-01-05 12:00,Energy gels (box of 12),nutrition,23.70,true
+W-100131,Carmen Sanz Sánchez,csanz86@example.com,646-359-164,28004,Madrid,2026-01-05 16:00,Bottle cage,accessories,9.95,false
+W-100437,Sofía Rodríguez Rubio,sofia.rodriguez@example.org,,28028,Madrid,2026-01-05 20:00,Gloves,apparel,22.75,true
+W-100445,Martina Torres Perez,MARTINA.TORRES13@EXAMPLE.COM,,28220,Majadahonda,2026-01-08 15:00,Gloves,apparel,34.44,false
+W-100218,Raúl Suárez Sanz,RSUAREZ72@EXAMPLE.COM,0034620886756,28007,Madrid,2026-01-08 19:00,Gravel bike Aurora GX,bikes,1292.77,true
+W-100400,Álvaro Gutiérrez Martín,Agutierrez80@example.org,,28009,Madrid,2026-01-09 11:00,E-bike Ciudad 500,bikes,2430.45,false
+W-100310,Víctor Suárez Núñez, Vsuarez72@example.com,621-845-441,28045,Madrid,2026-01-09 18:00,E-bike Ciudad 500,bikes,2333.74,true
+W-100411,SOFIA JIMENEZ NAVARRO,sofia.jimenez36@example.org,,28028,Madrid,2026-01-09 18:00,Tyre 700x32 tubeless,components,41.71,false
+W-100443,ÍÑIGO RUIZ MARTÍN,,(+34) 623397603,28004,Madrid,2026-01-12 16:00,Tyre 700x32 tubeless,components,44.18,false
+W-100160, Elena Moreno Díaz ,elena.moreno@example.net,676608918,28001,Madrid,2026-01-12 17:00,Helmet Vento,accessories,113.24,false
+W-100343,Sergio Rubio Ramírez,sergio.rubio@example.org,607-765-202,28020,Madrid,2026-01-12 17:00,Bottle cage,accessories,12.63,true
+W-100439,Sofía Rodríguez Rubio,sofia.rodriguez@example.org,682-437-067,28028,Madrid,2026-01-12 17:00,Helmet Vento,accessories,141.54,false
+W-100365,INES NAVARRO HERNANDEZ, ines.navarro@example.net,+34 651 757 441,28850,Torrejón de Ardoz,2026-01-15 12:00,Hydration mix,nutrition,15.57,false
+W-100176,Tomás González Rubio,tomas.gonzalez@example.com,,28015,Madrid,2026-01-15 13:00,Energy gels (box of 12),nutrition,19.30,false
+W-100012,Inés Ruiz Blanco,iruiz94@example.org ,+34686605052,28007,Madrid,2026-01-16 15:00,Chain 11s,components,45.83,false
+W-100245,Rubén Ortega Domínguez,ruben.ortega88@example.com,,28015,Madrid,2026-01-16 18:00,Front + rear light set,accessories,68.08,false
+W-100159,ELENA MORENO DÍAZ,Elena.moreno@example.net,,28001,Madrid,2026-01-26 10:00,Energy gels (box of 12),nutrition,23.49,false
+W-100442,Íñigo Ruiz Martín,INIGO.RUIZ74@EXAMPLE.COM ,0034623397603,28004,Madrid,2026-01-26 19:00,Tyre 700x32 tubeless,components,51.31,true
+W-100192,MARTA LÓPEZ RAMÍREZ, Mlopez74@example.com,,28014,Madrid,2026-01-30 11:00,Bottle cage,accessories,12.47,false
+W-100075,Elena Sanz Suárez,esanz94@example.net,+34 677 433 201,28020,Madrid,2026-01-31 17:00,Hydration mix,nutrition,21.08,false
+W-100431,Irene Domínguez Domínguez,idominguez81@example.com,+34668626656,28230,Las Rozas,2026-02-02 10:00,Road bike Tempo SL,bikes,1906.46,false
+W-100484,Pilar Alonso Castro,PALONSO93@EXAMPLE.NET,0034790069964,28220,Majadahonda,2026-02-02 11:00,Bib shorts,apparel,75.19,true
+W-100256,Pablo Navarro Nunez,pablo.navarro@example.com,677 84 24 76,28007,Madrid,2026-02-03 13:00,Bib shorts,apparel,74.37,true
+W-100068,Daniel Delgado Ortiz,Daniel.delgado18@example.com,,28009,Madrid,2026-02-04 13:00,Tyre 700x32 tubeless,components,58.60,false
+W-100219,Andrés Ortega Delgado,andres.ortega77@example.com,629083982,28012,Madrid,2026-02-04 18:00,Tyre 700x32 tubeless,components,46.18,false
+W-100263,Sofía Ramírez Ortega,sofia.ramirez84@example.net,0034679227835,28220,Majadahonda,2026-02-04 19:00,E-bike Ciudad 500,bikes,2146.15,false
+W-100364,Marta Martín Vázquez,marta.martin@example.com,,28100,Alcobendas,2026-02-07 16:00,Bib shorts,apparel,74.19,false
+W-100320,Pilar Muñoz,Pilar.munoz64@example.com,,28009,Madrid,2026-02-09 14:00,Brake pads (pair),components,14.50,false
+W-100138,Tomas Hernandez Torres, tomas.hernandez@example.net,,28012,Madrid,2026-02-10 12:00,Energy gels (box of 12),nutrition,25.82,false
+W-100154,Paula Morales Jiménez,PAULA.MORALES@EXAMPLE.COM ,715 88 70 94,28014,Madrid,2026-02-12 13:00,E-bike Ciudad 500,bikes,2552.47,false
+W-100462,Irene García González,IGARCIA71@EXAMPLE.NET,,28009,Madrid,2026-02-13 18:00,Front + rear light set,accessories,41.66,true
+W-100179,Tomás García Morales,tomas.garcia3@example.com,718085657,28009,Madrid,2026-02-15 15:00,Helmet Vento,accessories,146.63,false
+W-100480,Marta Fernández Castro,marta.fernandez@example.org,0034647176192,28001,Madrid,2026-02-16 14:00,Tyre 700x32 tubeless,components,42.49,false
+W-100035,Julia Vázquez Díaz,JULIA.VAZQUEZ@EXAMPLE.NET,688873156,28020,Madrid,2026-02-17 12:00,Cassette 11-34,components,79.67,false
+W-100238, Víctor Sanz Molina ,victor.sanz5@example.com,,28400,Collado Villalba,2026-02-17 15:00,Tyre 700x32 tubeless,components,45.92,false
+W-100258,Hugo Muñoz,hugo.munoz38@example.net,,28009,Madrid,2026-02-20 17:00,Bib shorts,apparel,90.35,false
+W-100040,MARÍA GONZÁLEZ FERNÁNDEZ,maria.gonzalez12@example.net,+34605495163,28001,Madrid,2026-02-21 16:00,Gravel bike Aurora GX,bikes,1643.52,false
+W-100175,Tomás González Rubio, tomas.gonzalez@example.com,,28015,Madrid,2026-02-22 10:00,Bib shorts,apparel,69.82,true
+W-100342,Sergio Rubio Ramirez,sergio.rubio@example.org,,28020,Madrid,2026-02-22 17:00,Chain 11s,components,42.15,true
+W-100489,Sofía Ramírez,sofia.ramirez@example.org,,28009,Madrid,2026-02-22 17:00,Hydration mix,nutrition,16.47,false
+W-100404,Noelia Gutiérrez Ramos,noelia.gutierrez73@example.org,694-265-041,28004,Madrid,2026-02-24 11:00,Bib shorts,apparel,122.43,true
+W-100454,SERGIO ROMERO RODRÍGUEZ,Sergio.romero82@example.com,774 87 88 51,28028,Madrid,2026-02-24 15:00,Hydration mix,nutrition,18.13,true
+W-100363,MARTA MARTÍN VÁZQUEZ,Marta.martin@example.com,+34608185391,28100,Alcobendas,2026-02-26 10:00,Rain jacket,apparel,111.89,true
+W-100279,Rocío Rubio Suárez,ROCIO.RUBIO19@EXAMPLE.ORG,625-466-611,28220,Majadahonda,2026-02-26 18:00,Bottle cage,accessories,10.39,true
+W-100017,MARTA PEREZ TORRES,Marta.perez@example.com,+34 602 143 168,28001,Madrid,2026-03-01 19:00,Road bike Tempo SL,bikes,1888.07,false
+W-100464,Jorge Navarro Gutierrez,jorge.navarro77@example.org,+34631602173,28400,Collado Villalba,2026-03-01 19:00,Energy gels (box of 12),nutrition,20.59,false
+W-100097,Jesús  Marín Sánchez,Jesus.marin90@example.org,(+34) 614344098,28012,Madrid,2026-03-02 11:00,Brake pads (pair),components,20.17,false
+W-100479,Marta Fernández Castro,marta.fernandez@example.org,,28001,Madrid,2026-03-05 10:00,Hydration mix,nutrition,14.69,false
+W-100157,Jesús Marín Vázquez,Jesus.marin@example.org,,28400,Collado Villalba,2026-03-08 14:00,Hydration mix,nutrition,15.42,true
+W-100376,Laura Suárez,Laura.suarez78@example.com,,28045,Madrid,2026-03-08 18:00,Road bike Tempo SL,bikes,1782.37,true
+W-100447,Noelia Alonso Sánchez,noelia.sanchez@example.com ,+34 683 725 426,28230,Las Rozas,2026-03-09 10:00,Helmet Vento,accessories,132.95,true
+W-100212, Sergio Rodríguez Díaz ,srodriguez76@example.net,(+34) 685819267,28020,Madrid,2026-03-09 17:00,Energy gels (box of 12),nutrition,23.35,true
+W-100367,Inés Navarro Hernández,ines.navarro@example.net,,28850,Torrejón de Ardoz,2026-03-09 19:00,Gravel bike Aurora GX,bikes,1851.33,false
+W-100205,Jorge Rodríguez Blanco,Jorge.rodriguez38@example.org,,28220,Majadahonda,2026-03-09 20:00,Bottle cage,accessories,14.10,true
+W-100249,Víctor  Pérez Delgado,VPEREZ95@EXAMPLE.ORG,+34642554937,28100,Alcobendas,2026-03-11 14:00,Energy gels (box of 12),nutrition,25.19,true
+W-100293,Diego  Gil Torres,dgil77@example.net,0034685058455,28220,Majadahonda,2026-03-11 14:00,Energy gels (box of 12),nutrition,22.24,true
+W-100386,Víctor  García Ortiz,victor.garcia@example.net,,28400,Collado Villalba,2026-03-12 18:00,Brake pads (pair),components,21.50,true
+W-100483,Paula Sánchez Blanco,Paula.sanchez49@example.net ,,28028,Madrid,2026-03-13 11:00,Brake pads (pair),components,20.82,true
+W-100329,Adrián  Martín Morales,AMARTIN98@EXAMPLE.NET,732041182,28007,Madrid,2026-03-14 20:00,Brake pads (pair),components,20.24,false
+W-100223,Alvaro Rubio Perez,ARUBIO71@EXAMPLE.ORG,,28004,Madrid,2026-03-15 10:00,E-bike Ciudad 500,bikes,2250.74,false
+W-100455,María Blanco, MARIA.BLANCO55@EXAMPLE.COM,0034633064823,28012,Madrid,2026-03-17 13:00,Gravel bike Aurora GX,bikes,1607.25,false
+W-100449,Sofía Martín Gómez,smartin78@example.net,,28014,Madrid,2026-03-19 12:00,Rain jacket,apparel,121.83,false
+W-100031,Daniel Martínez Ramos,,+34 681 717 284,28009,Madrid,2026-03-20 18:00,Brake pads (pair),components,15.51,true
+W-100083,Pablo Castro Morales,pcastro74@example.com,,28028,Madrid,2026-03-20 20:00,Energy gels (box of 12),nutrition,25.77,true
+W-100148,Rocío  Rodríguez Torres,rrodriguez86@example.org,643-575-060,28009,Madrid,2026-03-21 16:00,Brake pads (pair),components,17.68,false
+W-100148,Rocío  Rodríguez Torres,rrodriguez86@example.org,643-575-060,28009,Madrid,2026-03-21 16:00,Brake pads (pair),components,17.68,false
+W-100039,María González Fernández,MARIA.GONZALEZ12@EXAMPLE.NET,605-495-163,28001,Madrid,2026-03-22 12:00,Bib shorts,apparel,101.02,true
+W-100281,ANA ORTIZ RODRÍGUEZ,ANA.ORTIZ24@EXAMPLE.ORG,,28220,Majadahonda,2026-03-23 10:00,Hydration mix,nutrition,16.77,true
+W-100167,Inés Blanco Ramos,IBLANCO80@EXAMPLE.NET,(+34) 698235276,28100,Alcobendas,2026-03-24 11:00,Helmet Vento,accessories,96.02,false
+W-100089,ROCÍO MARTÍNEZ SANZ,rocio.martinez@example.com,+34652190303,28014,Madrid,2026-03-25 12:00,Bottle cage,accessories,12.86,true
+W-100349,Raúl Blanco López,rblanco71@example.org ,0034748851963,28045,Madrid,2026-03-25 15:00,Chain 11s,components,46.81,true
+W-100011,Inés  Ruiz Blanco,iruiz94@example.org,+34 686 605 052,28007,Madrid,2026-03-26 10:00,Chain 11s,components,45.77,false
+W-100065,Ainhoa Serrano Domínguez,AINHOA.SERRANO@EXAMPLE.NET ,+34 652 301 089,28220,Majadahonda,2026-03-28 13:00,Bottle cage,accessories,15.33,true
+W-100368,IVÁN PÉREZ RAMÍREZ,Ivan.perez79@example.com,+34 633 173 320,28020,Madrid,2026-03-28 20:00,Rain jacket,apparel,123.26,true
+W-100235,Sofía Martín Pérez,SMARTIN81@EXAMPLE.COM,702-075-909,28045,Madrid,2026-03-29 13:00,Helmet Vento,accessories,119.98,false
+W-100120,Pablo Vázquez Castro, PABLO.VAZQUEZ@EXAMPLE.NET,(+34) 684345431,28220,Majadahonda,2026-03-30 16:00,Cassette 11-34,components,80.59,false
+W-100325,Diego Gutiérrez Ramírez,DGUTIERREZ97@EXAMPLE.COM ,,28020,Madrid,2026-04-01 19:00,Rain jacket,apparel,144.59,true
+W-100069,Clara Ramírez Romero,CLARA.RAMIREZ@EXAMPLE.COM,615009839,28012,Madrid,2026-04-02 19:00,Tyre 700x32 tubeless,components,53.94,true
+W-100237,ANA BLANCO BLANCO, ANA.BLANCO26@EXAMPLE.NET,,28020,Madrid,2026-04-03 18:00,Helmet Vento,accessories,81.01,false
+W-100014,María Marín Alonso,MMARIN92@EXAMPLE.COM ,,28045,Madrid,2026-04-04 11:00,Tyre 700x32 tubeless,components,39.04,true
+W-100071,CLARA RAMÍREZ ROMERO,clara.ramirez@example.com,,28012,Madrid,2026-04-05 10:00,Road bike Tempo SL,bikes,2190.94,false
+W-100186, Begoña Sanz Romero ,begona.sanz@example.com,,28020,Madrid,2026-04-07 14:00,Helmet Vento,accessories,84.63,true
+W-100053,Rocío  Suárez Gómez,rocio.suarez49@example.net,665-548-710,28850,Torrejón de Ardoz,2026-04-08 17:00,Tyre 700x32 tubeless,components,58.18,true
+W-100053,Rocío  Suárez Gómez,rocio.suarez49@example.net,665-548-710,28850,Torrejón de Ardoz,2026-04-08 17:00,Tyre 700x32 tubeless,components,58.18,true
+W-100353,Elena García Torres, ELENA.GARCIA@EXAMPLE.ORG,,28400,Collado Villalba,2026-04-09 12:00,Hydration mix,nutrition,18.88,true
+W-100111,Rocío Rodríguez,rocio.rodriguez33@example.com,722804127,28220,Majadahonda,2026-04-10 16:00,Brake pads (pair),components,22.08,false
+W-100162,Julia  Ruiz Blanco,jruiz86@example.net,,28100,Alcobendas,2026-04-10 19:00,Road bike Tempo SL,bikes,2443.55,true
+W-100289,Rocío López Sánchez,ROCIO.LOPEZ@EXAMPLE.NET ,+34 766 030 064,28009,Madrid,2026-04-11 13:00,Hydration mix,nutrition,16.14,false
+W-100038,María González,MARIA.GONZALEZ12@EXAMPLE.NET ,,28001,Madrid,2026-04-12 18:00,Front + rear light set,accessories,52.55,true
+W-100316,Gonzalo  Ortega Martín,gonzalo.ortega55@example.net,635528035,28012,Madrid,2026-04-12 19:00,Rain jacket,apparel,116.29,true
+W-100476,Mario Ramirez Suarez,Mramirez81@example.com,,28045,Madrid,2026-04-14 20:00,Chain 11s,components,43.07,false
+W-100143,JAVIER MORALES MORALES,javier.morales83@example.net,(+34) 693001385,28220,Majadahonda,2026-04-17 18:00,Tyre 700x32 tubeless,components,43.28,false
+W-100019, Gonzalo Fernández González ,Gonzalo.fernandez53@example.com,,28012,Madrid,2026-04-20 18:00,Bottle cage,accessories,14.46,false
+W-100009,Marta Lopez Sanz,MLOPEZ99@EXAMPLE.ORG,616 91 62 95,28220,Majadahonda,2026-04-21 10:00,Gravel bike Aurora GX,bikes,1879.11,true
+W-100409,PILAR BLANCO GÓMEZ,pilar.blanco@example.net,,28100,Alcobendas,2026-04-24 11:00,Cassette 11-34,components,63.52,false
+W-100474,Ainhoa Núñez Moreno,Anunez88@example.org,674 07 34 49,28015,Madrid,2026-04-25 12:00,Energy gels (box of 12),nutrition,18.43,true
+W-100344,Sergio Rubio Ramírez,sergio.rubio@example.org,607-765-202,28020,Madrid,2026-04-25 17:00,Rain jacket,apparel,117.18,true
+W-100034,Pablo Nunez Suarez,pablo.nunez28@example.org,+34 782 547 333,28028,Madrid,2026-04-28 12:00,Road bike Tempo SL,bikes,1744.20,false
+W-100105,Ines Perez Gonzalez,,0034635604968,28220,Majadahonda,2026-04-28 12:00,Chain 11s,components,37.26,false
+W-100317,Álvaro González Moreno,agonzalez77@example.net ,623-961-426,28220,Majadahonda,2026-04-29 15:00,Cassette 11-34,components,83.37,true
+W-100486,HUGO NÚÑEZ GIL,hugo.nunez@example.com,,28001,Madrid,2026-04-29 18:00,Tyre 700x32 tubeless,components,44.06,false
+W-100305, Paula Domínguez Muñoz ,paula.dominguez29@example.net,,28012,Madrid,2026-05-01 11:00,Rain jacket,apparel,96.84,false
+W-100426,MARTA RUBIO RODRÍGUEZ,mrubio79@example.com,,28007,Madrid,2026-05-02 12:00,Front + rear light set,accessories,39.57,false
+W-100030,Nuria Delgado Hernández,Ndelgado80@example.com,713-384-877,28020,Madrid,2026-05-03 19:00,Tyre 700x32 tubeless,components,44.37,false
+W-100385,Victor Garcia Ortiz,victor.garcia@example.net,,28400,Collado Villalba,2026-05-04 18:00,E-bike Ciudad 500,bikes,2028.92,false
+W-100272,Carmen Molina Ruiz,CARMEN.MOLINA64@EXAMPLE.COM,0034605529599,28012,Madrid,2026-05-06 20:00,Road bike Tempo SL,bikes,2447.36,false
+W-100252,Noelia Molina Alonso,noelia.molina11@example.org,,28230,Las Rozas,2026-05-07 12:00,Tyre 700x32 tubeless,components,57.86,false
+W-100240,Víctor Sanz Molina,victor.sanz5@example.com ,,28400,Collado Villalba,2026-05-07 15:00,Chain 11s,components,48.06,false
+W-100133,Paula Castro Delgado,pcastro75@example.net,717 81 24 80,28100,Alcobendas,2026-05-07 18:00,Tyre 700x32 tubeless,components,53.90,false
+W-100209,Rubén Díaz Suárez,,610 41 11 99,28400,Collado Villalba,2026-05-08 12:00,Bottle cage,accessories,18.38,true
+W-100170, Begoña Sanz Álvarez ,Begona.alvarez@example.com,+34 790 501 330,28045,Madrid,2026-05-08 16:00,Front + rear light set,accessories,64.39,false
+W-100161,Julia Ruiz Blanco,JRUIZ86@EXAMPLE.NET,,28100,Alcobendas,2026-05-10 13:00,Road bike Tempo SL,bikes,1812.00,true
+W-100074,Jesus Rubio Garcia,jrubio88@example.org,,28007,Madrid,2026-05-10 16:00,Hydration mix,nutrition,18.48,true
+W-100469,Begoña Jiménez Rubio,bjimenez74@example.org,665 06 45 35,28850,Torrejón de Ardoz,2026-05-11 16:00,Bottle cage,accessories,9.37,false
+W-100469,Begoña Jiménez Rubio,bjimenez74@example.org,665 06 45 35,28850,Torrejón de Ardoz,2026-05-11 16:00,Bottle cage,accessories,9.37,false
+W-100127,SERGIO JIMENEZ DELGADO,sergio.jimenez@example.org,,28014,Madrid,2026-05-14 18:00,Hydration mix,nutrition,15.59,true
+W-100132,Paula Castro,pcastro75@example.net,717-812-480,28100,Alcobendas,2026-05-17 18:00,Cassette 11-34,components,85.25,true
+W-100129,Carmen Sanz Sanchez,csanz86@example.com,646359164,28004,Madrid,2026-05-18 11:00,Bib shorts,apparel,100.78,true
+W-100197,JULIA LÓPEZ RAMOS, JLOPEZ92@EXAMPLE.NET,736-684-501,28045,Madrid,2026-05-18 15:00,Brake pads (pair),components,14.89,false
+W-100467,Jorge Navarro Gutiérrez,Jorge.navarro77@example.org,631602173,28400,Collado Villalba,2026-05-19 16:00,Front + rear light set,accessories,60.80,false
+W-100169,BEGONA SANZ ALVAREZ,bsanz70@example.net,0034790501330,28045,Madrid,2026-05-22 18:00,Gravel bike Aurora GX,bikes,1341.10,false
+W-100488,Sofía Ramírez Romero,Sofia.ramirez@example.org,657608355,28009,Madrid,2026-05-23 20:00,Brake pads (pair),components,17.54,true
+W-100313,GONZALO ORTEGA MARTÍN,GONZALO.ORTEGA55@EXAMPLE.NET ,(+34) 635528035,28012,Madrid,2026-05-25 11:00,E-bike Ciudad 500,bikes,2476.50,false
+W-100153,Sofía Gómez Hernández,sofia.gomez82@example.com ,,28009,Madrid,2026-05-27 16:00,Energy gels (box of 12),nutrition,19.53,false
+W-100187, Begoña Sanz Romero ,Begona.sanz@example.com,+34703836514,28020,Madrid,2026-05-30 13:00,Chain 11s,components,30.10,false
+W-100187, Begoña Sanz Romero ,Begona.sanz@example.com,+34703836514,28020,Madrid,2026-05-30 13:00,Chain 11s,components,30.10,false
+W-100243,MARTA SÁNCHEZ PÉREZ,marta.sanchez8@example.com,,28015,Madrid,2026-05-30 14:00,Hydration mix,nutrition,15.01,false
+W-100084,Jesús Sánchez Gómez,jesus.sanchez42@example.org,,28004,Madrid,2026-06-01 12:00,Cassette 11-34,components,93.87,false
+W-100304,Paula Domínguez, paula.dominguez29@example.net,,28012,Madrid,2026-06-05 14:00,Tyre 700x32 tubeless,components,51.82,true
+W-100446,Noelia Alonso Sánchez,Noelia.alonso@example.net,+34683725426,28230,Las Rozas,2026-06-08 11:00,Helmet Vento,accessories,121.83,true
+W-100180,Iván Ramos Martínez,Ivan.ramos@example.org,,28009,Madrid,2026-06-08 14:00,Bib shorts,apparel,123.69,false
+W-100050,ANA LÓPEZ RUIZ,Ana.ruiz10@example.org,(+34) 685149479,28400,Collado Villalba,2026-06-08 20:00,Bottle cage,accessories,15.31,true
+W-100477,MARTA ROMERO MUNOZ,mromero73@example.com,,28012,Madrid,2026-06-09 18:00,Road bike Tempo SL,bikes,1725.91,true
+W-100322,JULIA CASTRO JIMÉNEZ,julia.castro@example.com ,,28007,Madrid,2026-06-10 12:00,Helmet Vento,accessories,90.43,false
+W-100433,Clara  Martínez García,clara.martinez@example.org ,,28007,Madrid,2026-06-10 20:00,Bib shorts,apparel,127.25,false
+W-100088,PAULA GONZÁLEZ LÓPEZ,PAULA.GONZALEZ@EXAMPLE.NET,,28004,Madrid,2026-06-17 14:00,E-bike Ciudad 500,bikes,2431.19,false
+W-100453,Sergio  Romero Rodríguez,sergio.romero82@example.com,,28028,Madrid,2026-06-17 15:00,Energy gels (box of 12),nutrition,20.35,false
+W-100152,SOFÍA GÓMEZ HERNÁNDEZ,Sofia.gomez82@example.com,,28009,Madrid,2026-06-18 10:00,Brake pads (pair),components,22.67,false
+W-100041, Ana Gutiérrez Suárez ,ANA.GUTIERREZ85@EXAMPLE.ORG,,28001,Madrid,2026-06-18 13:00,Tyre 700x32 tubeless,components,49.51,true
+W-100473,AINHOA NUNEZ MORENO,ANUNEZ88@EXAMPLE.ORG,,28015,Madrid,2026-06-18 16:00,Road bike Tempo SL,bikes,1874.29,false
+W-100354,Pablo  Torres Ruiz,pablo.torres38@example.com,+34632257256,28850,Torrejón de Ardoz,2026-06-19 20:00,Bib shorts,apparel,78.32,false
+W-100119,Pablo Vázquez,Pablo.vazquez@example.net,,28220,Majadahonda,2026-06-20 10:00,Tyre 700x32 tubeless,components,49.36,false
+W-100429,Álvaro Núñez Ruiz,alvaro.nunez@example.org,,28014,Madrid,2026-06-22 20:00,Cassette 11-34,components,68.25,false
+W-100067, Daniel Delgado Ortiz ,DANIEL.DELGADO18@EXAMPLE.COM,0034653680536,28009,Madrid,2026-06-23 15:00,Bottle cage,accessories,15.14,false
+W-100037,Pilar García Castro,pgarcia83@example.com,,28012,Madrid,2026-06-23 17:00,Hydration mix,nutrition,19.15,true
+W-100348,Pablo Gil Ortiz,pablo.gil68@example.com,,28020,Madrid,2026-06-25 11:00,Tyre 700x32 tubeless,components,40.21,true
+W-100172,Lucía Blanco Hernández,LUCIA.BLANCO76@EXAMPLE.NET,,28028,Madrid,2026-06-26 12:00,E-bike Ciudad 500,bikes,2323.00,false
+W-100280,ROCÍO RUBIO SUÁREZ,rocio.rubio19@example.org,,28220,Majadahonda,2026-06-28 19:00,Bib shorts,apparel,125.56,false
+W-100366,Ines Navarro Hernandez, INES.NAVARRO@EXAMPLE.NET,+34651757441,28850,Torrejón de Ardoz,2026-06-29 12:00,Road bike Tempo SL,bikes,1656.93,false
+W-100078,Elena Sanz Suarez,Esanz94@example.net,+34 677 433 201,28020,Madrid,2026-06-30 12:00,Energy gels (box of 12),nutrition,21.57,false
+W-100434,CLARA MARTINEZ GARCIA,clara.martinez@example.org,,28007,Madrid,2026-06-30 13:00,Front + rear light set,accessories,57.89,true
+W-100292,Rocio Gutierrez Romero,rocio.gutierrez3@example.net,,28045,Madrid,2026-06-30 18:00,Chain 11s,components,42.48,false
+W-100398,Sergio López Gil, SERGIO.LOPEZ@EXAMPLE.NET,756-390-084,28020,Madrid,2026-07-02 20:00,Hydration mix,nutrition,18.92,true
+W-100020,Gonzalo  Fernández González,gonzalo.fernandez53@example.com,(+34) 698667887,28012,Madrid,2026-07-07 18:00,Hydration mix,nutrition,21.03,false
+W-100324,Julia Castro Jiménez,julia.castro@example.com,,28007,Madrid,2026-07-12 16:00,E-bike Ciudad 500,bikes,2515.92,false
+W-100224,Álvaro Rubio Pérez,arubio71@example.org,674 65 53 65,28004,Madrid,2026-07-12 18:00,Helmet Vento,accessories,131.38,false
+W-100013,Elena Pérez Ramírez, EPEREZ71@EXAMPLE.NET ,,28045,Madrid,2026-07-13 11:00,Energy gels (box of 12),nutrition,18.02,false
+W-100141,RAÚL CASTRO TORRES,RAUL.CASTRO@EXAMPLE.COM,,28850,Torrejón de Ardoz,2026-07-13 12:00,Gloves,apparel,21.55,false
+W-100036,Julia Vázquez Díaz,julia.vazquez@example.net,,28020,Madrid,2026-07-13 13:00,E-bike Ciudad 500,bikes,2026.61,false
+W-100150,Lucía Domínguez Sanz,,+34 701 173 386,28220,Majadahonda,2026-07-14 18:00,Gloves,apparel,32.95,true
+W-100150,Lucía Domínguez Sanz,,+34 701 173 386,28220,Majadahonda,2026-07-14 18:00,Gloves,apparel,32.95,true
+W-100326,Diego  Gutiérrez Ramírez,dgutierrez97@example.com,711 37 08 74,28020,Madrid,2026-07-14 20:00,Bottle cage,accessories,12.12,false
+W-100062,Íñigo Romero López,iromero97@example.org,,28020,Madrid,2026-07-18 15:00,Cassette 11-34,components,71.02,true
+W-100401,Raúl Serrano Sanz,rserrano83@example.org,,28028,Madrid,2026-07-19 11:00,Tyre 700x32 tubeless,components,46.16,true
+W-100314,Gonzalo Ortega Martin,gonzalo.ortega55@example.net ,635 52 80 35,28012,Madrid,2026-07-19 14:00,Chain 11s,components,32.77,false
+W-100174,Ainhoa Martínez Ruiz,amartinez98@example.com,,28850,Torrejón de Ardoz,2026-07-23 19:00,Gloves,apparel,25.28,false
+W-100130,Carmen Sanz Sánchez,CSANZ86@EXAMPLE.COM,646359164,28004,Madrid,2026-07-25 10:00,E-bike Ciudad 500,bikes,2285.12,false
+W-100302,Diego Torres Ortiz, Diego.torres82@example.com,,28001,Madrid,2026-07-25 13:00,Bib shorts,apparel,107.81,false
+W-100198,Julia López Ramos,JLOPEZ92@EXAMPLE.NET,(+34) 736684501,28045,Madrid,2026-07-26 11:00,Gloves,apparel,30.67,false
+W-100015,Sergio Gómez Suárez,sergio.gomez18@example.org,,28100,Alcobendas,2026-07-26 15:00,Cassette 11-34,components,88.67,true
+W-100478,MARTA FERNÁNDEZ CASTRO,marta.fernandez@example.org,+34647176192,28001,Madrid,2026-07-28 12:00,E-bike Ciudad 500,bikes,2154.17,true
+W-100378,Laura Suárez,laura.suarez78@example.com,603931009,28045,Madrid,2026-07-28 14:00,Hydration mix,nutrition,20.76,false
+W-100177,Adrian Vazquez Dominguez,ADRIAN.VAZQUEZ47@EXAMPLE.ORG ,670098504,28007,Madrid,2026-07-29 15:00,Chain 11s,components,40.03,false
+W-100032,JORGE JIMENEZ MARTIN,jorge.jimenez@example.com,,28100,Alcobendas,2026-07-30 18:00,Road bike Tempo SL,bikes,2277.61,false
+W-100106,INÉS PÉREZ GONZÁLEZ,ines.perez40@example.net,+34 635 604 968,28220,Majadahonda,2026-07-31 16:00,Cassette 11-34,components,64.17,false
+W-100282, Paula Ortega Alonso ,PAULA.ORTEGA55@EXAMPLE.ORG,(+34) 784760163,28220,Majadahonda,2026-08-02 15:00,Cassette 11-34,components,79.46,true
+W-100178,Tomás García Morales,TOMAS.GARCIA3@EXAMPLE.COM,+34 718 085 657,28009,Madrid,2026-08-03 13:00,Bottle cage,accessories,15.21,true
+W-100244,Marta Sánchez Pérez,MARTA.SANCHEZ8@EXAMPLE.COM,,28015,Madrid,2026-08-04 11:00,Bib shorts,apparel,73.32,false
+W-100330,PABLO MUÑOZ CASTRO,pmunoz94@example.com ,0034675602393,28014,Madrid,2026-08-04 15:00,Road bike Tempo SL,bikes,2116.94,false
+W-100345,Tomas Romero Navarro,TOMAS.ROMERO@EXAMPLE.NET,,28850,Torrejón de Ardoz,2026-08-05 20:00,Bib shorts,apparel,92.20,false
+W-100056,Clara Rodriguez Dominguez,Clara.rodriguez65@example.com,,28045,Madrid,2026-08-06 10:00,Bottle cage,accessories,13.83,false
+W-100418,PABLO DÍAZ DOMÍNGUEZ,pablo.diaz@example.net,,28230,Las Rozas,2026-08-06 15:00,Road bike Tempo SL,bikes,1841.07,true
+W-100465,Jorge  Navarro Gutiérrez,JORGE.NAVARRO77@EXAMPLE.ORG,,28400,Collado Villalba,2026-08-07 12:00,Gravel bike Aurora GX,bikes,1355.94,false
+W-100173,LUCÍA BLANCO HERNÁNDEZ,lucia.blanco76@example.net,,28028,Madrid,2026-08-10 10:00,Rain jacket,apparel,139.47,false
+W-100055,Clara Rodriguez Dominguez, clara.rodriguez65@example.com,687 72 39 18,28045,Madrid,2026-08-11 12:00,Brake pads (pair),components,23.58,true
+W-100204,Jorge  Rodríguez Blanco,jorge.rodriguez38@example.org,634-043-275,28220,Majadahonda,2026-08-12 19:00,Chain 11s,components,43.82,true
+W-100375,Pilar García Hernández,pilar.garcia9@example.org,737383213,28001,Madrid,2026-08-14 13:00,Road bike Tempo SL,bikes,2401.40,true
+W-100094,JAVIER MARTIN MORALES,jmartin82@example.com,,28004,Madrid,2026-08-15 20:00,Helmet Vento,accessories,115.36,false
+W-100410,Pilar Blanco Gómez,Pilar.blanco@example.net,+34665186489,28100,Alcobendas,2026-08-16 12:00,Rain jacket,apparel,111.25,false
+W-100341,Sergio Rubio Ramírez,sergio.rubio@example.org,607 76 52 02,28020,Madrid,2026-08-16 14:00,Bib shorts,apparel,96.66,false
+W-100341,Sergio Rubio Ramírez,sergio.rubio@example.org,607 76 52 02,28020,Madrid,2026-08-16 14:00,Bib shorts,apparel,96.66,false
+W-100092,Javier Martín Morales,JMARTIN82@EXAMPLE.COM,,28004,Madrid,2026-08-17 12:00,Energy gels (box of 12),nutrition,21.97,false
+W-100199,JULIA LÓPEZ RAMOS,jlopez92@example.net,,28045,Madrid,2026-08-20 10:00,Tyre 700x32 tubeless,components,55.25,false
+W-100054, Rocío Suárez Gómez ,rocio.suarez49@example.net,,28850,Torrejón de Ardoz,2026-08-20 14:00,Tyre 700x32 tubeless,components,50.49,false
+W-100239,VÍCTOR SANZ MOLINA, victor.sanz5@example.com,+34 647 779 872,28400,Collado Villalba,2026-08-22 17:00,Rain jacket,apparel,156.57,true
+W-100081,Javier Morales Sánchez,JAVIER.MORALES56@EXAMPLE.COM,,28004,Madrid,2026-08-23 14:00,Hydration mix,nutrition,14.18,false
+W-100318,Álvaro González Moreno,agonzalez77@example.net,,28220,Majadahonda,2026-08-24 19:00,Gravel bike Aurora GX,bikes,1715.82,false
+W-100361,Pilar Ortiz Alonso,portiz80@example.org,,28220,Majadahonda,2026-08-25 15:00,Road bike Tempo SL,bikes,2262.22,false
+W-100207,Ana Muñoz Martínez, ANA.MUNOZ@EXAMPLE.NET,627144631,28100,Alcobendas,2026-08-26 12:00,Bottle cage,accessories,15.35,false
+W-100323,JULIA CASTRO JIMÉNEZ,JULIA.CASTRO@EXAMPLE.COM,,28007,Madrid,2026-08-26 13:00,Rain jacket,apparel,106.68,false
+W-100236,GONZALO BLANCO NAVARRO,,631-711-377,28220,Majadahonda,2026-08-26 20:00,Bib shorts,apparel,106.09,false
+W-100135,PAULA CASTRO DELGADO,PCASTRO75@EXAMPLE.NET,,28100,Alcobendas,2026-08-27 10:00,Chain 11s,components,43.99,false
+W-100082,Pablo Gomez Moreno,pgomez75@example.org,,28007,Madrid,2026-08-27 17:00,Tyre 700x32 tubeless,components,58.66,true
+W-100273,Rubén Rubio Alonso,,+34 684 219 945,28015,Madrid,2026-08-27 20:00,Gravel bike Aurora GX,bikes,1767.20,false
+W-100001,Álvaro Pérez Ramírez, Aperez79@example.com ,615 37 92 60,28220,Majadahonda,2026-08-30 16:00,Chain 11s,components,32.99,false
+W-100254,NOELIA MOLINA ALONSO,Noelia.molina11@example.org,630918057,28230,Las Rozas,2026-09-03 18:00,Gravel bike Aurora GX,bikes,1672.74,true
+W-100010,MARTA LOPEZ SANZ,mlopez99@example.org,,28220,Majadahonda,2026-09-06 18:00,Chain 11s,components,36.62,false
+W-100315,GONZALO ORTEGA MARTÍN,GONZALO.ORTEGA55@EXAMPLE.NET,,28012,Madrid,2026-09-06 18:00,Bottle cage,accessories,18.37,false
+W-100332,JESUS LOPEZ RUIZ,jesus.lopez@example.com,0034695763987,28400,Collado Villalba,2026-09-06 18:00,Bib shorts,apparel,102.59,false
+W-100257,Hugo  Muñoz Sanz,HUGO.MUNOZ38@EXAMPLE.NET ,,28009,Madrid,2026-09-07 10:00,Hydration mix,nutrition,14.86,false
+W-100309,Inigo Gomez Ortiz,igomez82@example.org,631 46 83 18,28001,Madrid,2026-09-07 17:00,Hydration mix,nutrition,18.84,false
+W-100441, Víctor Martínez Castro ,VORTEGA98@EXAMPLE.COM,,28009,Madrid,2026-09-08 10:00,Brake pads (pair),components,14.00,true
+W-100425,LUCÍA ORTEGA LÓPEZ,lortega94@example.net,,28850,Torrejón de Ardoz,2026-09-13 13:00,Front + rear light set,accessories,75.86,false
+W-100276,Raul Rubio Navarro,Rrubio74@example.com,+34 686 553 456,28007,Madrid,2026-09-16 12:00,Brake pads (pair),components,22.76,false
+W-100450, Sofía Martín Gómez ,smartin78@example.net,+34724980187,28014,Madrid,2026-09-18 18:00,Bottle cage,accessories,16.27,false
+W-100294,DIEGO GIL TORRES,Diego.torres@example.net,+34685058455,28220,Majadahonda,2026-09-19 15:00,Road bike Tempo SL,bikes,1877.54,false
+W-100165,PABLO MOLINA ALONSO,pmolina80@example.net,,28028,Madrid,2026-09-20 17:00,Energy gels (box of 12),nutrition,18.20,false
+W-100430,Mario Ruiz López,MRUIZ80@EXAMPLE.ORG,613-612-423,28020,Madrid,2026-09-21 18:00,Rain jacket,apparel,127.71,false
+W-100283,Paula Ortega Alonso,paula.ortega55@example.org,,28220,Majadahonda,2026-09-21 20:00,Front + rear light set,accessories,46.94,true
+W-100085,Jesús Sánchez Gómez,jesus.sanchez42@example.org,,28004,Madrid,2026-09-22 11:00,E-bike Ciudad 500,bikes,2413.93,false
+W-100195,Ivan Ortega Martinez,iortega97@example.org,,28009,Madrid,2026-09-22 11:00,Tyre 700x32 tubeless,components,54.78,true
+W-100155,Paula Morales Jiménez,paula.morales@example.com,715-887-094,28014,Madrid,2026-09-22 19:00,Rain jacket,apparel,124.33,false
+W-100114,Noelia García Gutiérrez,NGARCIA92@EXAMPLE.NET,+34 777 673 562,28230,Las Rozas,2026-09-24 13:00,Road bike Tempo SL,bikes,1873.63,false
+W-100438,SOFIA RODRIGUEZ RUBIO,sofia.rodriguez@example.org,0034682437067,28028,Madrid,2026-09-24 14:00,Road bike Tempo SL,bikes,2045.84,true
+W-100471,BEGOÑA JIMÉNEZ RUBIO,Bjimenez74@example.org,,28850,Torrejón de Ardoz,2026-09-25 12:00,Road bike Tempo SL,bikes,2487.72,false
+W-100077,ELENA SANZ SUAREZ,esanz94@example.net,,28020,Madrid,2026-09-25 13:00,Rain jacket,apparel,140.15,false
+W-100112,Noelia García Gutiérrez,NGARCIA92@EXAMPLE.NET,,28230,Las Rozas,2026-09-25 16:00,Front + rear light set,accessories,68.29,true
+W-100460,María García Delgado,MARIA.GARCIA@EXAMPLE.NET,,28015,Madrid,2026-09-28 17:00,Bib shorts,apparel,79.70,false
+W-100189,Pilar Jiménez Delgado,Pjimenez89@example.com,,28028,Madrid,2026-09-29 15:00,Bottle cage,accessories,12.45,false
+W-100134,Paula Castro Delgado,Pcastro75@example.net,0034717812480,28100,Alcobendas,2026-10-01 16:00,Cassette 11-34,components,90.82,true
+W-100432,Irene Domínguez Domínguez,Idominguez81@example.com,668-626-656,28230,Las Rozas,2026-10-01 20:00,E-bike Ciudad 500,bikes,2304.49,true
+W-100352,Elena Garcia Torres,ELENA.GARCIA@EXAMPLE.ORG,,28400,Collado Villalba,2026-10-03 15:00,Bib shorts,apparel,97.67,false
+W-100118,Ana Blanco Martínez,ana.blanco@example.com,(+34) 632967411,28014,Madrid,2026-10-03 18:00,Hydration mix,nutrition,14.57,false
+W-100241,Victor Sanz Molina,victor.sanz5@example.com ,647779872,28400,Collado Villalba,2026-10-06 15:00,Bottle cage,accessories,9.99,true
+W-100182,Álvaro Díaz Ramírez,alvaro.diaz99@example.net,,28100,Alcobendas,2026-10-08 10:00,E-bike Ciudad 500,bikes,2553.48,true
+W-100362,MARTA MARTÍN VÁZQUEZ,marta.martin@example.com,,28100,Alcobendas,2026-10-09 13:00,Front + rear light set,accessories,77.28,false
+W-100487,Sofía Ramírez Romero,sofia.ramirez@example.org,,28009,Madrid,2026-10-09 15:00,Bottle cage,accessories,17.98,false
+W-100033,Jorge Jimenez Martin,jorge.jimenez@example.com,,28100,Alcobendas,2026-10-11 14:00,Road bike Tempo SL,bikes,1955.42,false
+W-100287,ROCÍO LÓPEZ SÁNCHEZ,rocio.lopez@example.net,,28009,Madrid,2026-10-14 18:00,Rain jacket,apparel,145.87,false
+W-100448,Sofía Martín,Smartin78@example.net,724980187,28014,Madrid,2026-10-16 20:00,Hydration mix,nutrition,18.16,true
+W-100319,Mario  Núñez Martín,MARIO.NUNEZ13@EXAMPLE.NET,+34600971479,28045,Madrid,2026-10-18 10:00,E-bike Ciudad 500,bikes,2430.42,false
+W-100086,MARÍA DÍAZ MARTÍN,MARIA.DIAZ78@EXAMPLE.ORG,+34 621 926 046,28020,Madrid,2026-10-19 15:00,Bib shorts,apparel,85.50,false
+W-100099,Jesús Marín Sánchez, JESUS.MARIN90@EXAMPLE.ORG,(+34) 614344098,28012,Madrid,2026-10-20 12:00,Brake pads (pair),components,16.69,false
+W-100336,RUBÉN VÁZQUEZ HERNÁNDEZ,Ruben.vazquez@example.net,+34 673 025 120,28220,Majadahonda,2026-10-22 18:00,Bottle cage,accessories,16.75,false
+W-100233,Sofía Martín Pérez,smartin81@example.com,702-075-909,28045,Madrid,2026-10-25 12:00,Rain jacket,apparel,133.84,false
+W-100049, Ana López Ruiz ,Ana.lopez77@example.com,685149479,28400,Collado Villalba,2026-10-25 15:00,Gravel bike Aurora GX,bikes,1498.25,true
+W-100288, Rocío López Sánchez ,rocio.lopez@example.net,,28009,Madrid,2026-10-25 18:00,Hydration mix,nutrition,21.98,true
+W-100217,Raúl Suárez Sanz,RSUAREZ72@EXAMPLE.COM,620-886-756,28007,Madrid,2026-10-27 19:00,Brake pads (pair),components,22.16,false
+W-100142,JAVIER MORALES MORALES,javier.morales83@example.net,,28220,Majadahonda,2026-11-01 18:00,Gloves,apparel,27.24,true
+W-100142,JAVIER MORALES MORALES,javier.morales83@example.net,,28220,Majadahonda,2026-11-01 18:00,Gloves,apparel,27.24,true
+W-100259,Rocío  Vázquez Gómez,rocio.vazquez@example.com,0034683038721,28004,Madrid,2026-11-01 19:00,Hydration mix,nutrition,21.87,true
+W-100303,Diego  Torres Ortiz,Diego.torres82@example.com,,28001,Madrid,2026-11-01 20:00,Tyre 700x32 tubeless,components,39.29,false
+W-100271,Carmen Molina Ruiz,carmen.molina64@example.com,,28012,Madrid,2026-11-02 17:00,Chain 11s,components,39.69,true
+W-100470,BEGONA JIMENEZ RUBIO,BJIMENEZ74@EXAMPLE.ORG,,28850,Torrejón de Ardoz,2026-11-04 15:00,Gloves,apparel,37.01,false
+W-100379,CARMEN MORENO GÓMEZ,CARMEN.MORENO@EXAMPLE.ORG,,28400,Collado Villalba,2026-11-06 16:00,Brake pads (pair),components,18.59,false
+W-100185, Begoña Sanz Romero ,begona.sanz@example.com,,28020,Madrid,2026-11-06 19:00,Brake pads (pair),components,23.35,false
+W-100286,LAURA MARTÍNEZ VÁZQUEZ,LAURA.MARTINEZ@EXAMPLE.ORG ,,28230,Las Rozas,2026-11-07 15:00,Hydration mix,nutrition,17.34,false
+W-100210,LAURA MOLINA SÁNCHEZ,laura.molina@example.net,640-041-995,28220,Majadahonda,2026-11-08 18:00,Energy gels (box of 12),nutrition,22.64,false
+W-100000,Álvaro  Pérez Ramírez,APEREZ79@EXAMPLE.COM,615-379-260,28220,Majadahonda,2026-11-11 12:00,Bib shorts,apparel,108.03,true
+W-100196,Julia López Ramos,jlopez92@example.net,,28045,Madrid,2026-11-12 14:00,Chain 11s,components,46.60,true
+W-100242,Marta Sánchez Pérez,MARTA.SANCHEZ8@EXAMPLE.COM,,28015,Madrid,2026-11-17 15:00,Brake pads (pair),components,21.31,false
+W-100463,Irene  García González,igarcia71@example.net,,28009,Madrid,2026-11-18 10:00,E-bike Ciudad 500,bikes,2545.98,false
+W-100247,Rubén Ortega Domínguez,ruben.ortega88@example.com,710 75 30 90,28015,Madrid,2026-11-20 17:00,E-bike Ciudad 500,bikes,2205.14,false
+W-100139,TOMÁS HERNÁNDEZ TORRES,tomas.hernandez@example.net,,28012,Madrid,2026-11-21 15:00,Energy gels (box of 12),nutrition,18.34,true
+W-100346,TOMÁS ROMERO NAVARRO, tomas.romero@example.net,(+34) 604917192,28850,Torrejón de Ardoz,2026-11-23 12:00,Rain jacket,apparel,110.26,false
+W-100216,Raúl Suárez Sanz,RSUAREZ72@EXAMPLE.COM,620 88 67 56,28007,Madrid,2026-11-28 15:00,E-bike Ciudad 500,bikes,2632.61,false
+W-100373,PILAR GARCÍA HERNÁNDEZ,pilar.garcia9@example.org,,28001,Madrid,2026-11-28 17:00,Brake pads (pair),components,17.34,false
+W-100402,Raúl Serrano Sanz,RSERRANO83@EXAMPLE.ORG,,28028,Madrid,2026-11-29 10:00,Road bike Tempo SL,bikes,2296.40,true
+W-100451,Sofía Martín Gómez,Smartin78@example.net,724 98 01 87,28014,Madrid,2026-11-29 12:00,Gloves,apparel,27.37,true
+W-100171,LUCÍA BLANCO HERNÁNDEZ,lucia.blanco76@example.net,,28028,Madrid,2026-11-29 18:00,Rain jacket,apparel,148.10,false
+W-100008,MARIO MORALES GARCIA,mario.morales9@example.net,,28009,Madrid,2026-11-30 11:00,Bib shorts,apparel,90.92,true
+W-100466,Jorge Navarro Gutiérrez,Jorge.navarro77@example.org,,28400,Collado Villalba,2026-12-01 20:00,Front + rear light set,accessories,78.92,false
+W-100262,Sofía Ramírez Ortega,SOFIA.RAMIREZ84@EXAMPLE.NET,0034679227835,28220,Majadahonda,2026-12-04 13:00,Road bike Tempo SL,bikes,2150.49,false
+W-100374,Pilar García Hernández,pilar.garcia9@example.org ,+34 737 383 213,28001,Madrid,2026-12-04 13:00,Gravel bike Aurora GX,bikes,1635.65,true
+W-100128,Carmen Sanz Sánchez,csanz86@example.com,646-359-164,28004,Madrid,2026-12-06 13:00,Front + rear light set,accessories,75.72,false
+W-100016,MARTA PÉREZ TORRES,marta.perez@example.com ,+34 602 143 168,28001,Madrid,2026-12-06 14:00,Front + rear light set,accessories,67.49,false
+W-100016,MARTA PÉREZ TORRES,marta.perez@example.com ,+34 602 143 168,28001,Madrid,2026-12-06 14:00,Front + rear light set,accessories,67.49,false
+W-100306,Paula Domínguez Muñoz,paula.dominguez29@example.net,,28012,Madrid,2026-12-07 17:00,Road bike Tempo SL,bikes,2149.64,false

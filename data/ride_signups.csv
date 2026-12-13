@@ -1,0 +1,325 @@
+signup_id,full_name,email,mobile,ride_name,ride_level,ride_date,fee_eur,marketing_opt_in,opt_in_at
+R00132,Tomás Muñoz Martín,TOMAS.MUNOZ@EXAMPLE.ORG,+34 741 889 113,Saturday social ride (Casa de Campo),easy,2023-12-24,0.00,no,2023-12-23T16:59:00Z
+R00024,ÁLVARO GIL RAMOS,ALVARO.GIL88@EXAMPLE.ORG,616-437-865,Women's ride,easy,2024-01-07,0.00,no,2024-01-06T13:22:00Z
+R00127,María Rodríguez Rubio, Maria.rodriguez68@example.net,668344073,Saturday social ride (Casa de Campo),easy,2024-01-07,0.00,no,2024-01-06T22:37:00Z
+R00086,Nuria Vázquez Delgado, nuria.vazquez@example.org,,Sierra climb day (Navacerrada),hard,2024-01-16,15.00,yes,2024-01-16T07:16:00Z
+R00004, Carmen Álvarez Serrano ,cserrano86@example.org,+34647555456,Maintenance basics workshop,easy,2024-01-22,25.00,no,2024-01-21T20:11:00Z
+R00023,Álvaro Gil,,+34 616 437 865,Women's ride,easy,2024-01-23,0.00,no,2024-01-21T09:02:00Z
+R00112,Elena Gutierrez Suarez,Elena.gutierrez@example.net,0034672026050,Saturday social ride (Casa de Campo),easy,2024-01-24,0.00,yes,2024-01-23T12:29:00Z
+R00034,Gonzalo Ruiz Vázquez,gruiz87@example.org,691 99 70 42,Maintenance basics workshop,easy,2024-02-18,25.00,yes,2024-02-16T10:13:00Z
+R00208,Adrián Gutiérrez Ortiz,agutierrez97@example.net,655-130-930,Maintenance basics workshop,easy,2024-02-22,25.00,yes,2024-02-21T09:40:00Z
+R00294,Jesús Martínez Ramos,jesus.martinez48@example.net,696-993-285,Women's ride,easy,2024-03-05,0.00,yes,2024-03-05T10:53:00Z
+R00211,Jorge Sánchez,JORGE.SANCHEZ49@EXAMPLE.COM ,+34604101352,Sunday gravel loop (El Pardo),medium,2024-03-10,0.00,yes,2024-03-10T07:57:00Z
+R00121,Ana Díaz,ana.diaz@example.com,+34710956438,Maintenance basics workshop,easy,2024-03-15,25.00,yes,2024-03-14T10:07:00Z
+R00157,Ana Jiménez Gómez,AJIMENEZ84@EXAMPLE.NET,+34 650 080 402,Sierra climb day (Navacerrada),hard,2024-05-05,15.00,no,2024-05-04T15:47:00Z
+R00119,Hugo Ortega Torres,HUGO.ORTEGA10@EXAMPLE.COM,0034623960659,Maintenance basics workshop,easy,2024-05-19,25.00,no,2024-05-17T21:32:00Z
+R00097,Diego Díaz Gil,DIEGO.DIAZ@EXAMPLE.COM ,0034631730218,Sierra climb day (Navacerrada),hard,2024-05-27,15.00,yes,2024-05-25T13:09:00Z
+R00152,Ainhoa  Núñez Jiménez,ANUNEZ86@EXAMPLE.NET,+34670592135,Maintenance basics workshop,easy,2024-05-27,25.00,no,2024-05-24T15:12:00Z
+R00179,Paula Blanco,,665 86 15 59,Women's ride,easy,2024-06-04,0.00,yes,2024-06-04T13:47:00Z
+R00207,Adrián Gutiérrez Ortiz,agutierrez97@example.net,655 13 09 30,Maintenance basics workshop,easy,2024-06-04,25.00,yes,2024-06-02T20:36:00Z
+R00096, Ainhoa Morales Fernández ,Ainhoa.morales25@example.org,649-455-009,Maintenance basics workshop,easy,2024-06-20,25.00,no,2024-06-19T13:44:00Z
+R00054,Víctor Romero,VROMERO81@EXAMPLE.ORG,+34778637004,Sunday gravel loop (El Pardo),medium,2024-06-29,0.00,yes,2024-06-29T08:57:00Z
+R00186,Óscar Sánchez Rubio,oscar.sanchez52@example.net,695-121-313,Women's ride,easy,2024-07-11,0.00,no,2024-07-11T18:22:00Z
+R00282,MARIO RUIZ PEREZ,mario.ruiz74@example.com ,638731857,Saturday social ride (Casa de Campo),easy,2024-07-11,0.00,yes,2024-07-09T18:30:00Z
+R00012,Andrés Moreno Álvarez,,+34647684320,Saturday social ride (Casa de Campo),easy,2024-07-12,0.00,yes,2024-07-11T17:07:00Z
+R00118,HUGO ORTEGA TORRES,HUGO.ORTEGA10@EXAMPLE.COM,623 96 06 59,Saturday social ride (Casa de Campo),easy,2024-07-12,0.00,no,2024-07-12T08:15:00Z
+R00307,INES MARIN ALVAREZ,imarin97@example.org,(+34) 793892055,Saturday social ride (Casa de Campo),easy,2024-07-15,0.00,no,2024-07-13T20:59:00Z
+R00129,OSCAR MARTIN ALVAREZ,Oscar.martin29@example.net,+34780306291,Saturday social ride (Casa de Campo),easy,2024-07-17,0.00,no,2024-07-15T09:20:00Z
+R00128,Óscar Alonso Sanz,oscar.alonso@example.org,(+34) 644525262,Saturday social ride (Casa de Campo),easy,2024-07-19,0.00,no,2024-07-16T18:35:00Z
+R00072,MARTA VÁZQUEZ ORTEGA,marta.vazquez@example.com,0034631370712,Sunday gravel loop (El Pardo),medium,2024-07-21,0.00,no,2024-07-21T19:22:00Z
+R00058,Paula Navarro Domínguez,paula.navarro76@example.org,+34 747 185 961,Women's ride,easy,2024-07-24,0.00,yes,2024-07-21T07:52:00Z
+R00114,Mario Alonso Ramírez,Malonso83@example.org,610 40 13 84,Saturday social ride (Casa de Campo),easy,2024-07-28,0.00,yes,2024-07-28T19:54:00Z
+R00036,Íñigo Castro Vázquez,inigo.castro@example.org ,(+34) 655688771,Maintenance basics workshop,easy,2024-07-29,25.00,yes,2024-07-26T11:24:00Z
+R00226,Pilar Delgado Castro,pdelgado99@example.org,+34663037865,Sierra climb day (Navacerrada),hard,2024-07-31,15.00,yes,2024-07-30T22:24:00Z
+R00057,Paula Navarro Domínguez,Paula.navarro76@example.org,747-185-961,Sierra climb day (Navacerrada),hard,2024-08-01,15.00,yes,2024-07-31T19:31:00Z
+R00051,SERGIO NÚÑEZ ROMERO,sergio.nunez38@example.com,0034784133208,Sierra climb day (Navacerrada),hard,2024-08-03,15.00,yes,2024-08-02T13:57:00Z
+R00071,Sergio Blanco Sánchez,Sblanco78@example.net,+34 660 679 008,Sunday gravel loop (El Pardo),medium,2024-08-03,0.00,yes,2024-08-03T13:58:00Z
+R00059,Paula Sánchez Ortiz,psanchez91@example.net,690 14 02 79,Sierra climb day (Navacerrada),hard,2024-08-04,15.00,no,2024-08-03T08:48:00Z
+R00159,Ana  Jiménez Gómez,ajimenez84@example.net,650-080-402,Women's ride,easy,2024-08-09,0.00,no,2024-08-09T13:04:00Z
+R00084, Diego Ruiz Moreno ,diego.ruiz24@example.org ,688-624-370,Women's ride,easy,2024-08-16,0.00,yes,2024-08-15T13:11:00Z
+R00263,Lucía Navarro González,LUCIA.NAVARRO@EXAMPLE.NET,+34 780 665 918,Maintenance basics workshop,easy,2024-08-21,25.00,yes,2024-08-20T15:57:00Z
+R00280,Gonzalo Suarez Romero,gsuarez87@example.com,0034674365833,Saturday social ride (Casa de Campo),easy,2024-08-26,0.00,yes,2024-08-26T19:45:00Z
+R00158,Ana Jiménez Gómez,ajimenez84@example.net,0034650080402,Women's ride,easy,2024-09-04,0.00,no,2024-09-02T22:31:00Z
+R00101,Álvaro Morales Ramírez,alvaro.morales48@example.net,+34783673636,Women's ride,easy,2024-09-15,0.00,no,2024-09-13T21:01:00Z
+R00314,Marta Romero Muñoz,mromero73@example.com,606 62 73 14,Saturday social ride (Casa de Campo),easy,2024-09-22,0.00,yes,2024-09-20T14:17:00Z
+R00230,Alvaro Alonso Suarez,alvaro.alonso98@example.org,618-375-253,Sunday gravel loop (El Pardo),medium,2024-09-24,0.00,yes,2024-09-24T11:57:00Z
+R00087,NURIA VÁZQUEZ DELGADO,nuria.vazquez@example.org,,Sierra climb day (Navacerrada),hard,2024-10-02,15.00,yes,2024-09-29T20:06:00Z
+R00095,Ainhoa Morales Fernández,AINHOA.MORALES25@EXAMPLE.ORG,+34649455009,Maintenance basics workshop,easy,2024-10-02,25.00,no,2024-10-02T19:20:00Z
+R00204,Álvaro Gutiérrez Martín,Agutierrez80@example.org,,Saturday social ride (Casa de Campo),easy,2024-10-04,0.00,yes,2024-10-02T15:51:00Z
+R00184,Óscar Sánchez,oscar.sanchez52@example.net,+34695121313,Maintenance basics workshop,easy,2024-10-07,25.00,no,2024-10-05T07:00:00Z
+R00197,Rubén Delgado Navarro,Rdelgado83@example.com,+34 773 717 237,Saturday social ride (Casa de Campo),easy,2024-10-07,0.00,no,2024-10-05T22:30:00Z
+R00047,Íñigo  Delgado López,INIGO.DELGADO@EXAMPLE.COM,+34641920513,Saturday social ride (Casa de Campo),easy,2024-10-13,0.00,yes,2024-10-13T14:28:00Z
+R00163,PAULA TORRES MORENO,paula.torres@example.net,(+34) 601072815,Saturday social ride (Casa de Campo),easy,2024-10-13,0.00,no,2024-10-11T17:56:00Z
+R00078,RUBÉN RUBIO GUTIÉRREZ,RUBEN.RUBIO@EXAMPLE.ORG ,+34 688 915 793,Maintenance basics workshop,easy,2024-10-16,25.00,no,2024-10-14T22:20:00Z
+R00260,Ana Martín Delgado,ana.martin@example.net,0034630660272,Maintenance basics workshop,easy,2024-10-30,25.00,yes,2024-10-29T22:31:00Z
+R00134,ADRIÁN MARTÍNEZ ROMERO,adrian.martinez66@example.com,+34 619 982 559,Sierra climb day (Navacerrada),hard,2024-11-06,15.00,yes,2024-11-05T15:22:00Z
+R00041,Clara  Sanz González,csanz91@example.net,695-185-450,Saturday social ride (Casa de Campo),easy,2024-11-09,0.00,yes,2024-11-07T09:59:00Z
+R00252,Sergio  Romero Rodríguez,sergio.romero82@example.com,+34 774 878 851,Sunday gravel loop (El Pardo),medium,2024-11-12,0.00,yes,2024-11-12T18:32:00Z
+R00258,Sofía Sanz Ramos,SSANZ95@EXAMPLE.NET ,613194599,Sierra climb day (Navacerrada),hard,2024-11-14,15.00,no,2024-11-11T22:14:00Z
+R00085,DIEGO RUIZ MORENO,diego.ruiz24@example.org,+34688624370,Saturday social ride (Casa de Campo),easy,2024-11-16,0.00,yes,2024-11-15T12:20:00Z
+R00100,Alvaro Morales Ramirez,Alvaro.morales48@example.net,783 67 36 36,Sierra climb day (Navacerrada),hard,2024-11-16,15.00,no,2024-11-13T19:04:00Z
+R00113,Mario Alonso Ramírez,malonso83@example.org,0034610401384,Saturday social ride (Casa de Campo),easy,2024-11-16,0.00,yes,2024-11-14T14:55:00Z
+R00009,JULIA ÁLVAREZ GÓMEZ,JULIA.ALVAREZ@EXAMPLE.NET,666-497-255,Maintenance basics workshop,easy,2024-11-17,25.00,yes,2024-11-15T21:00:00Z
+R00261,Ana Martín Delgado,ana.delgado@example.org,(+34) 630660272,Women's ride,easy,2024-11-17,0.00,yes,2024-11-16T11:44:00Z
+R00172,Javier Martinez Romero,javier.martinez@example.com,723 83 31 33,Maintenance basics workshop,easy,2024-11-18,25.00,no,2024-11-15T22:48:00Z
+R00155,Sofía  Muñoz Suárez,SOFIA.MUNOZ92@EXAMPLE.COM,699-945-451,Saturday social ride (Casa de Campo),easy,2024-11-22,0.00,no,2024-11-20T14:16:00Z
+R00254,Sergio Romero Rodriguez,SERGIO.ROMERO82@EXAMPLE.COM,(+34) 774878851,Saturday social ride (Casa de Campo),easy,2024-11-22,0.00,yes,2024-11-21T19:20:00Z
+R00116,NOELIA FERNÁNDEZ HERNÁNDEZ,nfernandez95@example.org,683324578,Maintenance basics workshop,easy,2024-11-24,25.00,yes,2024-11-21T07:41:00Z
+R00013,Andrés Moreno Álvarez,AMORENO76@EXAMPLE.COM,+34647684320,Saturday social ride (Casa de Campo),easy,2024-11-27,0.00,yes,2024-11-24T12:16:00Z
+R00141,Maria Romero Moreno,maria.romero@example.com,634-904-320,Sierra climb day (Navacerrada),hard,2024-12-01,15.00,no,2024-11-29T17:55:00Z
+R00115,Álvaro Castro Torres,sin email,629 04 70 44,Saturday social ride (Casa de Campo),easy,2024-12-04,0.00,no,2024-12-03T07:03:00Z
+R00021,Inés Suárez Díaz,ines.suarez@example.org,+34610414656,Maintenance basics workshop,easy,2024-12-06,25.00,no,2024-12-04T08:00:00Z
+R00108, Julia Ortega Sanz ,julia.ortega@example.org,,Sunday gravel loop (El Pardo),medium,2024-12-10,0.00,yes,2024-12-07T15:07:00Z
+R00304,Ana Vázquez Gil,avazquez85@example.net,+34760598789,Saturday social ride (Casa de Campo),easy,2024-12-10,0.00,yes,2024-12-09T20:43:00Z
+R00042,Clara  Sanz González,Csanz91@example.net,695 18 54 50,Sierra climb day (Navacerrada),hard,2024-12-11,15.00,yes,2024-12-08T14:45:00Z
+R00245,Jesús Rodríguez Molina,jrodriguez97@example.net ,+34731268980,Saturday social ride (Casa de Campo),easy,2024-12-17,0.00,no,2024-12-14T07:58:00Z
+R00156,RAÚL PÉREZ BLANCO,Rperez85@example.com,+34652307737,Sunday gravel loop (El Pardo),medium,2024-12-18,0.00,no,2024-12-18T12:29:00Z
+R00202,Lucía González Molina,lucia.alonso66@example.net ,683 44 35 00,Sunday gravel loop (El Pardo),medium,2024-12-24,0.00,yes,2024-12-23T19:50:00Z
+R00056,Daniel Vázquez Alonso,-,0034602534565,Sunday gravel loop (El Pardo),medium,2024-12-26,0.00,yes,2024-12-24T20:43:00Z
+R00194,Lucía Domínguez Domínguez, LUCIA.DOMINGUEZ34@EXAMPLE.ORG,+34 694 581 820,Sierra climb day (Navacerrada),hard,2024-12-31,15.00,yes,2024-12-29T09:47:00Z
+R00313,Marta Romero Muñoz,maria@,(+34) 606627314,Sierra climb day (Navacerrada),hard,2024-12-31,15.00,yes,2024-12-29T11:34:00Z
+R00239,Pablo Moreno Romero,pablo.moreno@example.com,(+34) 602816708,Saturday social ride (Casa de Campo),easy,2025-01-02,0.00,yes,2025-01-02T10:25:00Z
+R00219, Javier Núñez Martín ,Jnunez94@example.net,(+34) 637246602,Sierra climb day (Navacerrada),hard,2025-01-07,15.00,yes,2025-01-04T17:21:00Z
+R00104,Begoña Serrano Sanz,begona.serrano19@example.net,0034638872306,Saturday social ride (Casa de Campo),easy,2025-01-08,0.00,yes,2025-01-06T17:31:00Z
+R00122,INIGO CASTRO MORENO,inigo.castro@example.net,+34755327085,Women's ride,easy,2025-01-08,0.00,no,2025-01-06T07:16:00Z
+R00193,Lucía  Domínguez Domínguez,Lucia.dominguez34@example.org,0034694581820,Saturday social ride (Casa de Campo),easy,2025-01-17,0.00,yes,2025-01-17T14:51:00Z
+R00231,ALVARO ALONSO SUAREZ,alvaro.alonso98@example.org,618 37 52 53,Sierra climb day (Navacerrada),hard,2025-01-21,15.00,yes,2025-01-19T14:30:00Z
+R00264,Lucía Navarro González,Lucia.navarro@example.net,780-665-918,Sierra climb day (Navacerrada),hard,2025-01-23,15.00,yes,2025-01-21T10:41:00Z
+R00283,Mario Ruiz Perez,MARIO.RUIZ74@EXAMPLE.COM,638 73 18 57,Women's ride,easy,2025-01-25,0.00,yes,2025-01-25T21:00:00Z
+R00203,ÁLVARO GUTIÉRREZ MARTÍN,agutierrez80@example.org,,Sunday gravel loop (El Pardo),medium,2025-01-31,0.00,yes,2025-01-30T15:28:00Z
+R00220,Javier  Núñez Martín,,637246602,Women's ride,easy,2025-02-02,0.00,yes,2025-02-02T14:27:00Z
+R00240,OSCAR MARTIN RAMIREZ,Oscar.martin23@example.org,+34 630 848 285,Maintenance basics workshop,easy,2025-02-07,25.00,yes,2025-02-07T15:42:00Z
+R00026,Pilar Sanz Marín,psanz71@example.org,0034743889913,Sierra climb day (Navacerrada),hard,2025-02-24,15.00,no,2025-02-23T18:57:00Z
+R00228,Lucía Ortega López,lortega94@example.net,0034682173521,Saturday social ride (Casa de Campo),easy,2025-02-28,0.00,yes,2025-02-26T17:59:00Z
+R00199,SERGIO LÓPEZ GIL,sergio.lopez@example.net,(+34) 756390084,Women's ride,easy,2025-03-06,0.00,yes,2025-03-03T16:14:00Z
+R00094, Ainhoa Morales Fernández ,AINHOA.MORALES25@EXAMPLE.ORG,649455009,Saturday social ride (Casa de Campo),easy,2025-03-11,0.00,no,2025-03-10T18:55:00Z
+R00120,Hugo Ortega,hugo.ortega10@example.com ,+34623960659,Sierra climb day (Navacerrada),hard,2025-03-12,15.00,no,2025-03-11T17:06:00Z
+R00052,Raúl Navarro Ramírez,raul.navarro@example.org,,Saturday social ride (Casa de Campo),easy,2025-03-17,0.00,yes,2025-03-14T19:55:00Z
+R00109,JULIA ORTEGA SANZ,julia.ortega@example.org ,,Sierra climb day (Navacerrada),hard,2025-03-24,15.00,yes,2025-03-21T22:16:00Z
+R00060,Paula Sánchez Ortiz,psanchez91@example.net,(+34) 690140279,Sunday gravel loop (El Pardo),medium,2025-03-26,0.00,no,2025-03-23T10:49:00Z
+R00144,Pilar Delgado Navarro,pilar.delgado5@example.org,0034675437771,Sierra climb day (Navacerrada),hard,2025-03-26,15.00,yes,2025-03-26T09:50:00Z
+R00213,Inés Serrano Díaz,,660-064-118,Sunday gravel loop (El Pardo),medium,2025-03-29,0.00,yes,2025-03-28T21:01:00Z
+R00180,Paula Blanco Alonso,paula.blanco@example.net,+34665861559,Women's ride,easy,2025-04-01,0.00,yes,2025-03-30T10:13:00Z
+R00148,Clara Torres Torres,Ctorres88@example.com ,0034629993429,Sierra climb day (Navacerrada),hard,2025-04-05,15.00,yes,2025-04-04T20:10:00Z
+R00020,Inés Suárez Díaz,ines.suarez@example.org ,610 41 46 56,Sunday gravel loop (El Pardo),medium,2025-04-06,0.00,no,2025-04-05T11:07:00Z
+R00165,Ana Pérez Martínez,AMARTINEZ94@EXAMPLE.NET,608411277,Women's ride,easy,2025-04-06,0.00,yes,2025-04-05T15:38:00Z
+R00130,ROCIO BLANCO DOMINGUEZ, rocio.blanco56@example.net,+34719528082,Sunday gravel loop (El Pardo),medium,2025-04-18,0.00,no,2025-04-18T21:12:00Z
+R00046,Inés  Díaz Muñoz,ines.diaz9@example.net,0034612413637,Maintenance basics workshop,easy,2025-05-06,25.00,yes,2025-05-06T16:30:00Z
+R00257,Sofía Sanz Ramos,,+34613194599,Maintenance basics workshop,easy,2025-05-06,25.00,no,2025-05-05T15:29:00Z
+R00133,ADRIAN MARTINEZ ROMERO,adrian.martinez66@example.com,0034619982559,Saturday social ride (Casa de Campo),easy,2025-05-15,0.00,yes,2025-05-15T14:38:00Z
+R00198,Rubén Delgado Navarro,rdelgado83@example.com ,(+34) 773717237,Women's ride,easy,2025-05-15,0.00,no,2025-05-12T16:57:00Z
+R00212,Jorge Sánchez Díaz,jorge.sanchez49@example.com,604101352,Saturday social ride (Casa de Campo),easy,2025-05-19,0.00,yes,2025-05-19T18:49:00Z
+R00089,Ainhoa  Ramírez Hernández,ARAMIREZ97@EXAMPLE.NET,0034747844398,Women's ride,easy,2025-05-21,0.00,no,2025-05-19T18:44:00Z
+R00079, Rubén Rubio Gutiérrez ,ruben.rubio@example.org,(+34) 688915793,Saturday social ride (Casa de Campo),easy,2025-05-23,0.00,no,2025-05-23T09:29:00Z
+R00168,Begoña Pérez Ruiz,BPEREZ70@EXAMPLE.ORG,614579269,Sierra climb day (Navacerrada),hard,2025-05-26,15.00,no,2025-05-24T17:30:00Z
+R00237,PABLO MORENO ROMERO,PABLO.MORENO@EXAMPLE.COM,602-816-708,Sunday gravel loop (El Pardo),medium,2025-05-30,0.00,yes,2025-05-27T22:30:00Z
+R00154,Ainhoa Núñez Jiménez,anunez86@example.net,670 59 21 35,Saturday social ride (Casa de Campo),easy,2025-05-31,0.00,no,2025-05-30T08:31:00Z
+R00224,PAULA RAMÍREZ RUIZ,PRAMIREZ77@EXAMPLE.ORG,0034602461092,Saturday social ride (Casa de Campo),easy,2025-06-02,0.00,yes,2025-06-01T21:04:00Z
+R00265,Diego Castro Sanz,Diego.castro69@example.org ,690-398-449,Saturday social ride (Casa de Campo),easy,2025-06-06,0.00,yes,2025-06-04T07:09:00Z
+R00256,Sofía  Sanz Ramos,ssanz95@example.net,(+34) 613194599,Sierra climb day (Navacerrada),hard,2025-06-14,15.00,no,2025-06-14T19:36:00Z
+R00272, Carmen Delgado Sanz ,carmen.delgado5@example.com,680-892-734,Sierra climb day (Navacerrada),hard,2025-06-14,15.00,no,2025-06-12T17:42:00Z
+R00303,ANA VÁZQUEZ GIL,AVAZQUEZ85@EXAMPLE.NET,0034760598789,Saturday social ride (Casa de Campo),easy,2025-06-19,0.00,yes,2025-06-19T20:05:00Z
+R00124,Sergio Delgado González,SERGIO.DELGADO@EXAMPLE.COM,706257895,Sunday gravel loop (El Pardo),medium,2025-07-02,0.00,yes,2025-07-01T09:14:00Z
+R00137,Diego Torres Domínguez,dtorres83@example.net,(+34) 611454911,Sunday gravel loop (El Pardo),medium,2025-07-12,0.00,no,2025-07-12T19:52:00Z
+R00153,Ainhoa Núñez,anunez86@example.net,670 59 21 35,Sierra climb day (Navacerrada),hard,2025-07-19,15.00,no,2025-07-18T14:26:00Z
+R00131,Rocío Blanco Domínguez,,(+34) 719528082,Saturday social ride (Casa de Campo),easy,2025-07-20,0.00,no,2025-07-18T13:55:00Z
+R00147, Clara Torres Torres ,Ctorres88@example.com,(+34) 629993429,Saturday social ride (Casa de Campo),easy,2025-07-21,0.00,yes,2025-07-21T20:37:00Z
+R00196,Rubén Delgado Navarro,RDELGADO83@EXAMPLE.COM,773-717-237,Saturday social ride (Casa de Campo),easy,2025-07-21,0.00,no,2025-07-18T13:23:00Z
+R00192,Rubén Vázquez Hernández,ruben.hernandez@example.com,(+34) 673025120,Maintenance basics workshop,easy,2025-07-22,25.00,yes,2025-07-20T20:39:00Z
+R00287,Sergio González Ruiz,sgonzalez76@example.org,0034792733798,Sierra climb day (Navacerrada),hard,2025-07-22,15.00,yes,2025-07-20T12:55:00Z
+R00037,INIGO CASTRO VAZQUEZ,inigo.castro@example.org,0034655688771,Sierra climb day (Navacerrada),hard,2025-07-30,15.00,yes,2025-07-29T11:26:00Z
+R00306,Inés Marín Álvarez,imarin97@example.org,0034793892055,Saturday social ride (Casa de Campo),easy,2025-08-02,0.00,no,2025-08-01T15:14:00Z
+R00074,Clara González Sanz,clara.gonzalez59@example.org ,(+34) 798524687,Saturday social ride (Casa de Campo),easy,2025-08-07,0.00,yes,2025-08-05T09:31:00Z
+R00093,Sergio Vazquez Romero,Sergio.vazquez22@example.net,666 70 08 88,Saturday social ride (Casa de Campo),easy,2025-08-08,0.00,yes,2025-08-07T19:34:00Z
+R00088,Hugo Jiménez Serrano,hjimenez82@example.org,(+34) 660228592,Women's ride,easy,2025-08-10,0.00,no,2025-08-10T17:17:00Z
+R00035,Begona Ruiz Rubio,begona.ruiz54@example.com,0034641678330,Sierra climb day (Navacerrada),hard,2025-08-13,15.00,no,2025-08-10T09:17:00Z
+R00149,Clara Torres Torres,ctorres88@example.com ,+34 629 993 429,Maintenance basics workshop,easy,2025-08-14,25.00,yes,2025-08-13T10:38:00Z
+R00205,Álvaro Gutiérrez,agutierrez80@example.org,,Maintenance basics workshop,easy,2025-08-22,25.00,yes,2025-08-20T22:07:00Z
+R00145,VICTOR TORRES DELGADO,victor.torres@example.net,659 55 13 97,Sunday gravel loop (El Pardo),medium,2025-08-26,0.00,yes,2025-08-25T10:51:00Z
+R00274,PAULA RODRÍGUEZ MARÍN,paula.marin@example.org,691-032-402,Saturday social ride (Casa de Campo),easy,2025-08-28,0.00,yes,2025-08-28T08:20:00Z
+R00177,Maria Sanchez Lopez,MSANCHEZ91@EXAMPLE.NET,663 05 00 94,Women's ride,easy,2025-09-04,0.00,no,2025-09-04T19:01:00Z
+R00288,Victor Fernandez Ortiz,VFERNANDEZ77@EXAMPLE.COM,(+34) 613338292,Saturday social ride (Casa de Campo),easy,2025-09-05,0.00,yes,2025-09-02T10:52:00Z
+R00221,Javier Núñez Martín,jnunez94@example.net,+34 637 246 602,Sierra climb day (Navacerrada),hard,2025-09-17,15.00,yes,2025-09-14T09:14:00Z
+R00167,Gonzalo Moreno Díaz,gonzalo.moreno93@example.com,,Women's ride,easy,2025-09-20,0.00,yes,2025-09-20T19:42:00Z
+R00110,Raúl Morales Rubio,Rmorales99@example.com ,+34 657 122 453,Maintenance basics workshop,easy,2025-09-22,25.00,no,2025-09-21T13:21:00Z
+R00271,Carmen Delgado Sanz,carmen.delgado5@example.com,0034680892734,Sierra climb day (Navacerrada),hard,2025-09-23,15.00,no,2025-09-22T09:20:00Z
+R00315,Marta Romero Muñoz,MROMERO73@EXAMPLE.COM,(+34) 606627314,Saturday social ride (Casa de Campo),easy,2025-09-25,0.00,yes,2025-09-22T19:44:00Z
+R00003, Carmen Álvarez Serrano ,CARMEN.ALVAREZ75@EXAMPLE.NET,647555456,Women's ride,easy,2025-09-27,0.00,no,2025-09-25T14:38:00Z
+R00107,Irene Gutierrez Gonzalez, igutierrez87@example.org ,(+34) 643464228,Sunday gravel loop (El Pardo),medium,2025-09-27,0.00,no,2025-09-25T09:05:00Z
+R00055,Victor Romero Lopez,vromero81@example.org,0034778637004,Saturday social ride (Casa de Campo),easy,2025-10-03,0.00,yes,2025-10-01T13:31:00Z
+R00080,Rubén Rubio Gutiérrez,ruben.rubio@example.org,+34688915793,Sierra climb day (Navacerrada),hard,2025-10-04,15.00,no,2025-10-04T12:49:00Z
+R00191,Ruben Vazquez Hernandez,ruben.vazquez@example.net,673-025-120,Women's ride,easy,2025-10-04,0.00,yes,2025-10-03T21:27:00Z
+R00201, Sergio López Gil ,SERGIO.LOPEZ@EXAMPLE.NET ,0034756390084,Saturday social ride (Casa de Campo),easy,2025-10-06,0.00,yes,2025-10-03T12:13:00Z
+R00123,Sergio Delgado Gonzalez,sergio.delgado@example.com,+34706257895,Women's ride,easy,2025-10-25,0.00,yes,2025-10-23T08:25:00Z
+R00235,Irene  Domínguez Domínguez,idominguez81@example.com,668-626-656,Maintenance basics workshop,easy,2025-11-05,25.00,yes,2025-11-04T21:08:00Z
+R00259,María Gil,maria.gil@example.com,+34 628 608 702,Saturday social ride (Casa de Campo),easy,2025-11-11,0.00,yes,2025-11-10T19:50:00Z
+R00251,Sofía Martín,smartin78@example.net,724 98 01 87,Saturday social ride (Casa de Campo),easy,2025-11-13,0.00,no,2025-11-12T09:57:00Z
+R00170,SOFÍA ROMERO HERNÁNDEZ, sofia.romero85@example.net,(+34) 619262551,Sierra climb day (Navacerrada),hard,2025-11-15,15.00,yes,2025-11-12T18:34:00Z
+R00049,SERGIO NUNEZ ROMERO,sergio.nunez38@example.com ,(+34) 784133208,Sierra climb day (Navacerrada),hard,2025-11-16,15.00,yes,2025-11-14T11:49:00Z
+R00064,ROCÍO RAMOS GONZÁLEZ,rocio.ramos26@example.net,613 91 21 76,Saturday social ride (Casa de Campo),easy,2025-11-16,0.00,no,2025-11-13T19:08:00Z
+R00279,Paula Suárez Díaz,psuarez84@example.net,0034664980507,Sunday gravel loop (El Pardo),medium,2025-11-16,0.00,yes,2025-11-14T07:30:00Z
+R00291,Adrián Castro Domínguez,ACASTRO85@EXAMPLE.ORG,+34740827277,Saturday social ride (Casa de Campo),easy,2025-11-16,0.00,yes,2025-11-15T13:21:00Z
+R00323,SOFIA RAMIREZ ROMERO,sofia.ramirez@example.org,+34 657 608 355,Sierra climb day (Navacerrada),hard,2025-11-20,15.00,no,2025-11-18T13:30:00Z
+R00069,Rocío Blanco Rodríguez,rocio.blanco45@example.net,0034753776322,Women's ride,easy,2025-11-21,0.00,no,2025-11-21T16:08:00Z
+R00232,Álvaro Núñez Ruiz,Alvaro.nunez@example.org,0034652542232,Sunday gravel loop (El Pardo),medium,2025-11-21,0.00,yes,2025-11-21T10:52:00Z
+R00312,MARIO RAMIREZ SUAREZ,mramirez81@example.com,671-112-162,Saturday social ride (Casa de Campo),easy,2025-11-21,0.00,yes,2025-11-20T12:41:00Z
+R00040,Paula Martín Jiménez,PMARTIN77@EXAMPLE.COM,+34605846699,Maintenance basics workshop,easy,2025-11-23,25.00,yes,2025-11-20T20:50:00Z
+R00182,Raúl  Ortega Díaz,raul.ortega23@example.com ,+34688874018,Saturday social ride (Casa de Campo),easy,2025-11-25,0.00,yes,2025-11-23T14:32:00Z
+R00014,Íñigo  López Rodríguez,inigo.lopez@example.com,,Sunday gravel loop (El Pardo),medium,2025-11-26,0.00,yes,2025-11-23T07:58:00Z
+R00292,Carmen García Jiménez,CGARCIA86@EXAMPLE.ORG ,678505385,Sierra climb day (Navacerrada),hard,2025-11-27,15.00,no,2025-11-26T18:37:00Z
+R00143,Lucía Fernández Gómez,lucia.fernandez88@example.com,+34776208983,Maintenance basics workshop,easy,2025-11-30,25.00,yes,2025-11-29T19:55:00Z
+R00273,Paula Rodriguez Marin,paula.rodriguez85@example.net,691 03 24 02,Saturday social ride (Casa de Campo),easy,2025-12-01,0.00,yes,2025-12-01T07:48:00Z
+R00276,Maria Hernandez Gil,mhernandez79@example.net ,,Women's ride,easy,2025-12-05,0.00,yes,2025-12-02T20:29:00Z
+R00247,Íñigo Ruiz Martín,inigo.ruiz74@example.com,623 39 76 03,Maintenance basics workshop,easy,2025-12-06,25.00,no,2025-12-03T20:44:00Z
+R00216,Sofia Jimenez Navarro,sofia.jimenez36@example.org,0034692085615,Maintenance basics workshop,easy,2025-12-15,25.00,no,2025-12-15T07:20:00Z
+R00206,Raul Serrano Sanz,rserrano83@example.org,636-493-693,Maintenance basics workshop,easy,2025-12-17,25.00,yes,2025-12-15T12:26:00Z
+R00111,Raul Morales Rubio,rmorales99@example.com,+34 657 122 453,Maintenance basics workshop,easy,2025-12-18,25.00,no,2025-12-15T13:02:00Z
+R00002,Ana López Ruiz,ana.ruiz10@example.org,685149479,Women's ride,easy,2025-12-21,0.00,yes,2025-12-20T17:19:00Z
+R00028,Ainhoa Torres Ramos,AINHOA.TORRES79@EXAMPLE.NET,0034680699556,Maintenance basics workshop,easy,2025-12-22,25.00,no,2025-12-22T19:46:00Z
+R00236,Clara Martínez García,clara.martinez@example.org,,Saturday social ride (Casa de Campo),easy,2025-12-22,0.00,yes,2025-12-21T10:54:00Z
+R00027,Ainhoa  Torres Ramos,AINHOA.TORRES79@EXAMPLE.NET,(+34) 680699556,Maintenance basics workshop,easy,2025-12-24,25.00,no,2025-12-22T09:30:00Z
+R00015,Íñigo López Rodríguez,inigo.lopez@example.com,,Saturday social ride (Casa de Campo),easy,2025-12-27,0.00,yes,2025-12-25T16:37:00Z
+R00178,MARÍA SÁNCHEZ LÓPEZ,Msanchez91@example.net,663050094,Maintenance basics workshop,easy,2025-12-29,25.00,no,2025-12-28T20:28:00Z
+R00075,Clara González Sanz,clara.gonzalez59@example.org,0034798524687,Women's ride,easy,2025-12-31,0.00,yes,2025-12-28T14:09:00Z
+R00010,Julia Álvarez Gómez,,666 49 72 55,Sierra climb day (Navacerrada),hard,2026-01-03,15.00,yes,2026-01-02T14:44:00Z
+R00248,MARTINA TORRES PÉREZ,,(+34) 642941701,Maintenance basics workshop,easy,2026-01-03,25.00,yes,2026-01-01T21:21:00Z
+R00278,Paula  Suárez Díaz,PSUAREZ84@EXAMPLE.NET,0034664980507,Saturday social ride (Casa de Campo),easy,2026-01-08,0.00,yes,2026-01-08T11:37:00Z
+R00031,Óscar Morales López,OSCAR.MORALES15@EXAMPLE.COM ,(+34) 647606205,Sierra climb day (Navacerrada),hard,2026-01-09,15.00,no,2026-01-07T22:22:00Z
+R00008,Begoña Sanz Álvarez,Begona.alvarez@example.com,790-501-330,Saturday social ride (Casa de Campo),easy,2026-01-12,0.00,yes,2026-01-11T19:51:00Z
+R00308,Ainhoa Núñez Moreno,anunez88@example.org ,674073449,Maintenance basics workshop,easy,2026-01-12,25.00,yes,2026-01-11T13:20:00Z
+R00136,Victor Martin Lopez,javi.gomez@example,671279858,Maintenance basics workshop,easy,2026-01-14,25.00,yes,2026-01-11T11:45:00Z
+R00082,Adrián Ruiz Gómez,Adrian.ruiz@example.net,625599368,Women's ride,easy,2026-01-16,0.00,no,2026-01-14T16:29:00Z
+R00030,IVÁN ORTIZ SERRANO,Iortiz81@example.org,,Sierra climb day (Navacerrada),hard,2026-01-17,15.00,yes,2026-01-16T22:12:00Z
+R00150,ELENA VÁZQUEZ MORALES,Elena.vazquez11@example.org,(+34) 642521582,Saturday social ride (Casa de Campo),easy,2026-01-21,0.00,yes,2026-01-19T07:17:00Z
+R00174,Paula Suárez Martín,PSUAREZ90@EXAMPLE.NET,647806284,Women's ride,easy,2026-01-22,0.00,yes,2026-01-20T07:39:00Z
+R00222, Pablo Díaz Domínguez ,pablo.diaz@example.net,+34770845139,Maintenance basics workshop,easy,2026-01-22,25.00,no,2026-01-21T12:27:00Z
+R00309,Ainhoa  Núñez Moreno,anunez88@example.org,674-073-449,Sierra climb day (Navacerrada),hard,2026-01-24,15.00,yes,2026-01-22T10:28:00Z
+R00135,Laura Navarro Gil,laura.navarro75@example.com ,696132106,Saturday social ride (Casa de Campo),easy,2026-01-26,0.00,yes,2026-01-25T10:27:00Z
+R00166,DIEGO BLANCO GIL,,603-852-970,Saturday social ride (Casa de Campo),easy,2026-01-29,0.00,no,2026-01-27T10:24:00Z
+R00099,JAVIER TORRES TORRES,javier.torres23@example.com,614 81 47 78,Saturday social ride (Casa de Campo),easy,2026-01-30,0.00,yes,2026-01-28T08:36:00Z
+R00175,Paula Suárez Martín,psuarez90@example.net,647806284,Saturday social ride (Casa de Campo),easy,2026-02-05,0.00,yes,2026-02-04T07:39:00Z
+R00019,Inés Suárez Díaz,ines.suarez@example.org,+34610414656,Sunday gravel loop (El Pardo),medium,2026-02-06,0.00,no,2026-02-03T21:29:00Z
+R00039,Paula Martin Jimenez,pmartin77@example.com,605-846-699,Sunday gravel loop (El Pardo),medium,2026-02-08,0.00,yes,2026-02-06T08:43:00Z
+R00105,Álvaro García Moreno,agarcia88@example.org,0034617644615,Sunday gravel loop (El Pardo),medium,2026-02-09,0.00,yes,2026-02-08T10:17:00Z
+R00299,Irene  García González,igarcia71@example.net,(+34) 602750999,Sunday gravel loop (El Pardo),medium,2026-02-11,0.00,no,2026-02-09T13:57:00Z
+R00311,MARIO RAMIREZ SUAREZ,Mramirez81@example.com,+34671112162,Saturday social ride (Casa de Campo),easy,2026-02-11,0.00,yes,2026-02-09T07:07:00Z
+R00190,Oscar Jimenez Delgado,OSCAR.JIMENEZ@EXAMPLE.NET ,+34699532247,Women's ride,easy,2026-02-12,0.00,yes,2026-02-10T18:21:00Z
+R00302,Jorge Navarro Gutiérrez,jorge.navarro77@example.org,631-602-173,Sierra climb day (Navacerrada),hard,2026-02-19,15.00,no,2026-02-17T08:32:00Z
+R00142,LUCÍA FERNÁNDEZ GÓMEZ,lucia.fernandez88@example.com,776-208-983,Women's ride,easy,2026-02-20,0.00,yes,2026-02-17T11:59:00Z
+R00062,SERGIO ALVAREZ CASTRO,sergio.alvarez27@example.net,+34613123671,Women's ride,easy,2026-02-28,0.00,yes,2026-02-26T13:25:00Z
+R00138,Inés Domínguez Pérez,no tiene,727-808-656,Women's ride,easy,2026-03-01,0.00,yes,2026-02-27T22:48:00Z
+R00310,Mario  Ramírez Suárez,mramirez81@example.com,+34671112162,Maintenance basics workshop,easy,2026-03-03,25.00,yes,2026-03-03T21:35:00Z
+R00001,Ana López Ruiz,ana.lopez77@example.com,685-149-479,Sunday gravel loop (El Pardo),medium,2026-03-06,0.00,yes,2026-03-05T10:01:00Z
+R00070, Rocío Blanco Rodríguez ,rocio.blanco45@example.net,(+34) 753776322,Women's ride,easy,2026-03-07,0.00,no,2026-03-06T09:07:00Z
+R00125,Sergio Delgado González,Sergio.delgado@example.com,+34706257895,Maintenance basics workshop,easy,2026-03-08,25.00,yes,2026-03-05T18:32:00Z
+R00286,Rubén Rodríguez Suárez,Rrodriguez71@example.net,+34611689242,Sierra climb day (Navacerrada),hard,2026-03-10,15.00,no,2026-03-08T12:45:00Z
+R00045,Tomás Martínez Domínguez,tomas.martinez3@example.org,630 24 96 96,Sierra climb day (Navacerrada),hard,2026-03-11,15.00,yes,2026-03-11T10:37:00Z
+R00266,Diego Castro,diego.castro69@example.org,(+34) 690398449,Sunday gravel loop (El Pardo),medium,2026-03-12,0.00,yes,2026-03-10T20:39:00Z
+R00183,Raúl Ortega Díaz,RAUL.ORTEGA23@EXAMPLE.COM,688 87 40 18,Maintenance basics workshop,easy,2026-03-16,25.00,yes,2026-03-16T21:55:00Z
+R00241,SOFIA RODRIGUEZ RUBIO,,682437067,Saturday social ride (Casa de Campo),easy,2026-03-21,0.00,yes,2026-03-19T15:54:00Z
+R00048,Pablo Torres Morales,,670-444-185,Maintenance basics workshop,easy,2026-03-22,25.00,yes,2026-03-19T15:32:00Z
+R00195,LUCIA DOMINGUEZ DOMINGUEZ,LUCIA.DOMINGUEZ34@EXAMPLE.ORG,694 58 18 20,Women's ride,easy,2026-03-22,0.00,yes,2026-03-22T08:52:00Z
+R00140,Jorge Castro Garcia,Jorge.castro@example.org,753950302,Sunday gravel loop (El Pardo),medium,2026-03-25,0.00,no,2026-03-23T14:43:00Z
+R00185, Óscar Sánchez Rubio ,Oscar.sanchez52@example.net,695121313,Sierra climb day (Navacerrada),hard,2026-03-25,15.00,no,2026-03-24T19:39:00Z
+R00160, Ana Rubio Suárez ,Arubio75@example.com,+34 705 062 986,Saturday social ride (Casa de Campo),easy,2026-03-29,0.00,yes,2026-03-29T17:30:00Z
+R00091,Lucía Martínez Martín,LMARTINEZ94@EXAMPLE.ORG,+34 613 110 955,Sierra climb day (Navacerrada),hard,2026-04-07,15.00,no,2026-04-07T14:45:00Z
+R00092,SERGIO GUTIÉRREZ RAMOS,sgutierrez95@example.net,(+34) 713850889,Maintenance basics workshop,easy,2026-04-08,25.00,no,2026-04-07T15:16:00Z
+R00214, Pilar Blanco Gómez ,Pilar.blanco@example.net,+34665186489,Sunday gravel loop (El Pardo),medium,2026-04-08,0.00,yes,2026-04-06T20:43:00Z
+R00077,Adrian Nunez Alonso,Adrian.nunez@example.net,,Women's ride,easy,2026-04-12,0.00,no,2026-04-10T11:09:00Z
+R00073,Marta  Vázquez Ortega,marta.vazquez@example.com,(+34) 631370712,Sierra climb day (Navacerrada),hard,2026-04-15,15.00,no,2026-04-14T16:57:00Z
+R00253,Sergio Romero Rodríguez,SERGIO.ROMERO82@EXAMPLE.COM,774-878-851,Women's ride,easy,2026-04-17,0.00,yes,2026-04-15T17:47:00Z
+R00162,OSCAR PEREZ SANZ,operez70@example.net,(+34) 761524736,Saturday social ride (Casa de Campo),easy,2026-04-20,0.00,yes,2026-04-20T10:09:00Z
+R00006,CLARA RODRIGUEZ JIMENEZ,CJIMENEZ96@EXAMPLE.NET,+34649574382,Maintenance basics workshop,easy,2026-04-22,25.00,no,2026-04-21T13:14:00Z
+R00318,Lucía Sánchez Ruiz,lucia.sanchez90@example.com,(+34) 772392956,Sunday gravel loop (El Pardo),medium,2026-04-27,0.00,yes,2026-04-27T18:59:00Z
+R00106,Álvaro  García Moreno,Alvaro.moreno2@example.com,0034617644615,Sierra climb day (Navacerrada),hard,2026-04-28,15.00,yes,2026-04-25T09:41:00Z
+R00223,Paula  Ramírez Ruiz,pramirez77@example.org,+34 602 461 092,Women's ride,easy,2026-04-29,0.00,yes,2026-04-28T12:52:00Z
+R00171,Sofía  Romero Hernández,sofia.romero85@example.net ,619-262-551,Saturday social ride (Casa de Campo),easy,2026-05-02,0.00,yes,2026-05-01T07:15:00Z
+R00249,Noelia  Alonso Sánchez,NOELIA.ALONSO@EXAMPLE.NET,+34683725426,Saturday social ride (Casa de Campo),easy,2026-05-04,0.00,yes,2026-05-01T12:45:00Z
+R00022,Pilar Ruiz Vázquez,pilar.ruiz43@example.org,652-563-955,Sunday gravel loop (El Pardo),medium,2026-05-13,0.00,no,2026-05-12T17:33:00Z
+R00284, Javier Martín Gil ,javier.martin@example.com,687-645-242,Sierra climb day (Navacerrada),hard,2026-05-15,15.00,yes,2026-05-12T08:16:00Z
+R00083,Diego Ruiz,diego.ruiz24@example.org,688624370,Sierra climb day (Navacerrada),hard,2026-05-16,15.00,yes,2026-05-13T18:59:00Z
+R00321,HUGO NUNEZ GIL,,+34754014487,Sunday gravel loop (El Pardo),medium,2026-05-16,0.00,yes,2026-05-16T12:17:00Z
+R00151,Adrián Rodríguez,ARODRIGUEZ74@EXAMPLE.COM,+34 751 015 322,Sunday gravel loop (El Pardo),medium,2026-05-20,0.00,no,2026-05-18T13:45:00Z
+R00066,Tomás Marín,tmarin91@example.org,0034756822831,Saturday social ride (Casa de Campo),easy,2026-05-22,0.00,yes,2026-05-19T15:16:00Z
+R00173,Noelia Pérez Molina,NOELIA.PEREZ60@EXAMPLE.COM,+34613519760,Sunday gravel loop (El Pardo),medium,2026-05-23,0.00,yes,2026-05-20T17:37:00Z
+R00017,Pablo Moreno Ruiz,pablo.moreno@example.net,+34761454374,Sunday gravel loop (El Pardo),medium,2026-05-24,0.00,no,2026-05-21T15:45:00Z
+R00285,RUBEN RODRIGUEZ SUAREZ,Rrodriguez71@example.net,+34611689242,Sierra climb day (Navacerrada),hard,2026-05-24,15.00,no,2026-05-22T13:21:00Z
+R00301,Jorge Navarro Gutiérrez,jorge.navarro77@example.org,631 60 21 73,Sunday gravel loop (El Pardo),medium,2026-05-26,0.00,no,2026-05-24T22:42:00Z
+R00281,Inés Martínez Castro,INES.MARTINEZ@EXAMPLE.ORG,+34 699 800 267,Saturday social ride (Casa de Campo),easy,2026-06-01,0.00,yes,2026-06-01T21:38:00Z
+R00146,Diego Pérez Morales,diego.perez77@example.com,663-114-704,Women's ride,easy,2026-06-09,0.00,yes,2026-06-06T10:15:00Z
+R00289, Víctor Fernández Ortiz ,VFERNANDEZ77@EXAMPLE.COM,+34613338292,Saturday social ride (Casa de Campo),easy,2026-06-15,0.00,yes,2026-06-12T10:00:00Z
+R00018,Pablo Moreno Ruiz,pablo.moreno@example.net,(+34) 761454374,Women's ride,easy,2026-06-17,0.00,no,2026-06-15T09:03:00Z
+R00225,PILAR DELGADO CASTRO,pdelgado99@example.org,663037865,Saturday social ride (Casa de Campo),easy,2026-06-18,0.00,yes,2026-06-16T12:43:00Z
+R00316,Marta  Fernández Castro,marta.fernandez@example.org,(+34) 647176192,Sunday gravel loop (El Pardo),medium,2026-06-18,0.00,yes,2026-06-17T10:04:00Z
+R00065,Tomás Marín Delgado,tmarin91@example.org,+34756822831,Sunday gravel loop (El Pardo),medium,2026-06-19,0.00,yes,2026-06-16T16:06:00Z
+R00176,PAULA SUÁREZ MARTÍN,PSUAREZ90@EXAMPLE.NET,647 80 62 84,Maintenance basics workshop,easy,2026-06-20,25.00,yes,2026-06-19T16:26:00Z
+R00298,María García,maria.garcia@example.net,638 86 52 53,Sunday gravel loop (El Pardo),medium,2026-06-22,0.00,yes,2026-06-20T14:57:00Z
+R00005,Clara Rodríguez Jiménez,,649-574-382,Maintenance basics workshop,easy,2026-06-23,25.00,no,2026-06-23T19:13:00Z
+R00181,Raul Ortega Diaz, Raul.ortega23@example.com ,+34 688 874 018,Saturday social ride (Casa de Campo),easy,2026-06-26,0.00,yes,2026-06-23T13:43:00Z
+R00255,María  Blanco Gómez,maria.blanco55@example.com,0034633064823,Sierra climb day (Navacerrada),hard,2026-07-05,15.00,no,2026-07-03T18:50:00Z
+R00090,Lucía Martínez Martín,LMARTINEZ94@EXAMPLE.ORG,+34 613 110 955,Women's ride,easy,2026-07-06,0.00,no,2026-07-06T20:52:00Z
+R00229,Marta Rubio Rodríguez,mrubio79@example.com,+34 666 076 810,Sierra climb day (Navacerrada),hard,2026-07-08,15.00,yes,2026-07-05T18:17:00Z
+R00016,Ainhoa García Díaz,agarcia94@example.com,603804157,Sierra climb day (Navacerrada),hard,2026-07-14,15.00,no,2026-07-13T12:06:00Z
+R00210,NOELIA GUTIERREZ RAMOS,NOELIA.GUTIERREZ73@EXAMPLE.ORG ,694265041,Sierra climb day (Navacerrada),hard,2026-07-23,15.00,no,2026-07-20T09:23:00Z
+R00275,María Hernández Gil,mhernandez79@example.net,,Women's ride,easy,2026-07-23,0.00,yes,2026-07-22T07:08:00Z
+R00290, Jesús Suárez Alonso ,JSUAREZ96@EXAMPLE.ORG,+34617516321,Sierra climb day (Navacerrada),hard,2026-07-24,15.00,yes,2026-07-21T12:39:00Z
+R00044,Rocío Ortiz,Rocio.ortiz59@example.com ,665 94 23 32,Saturday social ride (Casa de Campo),easy,2026-07-25,0.00,yes,2026-07-25T17:41:00Z
+R00243,Sofía Rodríguez Rubio,sofia.rodriguez@example.org,682437067,Maintenance basics workshop,easy,2026-07-30,25.00,yes,2026-07-27T17:14:00Z
+R00305,Begoña Jiménez,BJIMENEZ74@EXAMPLE.ORG,0034665064535,Maintenance basics workshop,easy,2026-08-01,25.00,no,2026-07-29T16:52:00Z
+R00217,SOFÍA JIMÉNEZ NAVARRO,sofia.jimenez36@example.org,0034692085615,Sierra climb day (Navacerrada),hard,2026-08-03,15.00,no,2026-07-31T10:28:00Z
+R00270,ALVARO NUNEZ DELGADO,n/a,603927918,Women's ride,easy,2026-08-06,0.00,yes,2026-08-04T11:53:00Z
+R00117,Inigo Martin Moreno,inigo.martin@example.com,+34 699 099 185,Saturday social ride (Casa de Campo),easy,2026-08-07,0.00,yes,2026-08-07T19:21:00Z
+R00234,Mario Ruiz López,mruiz80@example.org,613612423,Saturday social ride (Casa de Campo),easy,2026-08-07,0.00,yes,2026-08-07T11:55:00Z
+R00268,Víctor Gutiérrez,victor.gutierrez50@example.org,689 22 82 25,Saturday social ride (Casa de Campo),easy,2026-08-07,0.00,yes,2026-08-05T15:56:00Z
+R00324,SOFÍA RAMÍREZ ROMERO,SOFIA.RAMIREZ@EXAMPLE.ORG,657608355,Saturday social ride (Casa de Campo),easy,2026-08-12,0.00,no,2026-08-10T21:33:00Z
+R00033,Diego Gil,DIEGO.TORRES@EXAMPLE.NET,(+34) 685058455,Women's ride,easy,2026-08-13,0.00,no,2026-08-10T10:47:00Z
+R00126,Álvaro Torres Pérez,alvaro.ruiz@example.org,(+34) 642941701,Women's ride,easy,2026-08-14,0.00,yes,2026-08-12T18:11:00Z
+R00076,Adrian Nunez Alonso,Adrian.nunez@example.net,,Sierra climb day (Navacerrada),hard,2026-08-20,15.00,no,2026-08-17T13:03:00Z
+R00103,Pilar Ramos Jiménez,pilar.ramos@example.com,+34 643 236 436,Sierra climb day (Navacerrada),hard,2026-08-21,15.00,yes,2026-08-21T22:40:00Z
+R00011,ANDRES MORENO ALVAREZ,amoreno76@example.com ,0034647684320,Maintenance basics workshop,easy,2026-08-22,25.00,yes,2026-08-20T22:03:00Z
+R00007,Begoña Sanz Álvarez,BSANZ70@EXAMPLE.NET,+34790501330,Women's ride,easy,2026-08-26,0.00,yes,2026-08-26T21:04:00Z
+R00227,RAÚL ROMERO MORENO,raul.romero87@example.com,(+34) 653231293,Sierra climb day (Navacerrada),hard,2026-08-28,15.00,yes,2026-08-28T13:07:00Z
+R00269,Álvaro Núñez Delgado,alvaro.nunez89@example.net,0034603927918,Maintenance basics workshop,easy,2026-09-03,25.00,yes,2026-09-01T12:18:00Z
+R00068,LAURA GUTIÉRREZ MORALES,laura.gutierrez91@example.net,+34684087615,Women's ride,easy,2026-09-14,0.00,yes,2026-09-11T18:34:00Z
+R00218,Sofía Jiménez Navarro,sofia.jimenez36@example.org,692 08 56 15,Sierra climb day (Navacerrada),hard,2026-09-14,15.00,no,2026-09-14T13:24:00Z
+R00189,Hugo Morales Pérez,hmorales98@example.com ,,Saturday social ride (Casa de Campo),easy,2026-09-16,0.00,no,2026-09-15T15:51:00Z
+R00238,PABLO MORENO ROMERO,PABLO.MORENO@EXAMPLE.COM,+34 602 816 708,Maintenance basics workshop,easy,2026-09-16,25.00,yes,2026-09-13T11:29:00Z
+R00067,Pilar Alonso Ortega,PALONSO88@EXAMPLE.NET ,0034655687608,Sunday gravel loop (El Pardo),medium,2026-09-18,0.00,yes,2026-09-16T12:39:00Z
+R00098,Javier Torres Torres,,0034614814778,Sunday gravel loop (El Pardo),medium,2026-09-19,0.00,yes,2026-09-16T22:06:00Z
+R00200,Sergio López Gil,sergio.lopez@example.net,0034756390084,Sunday gravel loop (El Pardo),medium,2026-09-19,0.00,yes,2026-09-19T07:27:00Z
+R00169,Sofía Romero Hernández,SOFIA.ROMERO85@EXAMPLE.NET ,619262551,Sunday gravel loop (El Pardo),medium,2026-09-21,0.00,yes,2026-09-21T11:51:00Z
+R00300,Jorge Navarro Gutiérrez,JORGE.NAVARRO77@EXAMPLE.ORG ,+34631602173,Saturday social ride (Casa de Campo),easy,2026-09-25,0.00,no,2026-09-24T07:41:00Z
+R00161,Nuria García Gutiérrez,Ngarcia99@example.org,0034601249744,Maintenance basics workshop,easy,2026-09-28,25.00,yes,2026-09-28T11:00:00Z
+R00053,Raúl Navarro Ramírez,RAUL.NAVARRO@EXAMPLE.ORG,,Women's ride,easy,2026-09-29,0.00,yes,2026-09-29T14:11:00Z
+R00297,Mario González Molina,MARIO.GONZALEZ@EXAMPLE.COM,683-443-500,Women's ride,easy,2026-10-01,0.00,yes,2026-09-30T08:02:00Z
+R00320,PILAR ALONSO CASTRO,palonso93@example.net,+34790069964,Maintenance basics workshop,easy,2026-10-03,25.00,yes,2026-10-02T17:18:00Z
+R00319,PAULA SÁNCHEZ BLANCO,PAULA.SANCHEZ49@EXAMPLE.NET,,Sierra climb day (Navacerrada),hard,2026-10-04,15.00,yes,2026-10-04T13:43:00Z
+R00061,Sergio Alvarez Castro,sergio.alvarez27@example.net,613123671,Sierra climb day (Navacerrada),hard,2026-10-08,15.00,yes,2026-10-05T10:37:00Z
+R00081, Adrián Ruiz Gómez ,ADRIAN.RUIZ@EXAMPLE.NET,625-599-368,Women's ride,easy,2026-10-13,0.00,no,2026-10-13T22:31:00Z
+R00209,Noelia Gutiérrez Ramos,noelia.gutierrez73@example.org,694265041,Saturday social ride (Casa de Campo),easy,2026-10-15,0.00,no,2026-10-12T14:47:00Z
+R00233,Alvaro Nunez Ruiz,ALVARO.NUNEZ@EXAMPLE.ORG,652-542-232,Sunday gravel loop (El Pardo),medium,2026-10-16,0.00,yes,2026-10-16T19:43:00Z
+R00262,Álvaro Ortiz López,ALVARO.ORTIZ35@EXAMPLE.COM,668780106,Saturday social ride (Casa de Campo),easy,2026-10-20,0.00,yes,2026-10-18T15:32:00Z
+R00050,SERGIO NÚÑEZ ROMERO,sergio.nunez38@example.com,+34784133208,Sunday gravel loop (El Pardo),medium,2026-10-21,0.00,yes,2026-10-20T21:24:00Z
+R00317,MARTA FERNÁNDEZ CASTRO,marta.fernandez@example.org,647-176-192,Sunday gravel loop (El Pardo),medium,2026-10-23,0.00,yes,2026-10-21T11:03:00Z
+R00043,Clara Sanz Gonzalez,CSANZ91@EXAMPLE.NET,(+34) 695185450,Maintenance basics workshop,easy,2026-10-24,25.00,yes,2026-10-24T14:54:00Z
+R00244,Jesús Rodríguez Molina,JRODRIGUEZ97@EXAMPLE.NET,731268980,Women's ride,easy,2026-10-25,0.00,no,2026-10-24T09:08:00Z
+R00038,Paula Romero Gutiérrez,PAULA.ROMERO@EXAMPLE.COM,+34 747 369 725,Sierra climb day (Navacerrada),hard,2026-10-26,15.00,yes,2026-10-24T11:49:00Z
+R00293,CLARA MARTINEZ MORALES,clara.martinez67@example.com,(+34) 642847322,Women's ride,easy,2026-10-26,0.00,yes,2026-10-25T10:40:00Z
+R00188,HUGO MORALES PEREZ,Hmorales98@example.com,,Saturday social ride (Casa de Campo),easy,2026-10-29,0.00,no,2026-10-26T18:59:00Z
+R00025,GONZALO HERNANDEZ SERRANO,gonzalo.hernandez13@example.com,648-645-966,Women's ride,easy,2026-10-31,0.00,no,2026-10-29T17:33:00Z
+R00063,Rocío Ramos González,rocio.ramos26@example.net ,613 91 21 76,Maintenance basics workshop,easy,2026-11-02,25.00,no,2026-10-30T10:16:00Z
+R00164,Ana Perez Martinez,ana.perez1@example.net,608411277,Maintenance basics workshop,easy,2026-11-05,25.00,yes,2026-11-05T07:37:00Z
+R00187,Hugo Morales Pérez,hmorales98@example.com,,Sunday gravel loop (El Pardo),medium,2026-11-10,0.00,no,2026-11-09T09:37:00Z
+R00277,MARIA HERNANDEZ GIL,MHERNANDEZ79@EXAMPLE.NET,,Women's ride,easy,2026-11-18,0.00,yes,2026-11-16T21:24:00Z
+R00250,Noelia  Alonso Sánchez,NOELIA.SANCHEZ@EXAMPLE.COM,+34683725426,Saturday social ride (Casa de Campo),easy,2026-11-19,0.00,yes,2026-11-19T08:50:00Z
+R00267,VICTOR GUTIERREZ SUAREZ,victor.gutierrez50@example.org,689 22 82 25,Saturday social ride (Casa de Campo),easy,2026-11-19,0.00,yes,2026-11-19T09:49:00Z
+R00032,Diego Gil Torres,dgil77@example.net ,685058455,Sierra climb day (Navacerrada),hard,2026-11-20,15.00,no,2026-11-17T11:43:00Z
+R00102,Pilar Ramos Jiménez,PILAR.RAMOS@EXAMPLE.COM ,643236436,Women's ride,easy,2026-11-20,0.00,yes,2026-11-17T21:52:00Z
+R00029,Iván Ortiz Serrano,iortiz81@example.org,,Sunday gravel loop (El Pardo),medium,2026-11-23,0.00,yes,2026-11-22T22:50:00Z
+R00215,Pilar Blanco Gómez,pilar.blanco@example.net,665186489,Sunday gravel loop (El Pardo),medium,2026-11-24,0.00,yes,2026-11-24T17:42:00Z
+R00139,Inés Domínguez Pérez,idominguez83@example.net ,0034727808656,Saturday social ride (Casa de Campo),easy,2026-11-30,0.00,yes,2026-11-28T16:58:00Z
+R00296,Mario González Molina, mario.gonzalez@example.com,683 44 35 00,Sunday gravel loop (El Pardo),medium,2026-12-01,0.00,yes,2026-12-01T07:47:00Z
+R00246,Víctor Martínez,vortega98@example.com,0034699800267,Saturday social ride (Casa de Campo),easy,2026-12-03,0.00,yes,2026-12-02T21:46:00Z
+R00322,Sofía Ramírez Romero,SOFIA.RAMIREZ@EXAMPLE.ORG,657 60 83 55,Maintenance basics workshop,easy,2026-12-03,25.00,no,2026-12-03T11:24:00Z
+R00242,Sofía Rodríguez Rubio,sofia.rodriguez@example.org,(+34) 682437067,Saturday social ride (Casa de Campo),easy,2026-12-04,0.00,yes,2026-12-02T09:57:00Z
+R00295,MARIO GONZÁLEZ MOLINA, mario.gonzalez@example.com,+34 683 443 500,Women's ride,easy,2026-12-04,0.00,yes,2026-12-02T15:43:00Z

@@ -1,0 +1,467 @@
+ticket_id,customer_name,phone,postcode,bike_model,service_type,checked_in,amount_eur,sms_reminders
+T5000,Elena  Hernández Serrano,0034683340199,28020,Hybrid commuter,Brake bleed,28/08/2025,"43,31",
+T5001,ELENA HERNÁNDEZ SERRANO,(+34) 683340199,28020,Hybrid commuter,Full service,04/06/2023,110.15,Y
+T5002,Noelia Ramírez Gómez,661-958-300,28850,Folding bike,Drivetrain replacement (labour),03/05/2025,"42,11",
+T5003,Noelia  Ramírez Gómez,(+34) 661958300,28850,Folding bike,Basic tune-up,22/08/2023,42.33,Y
+T5004,Noelia Ramírez Gómez,661 95 83 00,,Folding bike,Brake bleed,01/05/2024,"35,77",Y
+T5005,Noelia Ramírez Gómez,661958300,,Folding bike,Full service,03/11/2024,"107,71",N
+T5006,MARTA LÓPEZ GARCÍA,+34 643 015 579,28045,Old steel road bike,Basic tune-up,19/05/2026,"41,30",Y
+T5007,MARTA LOPEZ GARCIA,643-015-579,28045,Old steel road bike,Bike fitting,16/10/2024,"106,55",Y
+T5008,Marta López García,(+34) 643015579,28045,Old steel road bike,Drivetrain replacement (labour),04/12/2024,"31,52",Y
+T5009,Elena Muñoz Sánchez,+34 645 387 184,28028,"Kids bike 24""",Brake bleed,15/10/2026,40.94,Y
+T5010,Elena Munoz Sanchez,645 38 71 84,28028,"Kids bike 24""",Brake bleed,20/07/2026,"43,83",Y
+T5011,ELENA MUNOZ SANCHEZ,+34 645 387 184,28028,"Kids bike 24""",Puncture repair,25/05/2026,"12,07",Y
+T5012,Elena Muñoz Sánchez,645387184,28028,"Kids bike 24""",Full service,23/02/2026,"101,52",Y
+T5013,Jesus Ruiz Ramos,666 56 07 84,28400,"Kids bike 24""",Bike fitting,03/03/2025,"119,44",Y
+T5014,Adrian Marin Navarro,(+34) 644774682,,Aurora GX,Full service,18/05/2026,95.85,Y
+T5015,Adrián Marín Navarro,(+34) 644774682,28001,Aurora GX,Bike fitting,25/05/2026,"111,29",Y
+T5016,Adrián Marín,644774682,,Aurora GX,Basic tune-up,20/04/2026,"42,15",
+T5017,ADRIAN MARIN NAVARRO,644 77 46 82,28001,Aurora GX,Drivetrain replacement (labour),06/07/2024,"38,25",N
+T5018,Daniel Blanco González,0034746525816,28400,Tempo SL,Drivetrain replacement (labour),02/08/2024,"44,86",Y
+T5019,+34746525816,,28400,Tempo SL,Brake bleed,30/05/2024,36.57,Y
+T5020,Daniel  Blanco González,746525816,28400,Tempo SL,Brake bleed,23/08/2025,"36,47",N
+T5021,Daniel Blanco González,+34 746 525 816,28400,Tempo SL,Brake bleed,23/07/2024,"42,93",Y
+T5022,PILAR DÍAZ GÓMEZ,0034667021520,28230,Folding bike,Puncture repair,15/02/2025,"14,09",Y
+T5023,PILAR DÍAZ GÓMEZ,667-021-520,28230,Folding bike,Full service,05/02/2026,94.63,Y
+T5024,PILAR DÍAZ GÓMEZ,0034667021520,28230,Folding bike,Puncture repair,31/07/2026,17.88,Y
+T5025,Óscar  Moreno Torres,(+34) 618129362,28220,Folding bike,Drivetrain replacement (labour),12/11/2026,"43,19",Y
+T5026,Oscar Moreno Torres,+34 618 129 362,28220,Folding bike,Basic tune-up,11/11/2025,"43,68",
+T5027,Iván Ramos Morales,,28009,Ciudad 500,Full service,07/01/2025,111.97,N
+T5028,Ivan Ramos Morales,,,Ciudad 500,Bike fitting,29/11/2024,139.53,N
+T5029,Javier Núñez Díaz,661 95 59 32,28100,Tempo SL,Full service,05/01/2024,111.70,
+T5030,Javier  Núñez Díaz,661-955-932,28100,Tempo SL,Basic tune-up,07/07/2025,"44,52",
+T5031,Javier Núñez,+34661955932,28100,Tempo SL,Basic tune-up,19/12/2023,"41,03",Y
+T5032,JAVIER NÚÑEZ DÍAZ,(+34) 661955932,28100,Tempo SL,Drivetrain replacement (labour),18/10/2024,33.89,N
+T5033,Víctor Alonso,625-651-183,28100,Aurora GX,Drivetrain replacement (labour),00/05/2024,"40,11",Y
+T5034,Carmen Marin Serrano,+34669427040,,Tempo SL,Basic tune-up,15/05/2025,"42,65",Y
+T5035,Carmen Marín Serrano,669 42 70 40,28015,Tempo SL,Full service,24/08/2024,117.69,Y
+T5036,Elena Jiménez Morales,613 42 51 71,28045,Tempo SL,Brake bleed,04/06/2026,"40,53",Y
+T5037,Elena Jiménez Morales,613-425-171,,Tempo SL,Bike fitting,04/03/2026,127.90,Y
+T5038,Elena Jiménez Morales,0034613425171,,Tempo SL,Bike fitting,30/11/2026,118.20,N
+T5039,Alvaro Navarro Morales,600 19 45 23,28004,Folding bike,Puncture repair,06/02/2026,12.27,N
+T5040,Álvaro Navarro Morales,600-194-523,28004,Folding bike,Puncture repair,15/02/2025,"12,58",Y
+T5041,Lucía Ortiz Rubio,797-221-079,28004,Hybrid commuter,Puncture repair,17/03/2026,"17,27",N
+T5042,LUCÍA ORTIZ RUBIO,0034797221079,28004,Hybrid commuter,Drivetrain replacement (labour),19/09/2026,41.23,N
+T5043,LUCÍA NAVARRO GÓMEZ,,28007,Aurora GX,Bike fitting,21/05/2025,"136,24",
+T5044,Lucía  Navarro Gómez,,28007,Aurora GX,Brake bleed,29/06/2025,38.17,Y
+T5045,Carmen Núñez Domínguez,764 32 19 20,28028,Folding bike,Brake bleed,10/10/2026,"40,37",Y
+T5046,Carmen Núñez Domínguez,764 32 19 20,28028,Folding bike,Drivetrain replacement (labour),23/06/2026,"32,37",N
+T5047,Carmen Núñez Domínguez,0034764321920,28028,Folding bike,Basic tune-up,15/11/2025,48.31,Y
+T5048,Javier Gil Hernández,+34 777 482 119,28850,Old steel road bike,Bike fitting,11/04/2026,118.84,
+T5049,Mario Martínez Blanco,693 40 17 76,28015,"Kids bike 24""",Puncture repair,09/01/2026,16.18,Y
+T5050,Mario Martínez Blanco,693401776,28015,"Kids bike 24""",Basic tune-up,12/11/2025,43.22,N
+T5051,Mario Martínez Blanco,693401776,28015,"Kids bike 24""",Brake bleed,15/01/2026,"40,42",Y
+T5052,Mario  Martínez Blanco,693401776,28015,"Kids bike 24""",Basic tune-up,02/11/2026,"41,17",Y
+T5053,Sergio Garcia Sanchez,+34 608 001 844,28015,Hybrid commuter,Drivetrain replacement (labour),18/08/2026,33.56,Y
+T5054,Sergio García Sánchez,608001844,28015,Hybrid commuter,Drivetrain replacement (labour),19/02/2026,37.10,
+T5055,Sergio García Sánchez,+34 608 001 844,28015,Hybrid commuter,Puncture repair,05/05/2026,"13,70",N
+T5056,Nuria  Romero Ramos,+34 662 269 792,28004,Old steel road bike,Brake bleed,07/11/2026,"42,30",Y
+T5057,Rubén Díaz Pérez,772971751,28014,Hybrid commuter,Full service,30/06/2024,"106,78",Y
+T5058,Julia Fernández Domínguez,(+34) 641274664,28220,Folding bike,Brake bleed,08/11/2025,"41,31",Y
+T5059,Raúl Navarro Núñez,+34697437467,28012,MTB hardtail,Basic tune-up,21/09/2026,40.30,N
+T5060,Raúl Navarro,0034697437467,28012,MTB hardtail,Drivetrain replacement (labour),03/12/2025,39.90,
+T5061,Raúl Navarro Núñez,+34697437467,28012,MTB hardtail,Puncture repair,24/10/2026,"16,54",
+T5062,Javier Romero García,0034683948998,,Old steel road bike,Bike fitting,12/10/2026,95.39,N
+T5063,Julia Gomez Gonzalez,0034765502686,28400,Old steel road bike,Full service,19/09/2024,"118,10",
+T5064,Julia Gomez Gonzalez,+34 765 502 686,28400,Old steel road bike,Brake bleed,06/10/2025,38.91,Y
+T5065,Julia Gómez González,765-502-686,28400,Old steel road bike,Bike fitting,18/08/2024,"120,16",
+T5066,Julia Gómez,+34 765 502 686,28400,Old steel road bike,Basic tune-up,20/10/2023,44.68,
+T5067,Inigo Fernandez Ramos,794-230-244,28001,Aurora GX,Brake bleed,15/03/2026,40.49,N
+T5068,Íñigo  Fernández Ramos,+34 794 230 244,28001,Aurora GX,Puncture repair,20/03/2025,15.42,Y
+T5069, Tomás Martínez Hernández ,697 17 56 32,28220,MTB hardtail,Brake bleed,29/10/2024,"35,34",Y
+T5070,PABLO RAMÍREZ LÓPEZ,0034610904655,28850,Ciudad 500,Bike fitting,14/12/2025,"95,70",Y
+T5071,Pablo Ramírez López,610904655,28850,Ciudad 500,Brake bleed,06/08/2026,"39,39",N
+T5072,PABLO RAMÍREZ LÓPEZ,+34 610 904 655,28850,Ciudad 500,Bike fitting,07/09/2026,118.41,Y
+T5073, Pablo Ramírez López ,+34 610 904 655,28850,Ciudad 500,Bike fitting,27/09/2026,133.25,N
+T5074,Nuria Domínguez Álvarez,618-671-644,28028,Ciudad 500,Basic tune-up,07/09/2023,"40,75",Y
+T5075,Pilar Núñez Molina,(+34) 711725897,28100,Tempo SL,Puncture repair,15/09/2026,15.42,Y
+T5076,Pilar Núñez Molina,(+34) 711725897,28100,Tempo SL,Basic tune-up,19/03/2026,"47,18",Y
+T5077,Pilar Núñez Molina,711 72 58 97,28100,Tempo SL,Puncture repair,22/03/2026,12.62,
+T5078,Ines Hernandez Castro,+34618141963,28007,Folding bike,Drivetrain replacement (labour),18/03/2026,"30,26",Y
+T5079,Lucía  Torres Álvarez,+34 729 237 484,28015,Hybrid commuter,Full service,21/11/2026,100.76,Y
+T5080,Lucía  Torres Álvarez,729 23 74 84,28015,Hybrid commuter,Brake bleed,18/06/2026,44.23,N
+T5081,Lucía Torres Álvarez,0034729237484,28015,Hybrid commuter,Bike fitting,24/03/2026,"118,18",
+T5082,Lucía Torres,729237484,28015,Hybrid commuter,Brake bleed,21/04/2026,"42,94",Y
+T5083,Gonzalo Castro Torres,687045446,,Tempo SL,Bike fitting,27/06/2026,120.67,Y
+T5084,Gonzalo Castro Torres,+34687045446,,Tempo SL,Basic tune-up,09/07/2024,"40,78",Y
+T5085,Gonzalo Castro Torres,687 04 54 46,,Tempo SL,Drivetrain replacement (labour),14/01/2025,"35,05",
+T5086,Gonzalo  Castro Torres,687-045-446,28015,Tempo SL,Drivetrain replacement (labour),17/10/2025,43.02,N
+T5087,María Marín Molina,604825097,28045,Hybrid commuter,Puncture repair,21/11/2023,12.46,N
+T5088,MARIA MARIN MOLINA,(+34) 604825097,28045,Hybrid commuter,Basic tune-up,06/08/2025,"45,39",Y
+T5089,Víctor Suárez Serrano,(+34) 665279953,28400,Ciudad 500,Drivetrain replacement (labour),26/08/2026,"42,44",Y
+T5090,Víctor Suárez Serrano,+34665279953,28400,Ciudad 500,Basic tune-up,20/07/2025,"45,79",N
+T5091,Víctor Suárez Serrano,665-279-953,,Ciudad 500,Drivetrain replacement (labour),28/09/2025,"37,56",Y
+T5092,Pablo Martinez Lopez,(+34) 712527771,28009,Folding bike,Drivetrain replacement (labour),23/01/2026,38.94,N
+T5093,Ana Muñoz López,650 05 92 08,28020,Aurora GX,Brake bleed,18/10/2026,"37,25",N
+T5094,Lucía Muñoz Fernández,611-336-214,28012,Old steel road bike,Puncture repair,04/08/2026,13.57,Y
+T5095,Lucía Muñoz,611336214,28012,Old steel road bike,Full service,15/12/2025,94.08,Y
+T5096,607 31 01 98,,28015,MTB hardtail,Bike fitting,12/08/2023,"90,35",Y
+T5097,Sofía Torres Navarro,(+34) 611656851,28220,"Kids bike 24""",Bike fitting,03/06/2026,127.83,
+T5098,Martina Vázquez Marín,698 40 68 80,,Old steel road bike,Basic tune-up,08/11/2025,39.83,Y
+T5099,Martina  Vázquez Marín,698 40 68 80,28045,Old steel road bike,Basic tune-up,08/11/2025,39.77,Y
+T5100,Daniel Suárez Romero,+34 663 533 483,28020,Ciudad 500,Drivetrain replacement (labour),17/10/2024,"33,45",N
+T5101,DANIEL SUÁREZ ROMERO,663-533-483,28020,Ciudad 500,Full service,26/09/2025,109.90,Y
+T5102,Daniel Suarez Romero,(+34) 663533483,28020,Ciudad 500,Basic tune-up,14/08/2025,"42,00",Y
+T5103,Daniel Suárez Romero,663-533-483,28020,Ciudad 500,Basic tune-up,29/09/2026,48.76,
+T5104,Ana Pérez Hernández,664-403-548,,Old steel road bike,Brake bleed,30/12/2025,"43,27",
+T5105, Ana Pérez Hernández ,664 40 35 48,28015,Old steel road bike,Brake bleed,17/02/2026,"36,37",Y
+T5106,ANA PEREZ HERNANDEZ,(+34) 664403548,28015,Old steel road bike,Puncture repair,08/09/2026,14.53,
+T5107,Ana  Pérez Hernández,664 40 35 48,,Old steel road bike,Brake bleed,01/06/2026,"36,03",N
+T5108,Víctor García Álvarez,(+34) 743973377,28220,Folding bike,Basic tune-up,15/08/2026,"45,92",Y
+T5109,Víctor García Álvarez,+34 743 973 377,28220,Folding bike,Bike fitting,03/07/2026,"90,39",N
+T5110,Victor Garcia Alvarez,0034743973377,28220,Folding bike,Brake bleed,17/05/2026,35.00,Y
+T5111,Sergio Rubio Gil,(+34) 672254871,28028,Tempo SL,Basic tune-up,12/07/2025,"39,83",N
+T5112,SERGIO RUBIO GIL,672 25 48 71,28028,Tempo SL,Full service,27/07/2023,"113,83",Y
+T5113,Sergio Rubio Gil,672-254-871,28028,Tempo SL,Bike fitting,01/02/2025,"95,24",Y
+T5114,Sergio Rubio,672 25 48 71,,Tempo SL,Puncture repair,25/11/2024,"16,22",Y
+T5115,VICTOR ORTEGA ALVAREZ,614 63 90 27,28045,Aurora GX,Full service,16/05/2026,109.54,Y
+T5116,Andrés Molina,662363706,28014,Aurora GX,Puncture repair,11/07/2023,"13,27",Y
+T5117,DANIEL NÚÑEZ VÁZQUEZ,(+34) 638594573,28007,Hybrid commuter,Basic tune-up,27/11/2025,"43,99",
+T5118,Daniel Núñez Vázquez,638594573,28007,Hybrid commuter,Basic tune-up,02/08/2026,44.88,N
+T5119, Daniel Núñez Vázquez ,638 59 45 73,28007,Hybrid commuter,Drivetrain replacement (labour),10/01/2026,34.52,N
+T5120,Rubén Marín Blanco,+34614021637,,Tempo SL,Puncture repair,09/12/2025,"15,45",N
+T5121,RUBEN MARIN BLANCO,+34614021637,28004,Tempo SL,Drivetrain replacement (labour),05/07/2026,42.77,Y
+T5122,INIGO MORALES SANCHEZ,+34 713 720 472,28100,Aurora GX,Puncture repair,03/10/2024,"13,76",Y
+T5123,Íñigo  Morales Sánchez,+34713720472,28100,Aurora GX,Brake bleed,10/05/2025,36.44,Y
+T5124,Íñigo Morales Sánchez,+34713720472,,Aurora GX,Brake bleed,09/06/2024,"44,89",Y
+T5125,Adrián Molina Marín,(+34) 691819800,28220,Hybrid commuter,Bike fitting,16/01/2025,134.16,Y
+T5126,Adrián Molina,691 81 98 00,28220,Hybrid commuter,Basic tune-up,14/10/2025,"47,88",Y
+T5127,Adrián  Molina Marín,691819800,28220,Hybrid commuter,Basic tune-up,25/10/2025,"44,63",
+T5128,María González Marín,+34 647 458 285,28007,MTB hardtail,Full service,20/03/2024,"107,48",
+T5129,María González Marín,+34647458285,28007,MTB hardtail,Drivetrain replacement (labour),04/06/2023,"38,89",Y
+T5130,María  González Marín,0034647458285,28007,MTB hardtail,Puncture repair,02/08/2025,"17,01",Y
+T5131,Diego Gutiérrez Martín,+34684296117,28007,MTB hardtail,Basic tune-up,11/08/2024,39.92,
+T5132,Diego Gutiérrez Martín,684-296-117,28007,MTB hardtail,Puncture repair,10/10/2025,"15,16",Y
+T5133,JESÚS DOMÍNGUEZ JIMÉNEZ,0034650515374,,Aurora GX,Brake bleed,10/08/2024,43.13,Y
+T5134,Raúl Delgado Torres,(+34) 694118832,28009,MTB hardtail,Bike fitting,14/07/2026,135.50,Y
+T5135,Raúl Delgado Torres,694-118-832,28009,MTB hardtail,Brake bleed,30/03/2026,41.60,Y
+T5136,IRENE MUÑOZ DELGADO,727-499-999,28007,"Kids bike 24""",Basic tune-up,01/08/2025,"43,72",Y
+T5137,Irene Muñoz Delgado,727-499-999,28007,"Kids bike 24""",Brake bleed,05/07/2024,"37,34",Y
+T5138,Adrian Fernandez Alvarez,678-070-528,,Folding bike,Drivetrain replacement (labour),22/07/2024,31.80,Y
+T5139,Noelia  Ramos Torres,+34796558549,28020,MTB hardtail,Bike fitting,13/10/2024,"104,74",N
+T5140,NOELIA RAMOS TORRES,0034796558549,28020,MTB hardtail,Basic tune-up,23/11/2024,45.43,Y
+T5141,Noelia Ramos Torres,796558549,28020,MTB hardtail,Drivetrain replacement (labour),07/03/2026,"37,83",N
+T5142,JESUS DIAZ GUTIERREZ,+34626753520,28230,"Kids bike 24""",Bike fitting,18/10/2025,103.65,
+T5143,Adrián Serrano Álvarez,+34 680 481 280,28045,Hybrid commuter,Drivetrain replacement (labour),22/08/2026,44.32,Y
+T5144,ADRIAN SERRANO ALVAREZ,0034680481280,28045,Hybrid commuter,Full service,09/09/2024,95.62,Y
+T5145,Pilar Sanz Morales,757169641,28220,Ciudad 500,Bike fitting,10/07/2026,95.37,Y
+T5146,Pilar Sanz Morales,(+34) 757169641,28220,Ciudad 500,Full service,24/06/2026,"93,41",Y
+T5147,Jorge Gutierrez Ortiz,688560172,28015,Ciudad 500,Puncture repair,07/12/2026,15.95,Y
+T5148,Jorge Gutiérrez Ortiz,+34688560172,28015,Ciudad 500,Bike fitting,12/02/2026,"91,59",
+T5149, Jorge Gutiérrez Ortiz ,688-560-172,28015,Ciudad 500,Basic tune-up,12/11/2026,"39,18",
+T5150,Irene Suárez Gómez,604298780,28014,Tempo SL,Full service,15/03/2026,"92,42",Y
+T5151,Raúl Suárez Rubio,619733338,28230,Tempo SL,Drivetrain replacement (labour),07/10/2025,"31,55",Y
+T5152,Raul Suarez Rubio,619733338,28230,Tempo SL,Full service,02/10/2026,"105,62",Y
+T5153, Paula Castro Gil ,676 05 31 00,28400,Aurora GX,Bike fitting,09/06/2026,"139,36",Y
+T5154,Pilar Alonso Gómez,+34 666 115 904,28100,Aurora GX,Drivetrain replacement (labour),16/06/2026,41.47,
+T5155,Pilar Alonso Gómez,0034666115904,,Aurora GX,Brake bleed,08/11/2025,"42,71",Y
+T5156,Marta Molina Martínez,654203902,28004,Folding bike,Puncture repair,19/03/2026,17.58,
+T5157,MARTA MOLINA MARTÍNEZ,654203902,28004,Folding bike,Full service,13/07/2026,"109,05",Y
+T5158,Laura Ramírez González,+34772619033,28028,Folding bike,Puncture repair,21/12/2025,"14,46",Y
+T5159,Pablo Hernández,(+34) 724271290,28100,Hybrid commuter,Puncture repair,27/04/2025,12.13,Y
+T5160,Pablo Hernández Blanco,724 27 12 90,28100,Hybrid commuter,Basic tune-up,16/12/2024,"47,16",
+T5161,Pablo Hernandez Blanco,+34724271290,,Hybrid commuter,Drivetrain replacement (labour),18/01/2025,30.86,Y
+T5162,PABLO HERNÁNDEZ BLANCO,+34 724 271 290,28100,Hybrid commuter,Drivetrain replacement (labour),17/05/2026,31.19,Y
+T5163,Jesús  Ortega Marín,710977536,,Ciudad 500,Drivetrain replacement (labour),27/05/2025,39.24,
+T5164, Jesús Ortega Marín ,(+34) 710977536,28020,Ciudad 500,Puncture repair,01/06/2025,"16,53",N
+T5165,Jesús Ortega Marín,0034710977536,28020,Ciudad 500,Drivetrain replacement (labour),11/03/2024,"39,93",Y
+T5166,Íñigo Gil Morales,604 55 51 58,28001,"Kids bike 24""",Puncture repair,07/12/2025,"12,04",N
+T5167,Íñigo Gil Morales,604-555-158,28001,"Kids bike 24""",Basic tune-up,12/02/2026,45.32,Y
+T5168,Íñigo Gil Morales,0034604555158,28001,"Kids bike 24""",Brake bleed,01/06/2026,"37,82",Y
+T5169,Ana Hernández Delgado,787 49 72 74,28028,Ciudad 500,Drivetrain replacement (labour),03/01/2025,"33,21",Y
+T5170,Ana Hernández Delgado,+34 787 497 274,,Ciudad 500,Bike fitting,19/01/2025,"96,86",
+T5171,Ana Hernández Delgado,0034787497274,,Ciudad 500,Drivetrain replacement (labour),07/08/2025,"32,82",N
+T5172,Ana Hernández Delgado,787 49 72 74,28028,Ciudad 500,Basic tune-up,11/06/2023,"40,16",N
+T5173,Íñigo Núñez Gil,719-799-056,28230,Ciudad 500,Full service,07/05/2025,98.61,Y
+T5174,Íñigo Núñez Gil,(+34) 719799056,28230,Ciudad 500,Drivetrain replacement (labour),26/08/2025,43.01,N
+T5175,CLARA RODRIGUEZ JIMENEZ,660-390-156,,"Kids bike 24""",Bike fitting,16/07/2026,111.95,Y
+T5176,CLARA RODRÍGUEZ JIMÉNEZ,660-390-156,28014,"Kids bike 24""",Puncture repair,17/11/2025,15.03,N
+T5177,CLARA RODRÍGUEZ JIMÉNEZ,(+34) 660390156,28014,"Kids bike 24""",Basic tune-up,25/11/2026,"42,69",Y
+T5178,Clara Rodriguez Jimenez,0034660390156,28014,"Kids bike 24""",Puncture repair,11/08/2026,"14,96",
+T5179,MARTA GUTIÉRREZ RUBIO,+34771184207,28230,Folding bike,Brake bleed,07/11/2025,35.15,Y
+T5180,Marta Gutiérrez Rubio,+34 771 184 207,28230,Folding bike,Puncture repair,28/12/2025,"17,43",Y
+T5181,Marta Gutiérrez Rubio,771184207,28230,Folding bike,Basic tune-up,02/02/2026,"39,36",Y
+T5182,Clara Álvarez Alonso,0034628671561,28400,Ciudad 500,Drivetrain replacement (labour),30/01/2026,43.60,N
+T5183,Clara Álvarez Alonso,628-671-561,28400,Ciudad 500,Basic tune-up,09/12/2026,40.86,Y
+T5184,Julia Serrano Ortiz,,28028,Hybrid commuter,Brake bleed,17/08/2026,"35,24",Y
+T5185,PAULA NÚÑEZ LÓPEZ,0034713212538,28014,Aurora GX,Bike fitting,20/09/2025,"96,67",Y
+T5186,Paula Núñez López,+34 713 212 538,28014,Aurora GX,Brake bleed,12/08/2025,"42,51",Y
+T5187,Paula Núñez López,713-212-538,28014,Aurora GX,Basic tune-up,06/05/2025,45.85,Y
+T5188,CLARA GIL JIMENEZ,739430214,,Ciudad 500,Brake bleed,23/04/2025,40.54,Y
+T5189,Clara Gil Jiménez,(+34) 739430214,28230,Ciudad 500,Full service,08/03/2025,116.03,Y
+T5190,GONZALO GÓMEZ ORTEGA,641234420,28020,Old steel road bike,Drivetrain replacement (labour),26/04/2024,42.73,Y
+T5191,GONZALO GÓMEZ ORTEGA,+34641234420,28020,Old steel road bike,Puncture repair,05/03/2024,"12,24",
+T5192,Begoña Ortiz Ortega,699901297,,MTB hardtail,Basic tune-up,20/10/2024,48.19,Y
+T5193,Begoña Ortiz Ortega,699-901-297,28014,MTB hardtail,Full service,14/03/2025,108.92,
+T5194,CARMEN JIMÉNEZ DELGADO,698288952,28015,Folding bike,Full service,25/12/2025,"104,19",Y
+T5195,Carmen Jiménez Delgado,698-288-952,28015,Folding bike,Puncture repair,14/04/2026,12.02,Y
+T5196,Jorge Hernández Alonso,+34674137160,28028,Folding bike,Drivetrain replacement (labour),13/08/2025,43.09,Y
+T5197,Jorge Hernández Alonso,674137160,28028,Folding bike,Basic tune-up,05/06/2026,48.57,Y
+T5198,Jorge Hernandez Alonso,(+34) 674137160,28028,Folding bike,Puncture repair,03/11/2026,15.09,
+T5199,Jorge Hernández Alonso,+34674137160,28028,Folding bike,Drivetrain replacement (labour),27/11/2025,"44,23",Y
+T5200, Víctor Ruiz Rubio ,+34763342061,28015,Hybrid commuter,Full service,14/08/2024,"115,06",Y
+T5201,Víctor Ruiz Rubio,+34 763 342 061,,Hybrid commuter,Brake bleed,06/09/2025,36.41,Y
+T5202,Víctor Ruiz Rubio,763-342-061,28015,Hybrid commuter,Brake bleed,23/07/2024,"35,41",Y
+T5203,Víctor Ruiz Rubio,763 34 20 61,28015,Hybrid commuter,Full service,31/05/2023,97.85,Y
+T5204,Iván  Ramírez Moreno,0034682353294,28004,"Kids bike 24""",Full service,03/04/2026,"91,84",
+T5205,+34 682 353 294,,28004,"Kids bike 24""",Basic tune-up,03/08/2026,"44,65",N
+T5206,JORGE DOMÍNGUEZ ALONSO,682 23 54 77,28400,Tempo SL,Full service,13/06/2026,"105,26",Y
+T5207,Ana Torres Morales,(+34) 613833101,28400,Folding bike,Puncture repair,02/07/2024,16.35,Y
+T5208,ANA TORRES MORALES,+34 613 833 101,28400,Folding bike,Puncture repair,26/10/2024,14.05,Y
+T5209,Rocío Ortega Fernández,678853683,28007,Tempo SL,Drivetrain replacement (labour),23/11/2024,31.34,
+T5210,Rocio Ortega Fernandez,678-853-683,28007,Tempo SL,Full service,31/07/2024,"90,16",
+T5211,Noelia Alonso Gómez,698-124-812,28220,Hybrid commuter,Brake bleed,25/10/2026,"36,14",
+T5212,Noelia Alonso Gómez,0034698124812,28220,Hybrid commuter,Brake bleed,19/01/2026,"38,89",Y
+T5213,Noelia Alonso Gómez,+34 698 124 812,,Hybrid commuter,Bike fitting,31/07/2026,"118,52",Y
+T5214,698-124-812,,28220,Hybrid commuter,Puncture repair,16/11/2025,15.59,
+T5215,Victor Lopez Gutierrez,+34 790 930 625,28028,MTB hardtail,Full service,30/08/2024,108.72,Y
+T5216,Tomás Vázquez Blanco,+34 685 110 692,28014,"Kids bike 24""",Bike fitting,21/06/2024,130.10,Y
+T5217,Tomás Vázquez Blanco,+34685110692,28014,"Kids bike 24""",Brake bleed,09/09/2023,"43,86",Y
+T5218,Inés  Hernández Ramírez,676153673,28015,Aurora GX,Puncture repair,2025,"15,49",Y
+T5219,Hugo Álvarez Álvarez,674795463,28001,Aurora GX,Bike fitting,28/07/2025,"113,16",
+T5220,Hugo  Álvarez Álvarez,0034674795463,28001,Aurora GX,Brake bleed,26/09/2025,"44,01",Y
+T5221,674795463,,28001,Aurora GX,Basic tune-up,06/01/2024,46.26,Y
+T5222,Paula López Ramos,(+34) 667144656,28045,Folding bike,Basic tune-up,04/01/2026,"43,60",
+T5223,Paula López Ramos,+34 667 144 656,28045,Folding bike,Bike fitting,13/12/2025,"99,86",Y
+T5224,DIEGO RODRIGUEZ MUNOZ,669 10 57 17,28028,Aurora GX,Basic tune-up,13/11/2026,43.67,Y
+T5225,Diego Rodríguez Muñoz,+34669105717,28028,Aurora GX,Full service,18/08/2026,"94,83",Y
+T5226,Diego Rodríguez Muñoz,+34 669 105 717,,Aurora GX,Bike fitting,24/10/2026,100.82,Y
+T5227,DIEGO RODRIGUEZ MUNOZ,+34669105717,28028,Aurora GX,Drivetrain replacement (labour),14/05/2026,"36,04",Y
+T5228,Víctor  Martín Martín,702162504,28004,Folding bike,Brake bleed,02/06/2026,"36,52",Y
+T5229,Begoña Morales Ruiz,0034647472094,28004,Tempo SL,Brake bleed,06/11/2025,"44,37",Y
+T5230,Sofía Marín Romero,+34686208984,28400,Tempo SL,Puncture repair,11/08/2026,"15,12",Y
+T5231,PAULA SUÁREZ DOMÍNGUEZ,0034632794144,28009,Old steel road bike,Drivetrain replacement (labour),16/11/2026,"38,95",Y
+T5232,PAULA SUÁREZ DOMÍNGUEZ,+34 632 794 144,28009,Old steel road bike,Puncture repair,19/02/2026,"14,53",Y
+T5233,Paula Suárez Domínguez,0034632794144,28009,Old steel road bike,Brake bleed,16/09/2026,"44,21",Y
+T5234,Paula Suárez Domínguez,+34632794144,28009,Old steel road bike,Drivetrain replacement (labour),04/11/2026,"37,25",Y
+T5235,Jesús Moreno Núñez,730910698,28007,Folding bike,Basic tune-up,27/05/2025,39.72,Y
+T5236,TOMAS RAMOS GARCIA,,28045,Aurora GX,Brake bleed,04/01/2026,"43,38",
+T5237,PILAR DELGADO VÁZQUEZ,663433066,28220,MTB hardtail,Bike fitting,01/06/2023,"115,13",Y
+T5238,Rubén García Morales,+34 678 206 689,28100,Aurora GX,Basic tune-up,06/05/2025,44.35,Y
+T5239,Ruben Garcia Morales,678-206-689,28100,Aurora GX,Puncture repair,19/06/2023,12.17,Y
+T5240,Rubén García,+34 678 206 689,28100,Aurora GX,Bike fitting,08/09/2024,"135,86",Y
+T5241,Pablo Molina Torres,641649877,28045,Hybrid commuter,Puncture repair,31/02/2025,14.49,Y
+T5242,Carmen  Alonso Rubio,+34652366085,28012,Aurora GX,Basic tune-up,09/04/2026,43.05,Y
+T5243, Carmen Alonso Rubio ,+34 652 366 085,28012,Aurora GX,Basic tune-up,14/11/2025,43.77,
+T5244,CARMEN ALONSO RUBIO,+34652366085,28012,Aurora GX,Drivetrain replacement (labour),29/12/2024,37.98,Y
+T5245,Carmen Alonso Rubio,0034652366085,28012,Aurora GX,Drivetrain replacement (labour),06/02/2025,"37,50",Y
+T5246,RAÚL MARTÍN NAVARRO,632 39 52 82,28400,Hybrid commuter,Brake bleed,15/04/2025,"44,11",N
+T5247,ROCÍO FERNÁNDEZ MARTÍNEZ,+34631915096,28230,Folding bike,Drivetrain replacement (labour),23/11/2025,"35,21",N
+T5248,Martina Gómez Gómez,648 68 80 81,28028,Hybrid commuter,Brake bleed,14/06/2025,38.26,
+T5249,Martina  Gómez Gómez,+34648688081,28028,Hybrid commuter,Full service,04/11/2024,"97,97",Y
+T5250,Martina  Gómez Gómez,0034648688081,,Hybrid commuter,Bike fitting,04/02/2026,"114,41",Y
+T5251,MARTINA GOMEZ GOMEZ,0034648688081,28028,Hybrid commuter,Drivetrain replacement (labour),12/09/2024,30.21,N
+T5252,Sofía Castro Jiménez,+34 790 143 557,28028,Old steel road bike,Puncture repair,01/05/2025,"17,55",Y
+T5253,Sofía  Castro Jiménez,790 14 35 57,28028,Old steel road bike,Brake bleed,28/12/2024,35.16,Y
+T5254,Sofia Castro Jimenez,+34790143557,28028,Old steel road bike,Drivetrain replacement (labour),22/08/2024,"36,41",Y
+T5255,Hugo  Sanz Núñez,692 48 55 55,28009,"Kids bike 24""",Bike fitting,29/02/2024,107.91,
+T5256,HUGO SANZ NÚÑEZ,692-485-555,28009,"Kids bike 24""",Puncture repair,12/06/2025,"17,80",Y
+T5257,Nuria Fernández Pérez,(+34) 693432484,28220,Ciudad 500,Puncture repair,27/05/2026,14.73,Y
+T5258,Nuria Fernández Pérez,+34 693 432 484,28220,Ciudad 500,Puncture repair,13/06/2026,"14,16",Y
+T5259,NURIA FERNÁNDEZ PÉREZ,693432484,28220,Ciudad 500,Full service,24/10/2026,"95,70",N
+T5260,TOMÁS ORTIZ DOMÍNGUEZ,(+34) 749075963,28015,MTB hardtail,Full service,01/09/2023,"112,56",
+T5261, Tomás Ortiz Domínguez ,+34749075963,28015,MTB hardtail,Brake bleed,03/10/2025,"37,11",Y
+T5262,Tomás  Hernández Ortiz,(+34) 667268323,28014,Old steel road bike,Drivetrain replacement (labour),21/09/2024,"39,77",Y
+T5263,Tomás Hernández Ortiz,(+34) 667268323,28014,Old steel road bike,Puncture repair,26/10/2025,15.94,Y
+T5264,TOMÁS HERNÁNDEZ ORTIZ,(+34) 667268323,28014,Old steel road bike,Basic tune-up,28/08/2024,"41,54",Y
+T5265,Tomás Hernández Ortiz,0034667268323,28014,Old steel road bike,Drivetrain replacement (labour),11/09/2024,39.54,Y
+T5266,Pilar Díaz Marín,674520790,28220,MTB hardtail,Full service,11/08/2024,"117,76",
+T5267,Pilar Diaz Marin,(+34) 674520790,28220,MTB hardtail,Bike fitting,08/10/2024,"111,56",
+T5268,Pilar Díaz,+34 674 520 790,28220,MTB hardtail,Drivetrain replacement (labour),16/06/2023,39.64,N
+T5269,Pilar Díaz Marín,674 52 07 90,28220,MTB hardtail,Puncture repair,07/06/2023,17.94,N
+T5270,Raúl Ortiz Gómez,658528981,28004,Tempo SL,Drivetrain replacement (labour),08/11/2026,36.98,Y
+T5271,Raúl  Ortiz Gómez,+34 658 528 981,28004,Tempo SL,Basic tune-up,07/02/2026,"44,82",
+T5272,BEGOÑA ALONSO ÁLVAREZ,784 78 98 24,,Folding bike,Basic tune-up,31/12/2024,"42,67",Y
+T5273, Begoña Alonso Álvarez ,0034784789824,28004,Folding bike,Full service,07/09/2025,"106,36",Y
+T5274,Begoña Alonso Álvarez,784 78 98 24,28004,Folding bike,Bike fitting,20/07/2025,115.87,
+T5275,Marta Martín Vázquez,+34667514283,28014,Ciudad 500,Drivetrain replacement (labour),03/07/2026,45.00,Y
+T5276,Marta Martín Vázquez,667-514-283,28014,Ciudad 500,Puncture repair,04/04/2025,"14,42",N
+T5277,Laura  Blanco Navarro,649 97 61 06,28014,MTB hardtail,Drivetrain replacement (labour),08/03/2026,"30,27",Y
+T5278,LAURA BLANCO NAVARRO,649976106,28014,MTB hardtail,Basic tune-up,20/07/2025,47.08,Y
+T5279,Laura Blanco Navarro,+34 649 976 106,28014,MTB hardtail,Full service,26/08/2024,101.52,Y
+T5280,Laura Blanco Navarro,0034649976106,,MTB hardtail,Brake bleed,20/05/2025,"42,80",Y
+T5281,Carmen  Serrano Ramírez,91 184 1697,28100,Hybrid commuter,Full service,18/03/2025,111.94,Y
+T5282, Carmen Serrano Ramírez ,91 184 1697,28100,Hybrid commuter,Bike fitting,07/11/2023,112.55,Y
+T5283,Javier Fernández Domínguez,+34693674643,28400,Tempo SL,Basic tune-up,03/06/2025,41.81,
+T5284,JAVIER FERNANDEZ DOMINGUEZ,693-674-643,28400,Tempo SL,Brake bleed,03/06/2025,"43,09",N
+T5285,+34 693 674 643,,28400,Tempo SL,Drivetrain replacement (labour),21/09/2023,"35,30",Y
+T5286,+34 693 674 643,,,Tempo SL,Bike fitting,30/12/2024,"118,02",
+T5287, Diego Torres Ortiz ,,28001,"Kids bike 24""",Full service,23/11/2024,"100,62",Y
+T5288,DIEGO TORRES ORTIZ,,28001,"Kids bike 24""",Drivetrain replacement (labour),07/08/2026,"39,54",Y
+T5289,PAULA DOMÍNGUEZ MUÑOZ,785135641,28012,Aurora GX,Drivetrain replacement (labour),15/04/2026,30.23,Y
+T5290,María Martín Pérez,91 057 1867,28230,Folding bike,Bike fitting,02/09/2025,98.77,Y
+T5291,María Martín Pérez,91 057 1867,28230,Folding bike,Brake bleed,05/06/2025,"40,09",Y
+T5292,María Martín Pérez,91 057 1867,28230,Folding bike,Full service,25/11/2024,100.60,N
+T5293,Íñigo Gómez Ortiz,(+34) 631468318,28001,Old steel road bike,Bike fitting,18/10/2026,135.42,Y
+T5294,VÍCTOR SUÁREZ NÚÑEZ,0034621845441,28045,Folding bike,Brake bleed,21/04/2026,"41,43",
+T5295,Clara Martínez Rubio,+34 661 485 666,,Hybrid commuter,Drivetrain replacement (labour),01/02/2025,"33,68",N
+T5296,María Rubio Molina,(+34) 662147008,28850,Ciudad 500,Basic tune-up,15/09/2025,42.00,N
+T5297,Gonzalo Ortega Martín,635 52 80 35,28012,Old steel road bike,Drivetrain replacement (labour),22/01/2026,"44,37",Y
+T5298,Álvaro González Moreno,623961426,28220,Aurora GX,Basic tune-up,05/10/2026,46.32,Y
+T5299,Álvaro  González Moreno,623961426,28220,Aurora GX,Brake bleed,25/08/2026,"36,24",Y
+T5300,Álvaro González Moreno,623-961-426,,Aurora GX,Basic tune-up,11/06/2026,47.82,Y
+T5301,Mario Núñez Martín,600971479,28045,"Kids bike 24""",Bike fitting,10/01/2025,102.59,Y
+T5302,Pilar Muñoz Romero,795193271,28009,Old steel road bike,Brake bleed,26/06/2024,42.13,Y
+T5303,Julia Castro Jimenez,,28007,Hybrid commuter,Bike fitting,13/01/2026,"106,03",Y
+T5304,Julia Castro Jimenez,,28007,Hybrid commuter,Full service,10/10/2026,"89,71",Y
+T5305,Diego Gutiérrez Ramírez,+34 711 370 874,28020,Tempo SL,Full service,25/11/2025,108.83,Y
+T5306,MARTINA ROMERO GARCÍA,,28004,Folding bike,Full service,20/07/2026,"93,86",N
+T5307,Martina Romero García,,28004,Folding bike,Full service,18/08/2026,"100,35",Y
+T5308,ADRIAN MARTIN MORALES,+34732041182,28007,Old steel road bike,Basic tune-up,06/02/2026,"41,29",Y
+T5309,Adrián Martín Morales,732 04 11 82,28007,Old steel road bike,Drivetrain replacement (labour),22/08/2026,31.14,
+T5310,Pablo Muñoz Castro,675 60 23 93,28014,Folding bike,Basic tune-up,26/01/2026,47.60,Y
+T5311,PABLO MUÑOZ CASTRO,0034675602393,28014,Folding bike,Bike fitting,05/11/2026,"114,08",Y
+T5312,Pablo  Muñoz Castro,675-602-393,28014,Folding bike,Basic tune-up,15/07/2026,47.86,Y
+T5313, Elena Moreno Ramos ,625733678,28020,Tempo SL,Puncture repair,20/01/2024,"12,44",Y
+T5314,Elena  Moreno Ramos,0034625733678,28020,Tempo SL,Brake bleed,02/01/2024,37.72,Y
+T5315,Elena Moreno Ramos,+34625733678,28020,Tempo SL,Puncture repair,03/08/2025,"15,89",Y
+T5316,Jesús López Ruiz,695 76 39 87,28400,Tempo SL,Puncture repair,06/01/2025,15.96,Y
+T5317,Gonzalo Rodríguez Ruiz,643 77 88 31,,Aurora GX,Brake bleed,31/05/2024,40.79,Y
+T5318,Gonzalo  Rodríguez Ruiz,(+34) 643778831,,Aurora GX,Puncture repair,15/13/2025,13.73,Y
+T5319,Gonzalo Rodríguez Ruiz,+34 643 778 831,28001,Aurora GX,Full service,11/04/2024,101.31,N
+T5320,RUBÉN VÁZQUEZ HERNÁNDEZ,0034673025120,28220,Folding bike,Full service,04/06/2026,"112,76",Y
+T5321,Rubén Vázquez Hernández,(+34) 673025120,28220,Folding bike,Full service,25/12/2025,"115,39",Y
+T5322,Rubén Vázquez Hernández,+34 673 025 120,28220,Folding bike,Basic tune-up,08/03/2026,39.54,N
+T5323,SERGIO MUNOZ RUBIO,+34 655 909 669,,Tempo SL,Bike fitting,02/02/2025,97.71,
+T5324,Sergio Rubio,+34607765202,28020,Tempo SL,Basic tune-up,30/10/2026,46.04,Y
+T5325,Sergio Rubio Ramirez,0034607765202,,Tempo SL,Basic tune-up,20/12/2025,"45,88",Y
+T5326,Sergio Rubio Ramírez,607 76 52 02,28020,Tempo SL,Full service,12/04/2026,103.39,
+T5327,Tomás Romero Navarro,604917192,28850,"Kids bike 24""",Bike fitting,06/09/2026,"132,06",
+T5328, Tomás Romero Navarro ,0034604917192,28850,"Kids bike 24""",Basic tune-up,29/11/2025,45.52,
+T5329,Pablo Gil Ortiz,+34753526037,28020,Folding bike,Drivetrain replacement (labour),18/04/2025,37.14,Y
+T5330,Raul Blanco Lopez,748851963,28045,"Kids bike 24""",Puncture repair,26/12/2025,12.06,
+T5331,Elena Garcia Torres,91 554 1568,28400,Aurora GX,Drivetrain replacement (labour),08/06/2025,31.54,Y
+T5332,ELENA GARCÍA TORRES,91 554 1568,28400,Aurora GX,Bike fitting,30/03/2025,95.29,N
+T5333, Pablo Torres Ruiz ,632257256,28850,Old steel road bike,Bike fitting,12/11/2025,"124,76",Y
+T5334,Íñigo Sanz,+34678516022,28012,Aurora GX,Basic tune-up,18/05/2025,"43,76",Y
+T5335,Íñigo Sanz Alonso,0034678516022,28012,Aurora GX,Puncture repair,02/09/2025,"15,43",Y
+T5336,Diego Gutiérrez Navarro,615273750,28400,Hybrid commuter,Bike fitting,22/11/2025,"104,63",Y
+T5337,Diego Gutierrez Navarro,615-273-750,28400,Hybrid commuter,Drivetrain replacement (labour),20/12/2025,"41,66",Y
+T5338,Diego  Gutiérrez Navarro,615-273-750,28400,Hybrid commuter,Basic tune-up,15/10/2026,"45,33",
+T5339,Diego Gutiérrez Navarro,615 27 37 50,28400,Hybrid commuter,Bike fitting,22/07/2026,"114,00",Y
+T5340,Lucía Sánchez Núñez,(+34) 643839313,28007,Tempo SL,Basic tune-up,20/08/2026,"45,83",Y
+T5341,Lucía Sánchez Núñez,+34 643 839 313,28007,Tempo SL,Basic tune-up,12/03/2026,"47,07",Y
+T5342,Lucía Sánchez Núñez,0034643839313,28007,Tempo SL,Drivetrain replacement (labour),02/10/2026,34.63,N
+T5343,Pilar Ortiz Alonso,678165941,28220,Tempo SL,Puncture repair,03/11/2026,17.58,Y
+T5344,Pilar  Ortiz Alonso,678-165-941,28220,Tempo SL,Basic tune-up,27/11/2026,"41,61",Y
+T5345,Marta Martín Vázquez,608 18 53 91,28100,Old steel road bike,Basic tune-up,28/10/2026,"48,65",Y
+T5346, Marta Martín Vázquez ,608-185-391,28100,Old steel road bike,Drivetrain replacement (labour),29/01/2026,"33,19",Y
+T5347,INES NAVARRO HERNANDEZ,(+34) 651757441,,Ciudad 500,Drivetrain replacement (labour),09/07/2025,31.48,Y
+T5348,Inés Navarro Hernández,0034651757441,28850,Ciudad 500,Basic tune-up,04/02/2025,"48,18",Y
+T5349,INÉS NAVARRO HERNÁNDEZ,651-757-441,28850,Ciudad 500,Full service,27/06/2026,"96,16",
+T5350,Iván Pérez Ramírez,(+34) 633173320,,Tempo SL,Drivetrain replacement (labour),06/03/2025,31.20,Y
+T5351,Pilar  García Hernández,(+34) 737383213,28001,"Kids bike 24""",Bike fitting,09/09/2026,"104,41",Y
+T5352,LAURA SUÁREZ MUÑOZ,603-931-009,28045,Aurora GX,Puncture repair,16/11/2026,17.27,
+T5353,Laura Suárez Muñoz,603-931-009,28045,Aurora GX,Puncture repair,14/08/2026,12.16,Y
+T5354,LAURA SUAREZ MUNOZ,0034603931009,28045,Aurora GX,Puncture repair,01/09/2026,"15,60",
+T5355, Laura Suárez Muñoz ,0034603931009,,Aurora GX,Brake bleed,28/05/2026,40.91,
+T5356,Carmen Moreno Gómez,(+34) 660619975,28400,"Kids bike 24""",Basic tune-up,23/03/2026,"42,97",Y
+T5357,Carmen Moreno,0034660619975,28400,"Kids bike 24""",Brake bleed,11/01/2026,43.69,Y
+T5358,CARMEN MORENO GÓMEZ,(+34) 660619975,,"Kids bike 24""",Drivetrain replacement (labour),09/06/2026,"37,72",Y
+T5359,ÁLVARO ALONSO ALONSO,+34 679 840 140,28020,MTB hardtail,Brake bleed,02/05/2025,37.30,
+T5360,Ana Martín Pérez,0034731438465,28012,Old steel road bike,Full service,03/12/2024,"104,40",Y
+T5361, Ana Martín Pérez ,731-438-465,28012,Old steel road bike,Basic tune-up,06/09/2024,"43,72",Y
+T5362,ANA MARTIN PEREZ,731 43 84 65,28012,Old steel road bike,Bike fitting,29/06/2024,"128,34",N
+T5363,Mario Suárez Serrano,+34 621 602 823,28400,Tempo SL,Bike fitting,30/11/2024,"106,96",Y
+T5364,MARIO SUAREZ SERRANO,621-602-823,28400,Tempo SL,Bike fitting,10/12/2024,110.70,N
+T5365,VICTOR GARCIA ORTIZ,786 91 47 72,28400,Hybrid commuter,Full service,13/11/2025,116.85,
+T5366,VÍCTOR GARCÍA ORTIZ,786 91 47 72,28400,Hybrid commuter,Bike fitting,20/11/2026,126.63,
+T5367,VICTOR GARCIA ORTIZ,(+34) 786914772,28400,Hybrid commuter,Drivetrain replacement (labour),21/11/2025,43.02,
+T5368,Nuria Jiménez,659 71 21 56,28400,Hybrid commuter,Drivetrain replacement (labour),07/01/2025,"37,45",Y
+T5369,Nuria Jiménez Castro,+34 659 712 156,,Hybrid commuter,Drivetrain replacement (labour),02/03/2025,32.52,N
+T5370,Raúl Gómez,(+34) 664289298,28009,Old steel road bike,Drivetrain replacement (labour),22/03/2025,"30,12",
+T5371,Sofía Sanz Ramos,(+34) 613194599,28020,Tempo SL,Bike fitting,07/11/2023,"106,69",Y
+T5372,María Gil Torres,+34628608702,28100,Hybrid commuter,Drivetrain replacement (labour),23/07/2026,"42,91",Y
+T5373,MARÍA GIL TORRES,628-608-702,28100,Hybrid commuter,Drivetrain replacement (labour),24/01/2026,"35,17",Y
+T5374,María Gil Torres,628608702,28100,Hybrid commuter,Puncture repair,11/12/2025,"13,88",Y
+T5375,Ana Martín Delgado,630660272,28850,Hybrid commuter,Full service,28/11/2023,116.21,Y
+T5376,ÁLVARO ORTIZ LÓPEZ,668 78 01 06,28028,Hybrid commuter,Puncture repair,11/11/2026,"17,94",Y
+T5377,Lucía Navarro González,780 66 59 18,28014,Old steel road bike,Brake bleed,18/03/2026,37.01,N
+T5378,Lucía Navarro González,780665918,28014,Old steel road bike,Puncture repair,30/03/2025,"13,23",Y
+T5379,Diego Castro Sanz,690-398-449,28220,"Kids bike 24""",Basic tune-up,08/03/2025,40.06,
+T5380,Diego  Castro Sanz,+34690398449,,"Kids bike 24""",Puncture repair,08/07/2025,13.51,Y
+T5381,VÍCTOR GUTIÉRREZ SUÁREZ,689-228-225,28014,Ciudad 500,Full service,06/01/2026,"108,07",Y
+T5382,Álvaro Núñez Delgado,0034603927918,28014,Hybrid commuter,Brake bleed,28/03/2026,"38,46",Y
+T5383,Álvaro Núñez Delgado,0034603927918,28014,Hybrid commuter,Drivetrain replacement (labour),04/04/2026,37.11,
+T5384,Carmen Delgado Sanz,(+34) 680892734,28850,Ciudad 500,Puncture repair,14/02/2025,"14,01",Y
+T5385,CARMEN DELGADO SANZ,(+34) 680892734,28850,Ciudad 500,Brake bleed,09/04/2026,35.99,Y
+T5386,PAULA RODRÍGUEZ MARÍN,+34691032402,28045,MTB hardtail,Brake bleed,19/11/2025,41.14,Y
+T5387,PAULA RODRÍGUEZ MARÍN,691 03 24 02,28045,MTB hardtail,Basic tune-up,11/08/2024,"39,35",N
+T5388,MARÍA HERNÁNDEZ GIL,,28100,Hybrid commuter,Basic tune-up,31/12/2025,"46,45",N
+T5389,PAULA SUÁREZ DÍAZ,(+34) 664980507,28230,Folding bike,Drivetrain replacement (labour),30/11/2026,42.62,N
+T5390,Gonzalo Suarez Romero,+34 674 365 833,28045,"Kids bike 24""",Brake bleed,18/07/2024,"40,84",Y
+T5391,Gonzalo Suárez Romero,+34 674 365 833,28045,"Kids bike 24""",Bike fitting,29/06/2025,105.38,
+T5392,Inés  Martínez Castro,699 80 02 67,28009,Folding bike,Full service,20/11/2025,113.44,N
+T5393,Ines Martinez Castro,(+34) 699800267,28009,Folding bike,Basic tune-up,27/01/2026,42.29,Y
+T5394,Mario Ruiz Pérez,(+34) 638731857,,Aurora GX,Drivetrain replacement (labour),23/08/2024,"38,00",
+T5395,Mario Ruiz Pérez,638 73 18 57,28230,Aurora GX,Puncture repair,27/06/2026,12.70,
+T5396, Javier Martín Gil ,(+34) 687645242,28001,Old steel road bike,Bike fitting,01/02/2026,116.76,Y
+T5397,Javier Martín Gil,687 64 52 42,28001,Old steel road bike,Brake bleed,24/12/2025,39.03,N
+T5398, Javier Martín Gil ,0034687645242,28001,Old steel road bike,Basic tune-up,09/07/2025,42.71,
+T5399,Javier Martín Gil,(+34) 687645242,,Old steel road bike,Puncture repair,15/07/2025,14.88,Y
+T5400,Rubén Rodríguez Suárez,611-689-242,28028,"Kids bike 24""",Bike fitting,09/11/2025,128.00,Y
+T5401, Sergio González Ruiz ,(+34) 792733798,28100,Folding bike,Basic tune-up,04/07/2024,41.00,Y
+T5402,Sergio  González Ruiz,792 73 37 98,28100,Folding bike,Basic tune-up,13/10/2026,41.07,N
+T5403,SERGIO GONZÁLEZ RUIZ,792 73 37 98,,Folding bike,Puncture repair,15/07/2025,"14,05",N
+T5404,Víctor Fernández Ortiz,613 33 82 92,,Ciudad 500,Puncture repair,08/10/2025,16.61,
+T5405,Victor Fernandez Ortiz,613 33 82 92,,Ciudad 500,Full service,26/07/2024,110.49,Y
+T5406,Jesus Suarez Alonso,+34617516321,28012,"Kids bike 24""",Bike fitting,24/10/2026,"101,43",
+T5407,JESÚS SUÁREZ ALONSO,(+34) 617516321,28012,"Kids bike 24""",Basic tune-up,07/10/2026,46.46,
+T5408,JESUS SUAREZ ALONSO,0034617516321,28012,"Kids bike 24""",Bike fitting,16/09/2026,103.53,Y
+T5409,Adrián Castro Domínguez,0034740827277,28230,Ciudad 500,Puncture repair,22/10/2024,17.49,Y
+T5410,ADRIÁN CASTRO DOMÍNGUEZ,+34 740 827 277,28230,Ciudad 500,Drivetrain replacement (labour),30/09/2024,"44,28",Y
+T5411,CARMEN GARCÍA JIMÉNEZ,678-505-385,28020,"Kids bike 24""",Drivetrain replacement (labour),28/08/2026,"37,04",Y
+T5412,Carmen Garcia Jimenez,+34 678 505 385,28020,"Kids bike 24""",Brake bleed,16/06/2025,38.59,Y
+T5413,CLARA MARTINEZ MORALES,(+34) 642847322,28001,Tempo SL,Puncture repair,22/08/2024,"16,87",Y
+T5414, Jesús Martínez Ramos ,(+34) 696993285,28230,Aurora GX,Bike fitting,09/06/2023,133.99,N
+T5415,JESUS MARTINEZ RAMOS,0034696993285,28230,Aurora GX,Bike fitting,20/09/2023,"135,41",
+T5416,MARIO GONZALEZ MOLINA,683443500,28015,Hybrid commuter,Full service,02/09/2026,"107,45",Y
+T5417,María García,(+34) 638865253,28015,Ciudad 500,Basic tune-up,14/07/2026,41.19,N
+T5418,Maria Garcia Delgado,+34638865253,28015,Ciudad 500,Full service,06/06/2026,"101,39",N
+T5419,María García Delgado,638 86 52 53,28015,Ciudad 500,Drivetrain replacement (labour),08/12/2026,38.63,Y
+T5420,Irene García González,602-750-999,28009,Old steel road bike,Full service,19/10/2026,"101,56",Y
+T5421,Irene García González,602 75 09 99,28009,Old steel road bike,Basic tune-up,29/11/2026,"42,68",Y
+T5422,Irene García González,0034602750999,28009,Old steel road bike,Puncture repair,20/02/2026,13.55,Y
+T5423,Jorge Navarro Gutiérrez,631-602-173,28400,Folding bike,Full service,24/05/2026,"97,08",Y
+T5424,Jorge Navarro,631 60 21 73,28400,Folding bike,Full service,05/02/2026,"112,35",Y
+T5425, Jorge Navarro Gutiérrez ,631 60 21 73,,Folding bike,Drivetrain replacement (labour),09/11/2026,"31,09",
+T5426,ANA VAZQUEZ GIL,760-598-789,28220,Ciudad 500,Bike fitting,06/02/2025,123.94,Y
+T5427,Ana Vazquez Gil,0034760598789,28220,Ciudad 500,Full service,03/10/2024,"107,45",Y
+T5428,Ana Vázquez Gil,(+34) 760598789,28220,Ciudad 500,Bike fitting,09/09/2023,"115,52",N
+T5429,Ana Vázquez,760-598-789,28220,Ciudad 500,Brake bleed,09/07/2024,42.99,Y
+T5430,Begoña Jiménez Rubio,0034665064535,28850,Tempo SL,Brake bleed,04/04/2026,38.92,N
+T5431,BEGOÑA JIMÉNEZ RUBIO,0034665064535,28850,Tempo SL,Drivetrain replacement (labour),04/06/2026,32.60,Y
+T5432, Inés Marín Álvarez ,793 89 20 55,28004,MTB hardtail,Puncture repair,29/05/2025,17.53,Y
+T5433,Ainhoa Núñez Moreno,0034674073449,28015,MTB hardtail,Full service,07/04/2026,"98,28",Y
+T5434,AINHOA NUNEZ MORENO,+34 674 073 449,28015,MTB hardtail,Brake bleed,31/12/2025,"35,09",Y
+T5435, Ainhoa Núñez Moreno ,674-073-449,28015,MTB hardtail,Puncture repair,17/11/2026,"15,84",Y
+T5436,Ainhoa Núñez Moreno,674 07 34 49,28015,MTB hardtail,Brake bleed,01/12/2026,41.44,Y
+T5437,Mario Ramírez,(+34) 671112162,28045,Hybrid commuter,Puncture repair,27/01/2025,13.54,Y
+T5438,Mario Ramírez Suárez,(+34) 671112162,28045,Hybrid commuter,Basic tune-up,02/08/2025,39.94,Y
+T5439,Mario Ramírez Suárez,(+34) 671112162,28045,Hybrid commuter,Brake bleed,09/05/2025,"36,39",N
+T5440,Marta Romero Muñoz,0034606627314,28012,Tempo SL,Full service,20/07/2024,100.33,Y
+T5441,MARTA FERNÁNDEZ CASTRO,91 350 9738,28001,Aurora GX,Bike fitting,01/04/2026,116.84,Y
+T5442,Marta Fernández Castro,91 350 9738,28001,Aurora GX,Brake bleed,18/04/2026,"37,14",
+T5443,Marta Fernández,91 350 9738,28001,Aurora GX,Basic tune-up,15/03/2026,43.34,Y
+T5444,MARTA FERNANDEZ CASTRO,91 350 9738,28001,Aurora GX,Puncture repair,16/11/2025,12.30,Y
+T5445,Lucía Sánchez Ruiz,0034772392956,28004,Old steel road bike,Brake bleed,03/11/2025,"36,45",Y
+T5446,Paula Sánchez Blanco,,28028,Tempo SL,Full service,03/04/2025,"96,83",Y
+T5447,Paula Sánchez Blanco,,28028,Tempo SL,Drivetrain replacement (labour),27/01/2025,"31,92",Y
+T5448,Paula Sánchez Blanco,,28028,Tempo SL,Bike fitting,05/09/2024,90.13,
+T5449,PILAR ALONSO CASTRO,(+34) 790069964,28220,"Kids bike 24""",Drivetrain replacement (labour),16/04/2026,34.14,N
+T5450,PILAR ALONSO CASTRO,+34 790 069 964,28220,"Kids bike 24""",Full service,11/12/2025,97.75,Y
+T5451,Pilar Alonso Castro,790-069-964,28220,"Kids bike 24""",Bike fitting,15/10/2026,"127,13",Y
+T5452,Pilar Alonso Castro,(+34) 790069964,28220,"Kids bike 24""",Brake bleed,01/11/2026,40.59,Y
+T5453,HUGO NÚÑEZ GIL,+34754014487,,Tempo SL,Drivetrain replacement (labour),02/08/2026,"39,43",Y
+T5454,Sofía Ramírez Romero,+34 657 608 355,28009,Old steel road bike,Puncture repair,27/01/2026,"16,86",N
+T5455,Sofia Ramirez Romero,+34 657 608 355,28009,Old steel road bike,Puncture repair,11/04/2026,"15,07",Y
+T5456,Sofía Ramírez Romero,(+34) 657608355,,Old steel road bike,Full service,23/10/2026,109.61,N
+T5457,SERGIO RODRÍGUEZ DÍAZ,(+34) 600889255,28020,Ciudad 500,Puncture repair,10/03/2026,13.67,Y
+T5458,Sergio Rodríguez,+34600889255,28020,Ciudad 500,Basic tune-up,18/04/2026,"43,43",Y
+T5459, Sergio Gómez Suárez ,692 87 32 00,28100,Tempo SL,Drivetrain replacement (labour),31/05/2024,39.53,N
+T5460,Sergio Gómez Suárez,692 87 32 00,28100,Tempo SL,Full service,21/03/2025,"89,98",
+T5461,Begoña Sanz Romero,+34 781 964 357,28020,MTB hardtail,Basic tune-up,13/10/2025,"39,17",Y
+T5462,JULIA GONZÁLEZ HERNÁNDEZ,+34 694 428 906,,Old steel road bike,Drivetrain replacement (labour),11/07/2026,"31,95",N
+T5463, Julia González Hernández ,694428906,,Old steel road bike,Full service,26/12/2025,"92,92",N
+T5464,Julia González,694428906,,Old steel road bike,Bike fitting,02/03/2026,"113,71",Y
+T5465,694 42 89 06,,28004,Old steel road bike,Brake bleed,01/09/2026,36.38,Y
