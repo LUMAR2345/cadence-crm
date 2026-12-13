@@ -1,6 +1,6 @@
 # Cadence Bike Works · CRM
 
-**Live app:** `https://YOUR-PROJECT.vercel.app` (no login) · **Data:** 100% synthetic. Cadence Bike Works is fictional, and every person is invented with `example.com` emails.
+**Live app:** `https://cadence-crm-rho.vercel.app` (no login) · **Data:** 100% synthetic. Cadence Bike Works is fictional, and every person is invented with `example.com` emails.
 
 ## The business and the problem
 
